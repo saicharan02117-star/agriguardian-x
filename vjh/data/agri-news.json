@@ -1,9 +1,120 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T08:13:51.019Z",
+  "generatedAt": "2026-11-29T07:47:31.113Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
+    {
+      "id": "u-khand-s-mandua-breakthrough-draws-states-from-the-south-2026-11-28",
+      "title": "U’khand’s ‘mandua’ breakthrough draws states from the south",
+      "summary": "&nbsp;&nbsp; The Times of India",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "The Times of India",
+      "publishedAt": "2026-11-28T23:18:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ3BkM1lmS2doYWF2ZmpYUHdNT3RjMUtwYVZENnFEVmNFVTg4cldPYUQ0TFdnalNTc3UwYzltUU1fUkJ3UnJFRVZxU1FjN1NxZjI5RENwempzeThXMmJoZnRZanNvYU45b1dRNkV0U0dxYW1Ea0RBWlZfSVNqNW0tOHdfUFZQb2Z3SjVUMXFhUDFHcGRBTzRUNnktbmxyMy1vRFFLdVZRbjQ1cUhaYTRacWNUX1NrbmdCNVVzWDl2N2x5b2dWRWxCSEFkONIB0AFBVV95cUxOWFEzbVItQkxIdHQxMEVWa05QdWFhelFybFhLRGdmeVdpSHU1WmU4VEZ4SnNKaXhqeGpLSzJrWjlrd3RrbV9qZmNxXzR5RXczQW1qUzZOblJpb1R3bUE5MU5WbDhHUkNLRGFwU2NEUndxd3lYOFBEbzJlQVBTTm91dE1YUDBvOFp6bEVYUU9uMUFBVnlwUWxocDUwdDg0Zk9PMlJ5b0Q4MmxGOTl5dHJPbGR5SEQ0XzFIc2dSbzBKcHA2ZkQ2QVMtYm44QS1PSWRQ?oc=5",
+      "sourceHome": "https://timesofindia.indiatimes.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "2026-11-28",
+      "title": "మారుతున్న వాతావరణ పరిస్థితులను బట్టి రైతులు పంట మార్పిడి చేసుకోవాలి",
+      "summary": "&nbsp;&nbsp; AndhraJyothy",
+      "crop": "All",
+      "type": "weather",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "AndhraJyothy",
+      "publishedAt": "2026-11-28T20:21:59.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONW8xUUR3YTN1TjZQbm5KSHVZakIySFJ6b3dobXpBQ3dPSGlocFUwb2RheDdISTdHTnRtVzZ3RXRWUFFnX2dhZnR6RU9MT2JTUURyaFpycDZ4WUtxZkNDX1BWNUhaMlZvb2IyaGh1dUxHSjNNS01WS1YtT0kwR2FfbUJjLXk3dF9fcU05WlRqWk12VXozYVprSC11T0ZMX1VEZGZWa3M0c1FfQngzTE16ZzhlSm1MUzA0bm1VZ2tsS1k1NG1aNVhj?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "7-2026-11-28",
+      "title": "డిసెంబర్ 7లోగా ఖరీఫ్ పంట రుణాల రీషెడ్యూలింగ్",
+      "summary": "&nbsp;&nbsp; Disha daily",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "Disha daily",
+      "publishedAt": "2026-11-28T17:08:56.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVVREYWVOTE9abnpaT05qNUliU2NoaF9BbzZDY29TdVM4bjVHZFp1U2J2bDdXQTgwcW5yb2NZdFlpUURORnd5cUdZLTVEMEdsNG8yNFBna0V1WHEyOTVDdFpabV9CS2J2QlhWSEZTWVh2TExVVjBIV3FacERsN2RPcGFwOA?oc=5",
+      "sourceHome": "https://www.dishadaily.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "tg-assures-to-stand-by-farmers-in-drought-situation-2026-11-28",
+      "title": "TG assures to stand by farmers in drought situation.",
+      "summary": "&nbsp;&nbsp; The Hans India",
+      "crop": "All",
+      "type": "weather",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "The Hans India",
+      "publishedAt": "2026-11-28T15:19:41.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMUxjRGtDS2RIamx6SEFsekpIZWZRVVZkVUVNX2I2UnVVODFNcmVsc1VnY05GZVZra2F4WlNKenlmaWJKS0M1cy1LOEN0SzMyd2dNWHdOOGJUQlQ1azRjVjZBd2JZUmJVSURoRkFUQVNoYk9fOTR5VVQtTDZMNjZUbEt4NWRXakY4QkJuMjl2NXpFeTVJQXNqbFRZNXQ5b25kT3QtUXNEWlUtTTNnX2NN0gG0AUFVX3lxTE1QbUpVNmloV1hlcVNUNURwUk5DWDlZSjFJTTRvcFRSYzJqN2dHMkZIQVhrWC1tdk9JRFdwVDgxcEZncXBQaGUtUzVnbmhMRkd2eFRKODhvTHdweGp6MWIwVjBUQ2VPb1RFMi1VWElKNTUwWXZmQ1JSNUdJR2JabDJybGRoQzVlUk9ZVUtTeFR6RUpGNVFGSjY5SHdvNXU0bDZnZjVVeWNDNm9oV1Q2ZzNUdlZ5eg?oc=5",
+      "sourceHome": "https://www.thehansindia.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-11-28",
+      "title": "The New Era of Indian Agriculture and Allied Sectors",
+      "summary": "&nbsp;&nbsp; www.pib.gov.in",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "www.pib.gov.in",
+      "publishedAt": "2026-11-28T14:04:29.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUZxUkRCX05waVZTZThYT1g1a2h3NXFOTGlfSFFTS0lTTVBDcTl5eXhQZW03aHNzY0E2R0U1VWs3VXNzN2hYRkRpdTJWeGx6MXB0VEpPMGI2dkxzdmg5bmJnSFZhdDRKODlmLW1hb0wzbDh2N3lQQzNwaXRKWXhBbmlWY09ia2FJRXJvTW1Wd2NSMjhkcnYxTEhn?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "145-crore-lift-irrigation-works-to-begin-soon-2026-11-28",
+      "title": "₹145-crore lift irrigation works to begin soon",
+      "summary": "&nbsp;&nbsp; The Hans India",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "The Hans India",
+      "publishedAt": "2026-11-28T08:35:48.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQemkyaFU0MndxZlRXam9YVFpwQXZiQjVnQ21IN1BoNmM3R3lidUxZZTBqMFRZLW9PVnVrLTB4dDZTM2NucGVMYkhZZzhpTnpHVjM0em9zUzl2b0NXWElCbElMaDhOYkFwZGtBYVpFcXROWEFxU2cxY3h6VTl3dV93aG5sbzhHYWV4aXNKNktfb2tud1F1dmV2M0VCTFd2Z3NKdHVfVlNR0gGrAUFVX3lxTFBWNmpoVVlTRktxNGFXdEk1UlZfZVRzajlIZjVaZ0k4WVpuREE1ZTZqaUNmRkhEaXpLTXlKd2pfQ2hBb0p2c1dFX0c5M0ktNnYzemVHbmdnTVBneWptOU0zX2w3dHp4bWVQXy1KYnREVmU3ZC1QblFQUHFSTmh5X20wSTBNQjNwcTVNYWNqRkhJMDhfVVVzbDdTdEhkaENCSU8ydlRueFE2TFZPRQ?oc=5",
+      "sourceHome": "https://www.thehansindia.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
     {
       "id": "145-2026-11-28",
       "title": "శాస్త్రీయ సాగుతోనే రైతులకు అధిక లాభాలు.. రూ.145 కోట్లతో పోట్లాపూర్ లిఫ్ట్ ఇరిగేషన్ పనులు త్వరలో ప్రారంభం",
@@ -24,6 +135,25 @@
       "imageKind": "publisher-thumbnail"
     },
     {
+      "id": "soybean-prices-rising-10-2026-11-28",
+      "title": "Soybean Prices Rising: పత్తికి పోటీగా సోయాబీన్ ధరలు.. క్వింటాల్‌కు రూ.10 వేల మార్క్‌పై రైతుల ఆశలు!",
+      "summary": "&nbsp;&nbsp; HMTV",
+      "crop": "Cotton",
+      "type": "market",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "HMTV",
+      "publishedAt": "2026-11-28T07:33:56.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQllydkZPOHdkT0lYeTVZUEVfMFVFOExUM0pOOVlOeDNlbkZSLTd3TmFDSlZUcXNLQ2VYSjhGS2RrNF9GTVgxWXZ2Ml9raFVNR0pudTZqSXIza3RDLTByd0MzYlN1THdGdXhLVmNfb0FYSkVfUWNqaERSbEJFVDJ3dFBxTmVxV1g5eXhJMl9kOHNlQmtzTGs5eWU4dWtVRV9WYS0xdWFHNS1JRjdhRVJnbWxJRWlaMmVvMXZFbjRBNjB5b1A5T1N0ei1R0gHKAUFVX3lxTE1CWXJ2Rk84d2RPSVh5NVlQRV8wVUU4TFQzSk45WU54M2VuRlItN3dOYUNKVlRxc0tDZVhKOEZLZGs0X0ZNWDFZdnYyX2toVU1HSm51NmpJcjNrdEMtMHJ3QzNiU3VMd0Z1eEtWY19vQVhKRV9RY2poRFJsQkVUMnd0UHFOZXFXWDl5eEkyX2Q4c2VCa3NMazl5ZTh1a1VFX1ZhLTF1YUc1LUlGN2FFUmdtbElFaVoyZW8xdkVuNEE2MHlvUDlPU3R6LVE?oc=5",
+      "sourceHome": "https://www.hmtvlive.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
       "id": "blogdescription-2026-11-27",
       "title": "BlogDescription",
       "summary": "&nbsp;&nbsp; pib.gov.in",
@@ -37,25 +167,6 @@
       "publishedAt": "2026-11-27T23:42:03.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBidVJmQTBtQ1ZhdnFmY3pXSTlGTlVsNlRuQXAwVVprZXAweXhNdGxwUGh5TElENUF1bUVFUUNzOWhvRUo1ODdYeng4RFJMT2hibHVVSkdJQVdOR29hVnY0V1Y4RUNKUQ?oc=5",
       "sourceHome": "https://www.pib.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "2026-11-27",
-      "title": "ఎల్‌నినోను ఎదుర్కొనేందుకు తెలంగాణ ముందస్తు చర్యలు భేష్‌: ఐఎండీ డైరెక్టర్‌",
-      "summary": "&nbsp;&nbsp; Disha daily",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "Disha daily",
-      "publishedAt": "2026-11-27T17:29:22.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWFJaSGV5cTlzU0pJbDlCQ0k3NkJsWFJwbmdXU3ZfbzVyb3ZTOHFLTkQ4cEJLd0ZTbU1Gc3dINlNpUFJZZGhXaERxS1lVblFDLVBkRnY3SFRxQTBTdWtJN0F0YW5vb0EyYW1kSjJHenVjWVJwWWVad1hrY2pRTVd0OU1HaHVqSnpfdGpyRzhQZlFqeDJ0U0xjcnQ3U3FRQjVVMU9jUkc4dHhFcVN4V05TbElXbw?oc=5",
-      "sourceHome": "https://www.dishadaily.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -113,40 +224,6 @@
       "publishedAt": "2026-11-27T07:39:01.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLWNDcEdfSTVoLWtkY3g5ZjIyOU45Ul9zektlUG1MNlk3WHZHdTdkejhlYTVOS1lQQ0M1eVByanZaalhnMG5UTTF2MW15QnU1NHhRLXVuN1lHMGc3WmcyWmlrWGozTW01WEJUVTc3UWxqSGN5Q0p6VnR4LXV1TnBNRnZxdDBEX2pFNHV4TTdkLXhNYWMxdTJ2UmNrN3daZWlsQUs2TUZOVjNuZGZKVW1qbDBnU1I4RFo1NkZJVklsMA?oc=5",
       "sourceHome": "https://english.dainikjagranmpcg.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "pm-aasha-explained-from-msp-procurement-to-price-deficiency-payments-202",
-      "title": "PM-AASHA explained: From MSP procurement to price-deficiency payments",
-      "summary": "&nbsp;&nbsp; DD News",
-      "crop": "Paddy",
-      "type": "market",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "DD News",
-      "publishedAt": "2026-11-27T07:09:47.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnN1eGRtVW9BNGt3UTB4QnBpblFtbVVGRFE4akZ5OWtGaXhja3p0ajc3aHh2a1h2WXdjWEpOYTNTcXJmZ2pidERMazZkMlVlOVEteTBSSG9FUmg1SjdyaTRXRkFxUG9mRktMUGNUQlIwRkQ4TXZnMVlpMThEcDVpQ0E5ckxIRVhodEZ5SkFEVzJNREd2QlFNM2JR?oc=5",
-      "sourceHome": "https://ddnews.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "akhilesh-yadav-promises-farm-loan-waivers-legal-status-for-msp-and-2-5-m",
-      "title": "Akhilesh Yadav Promises Farm Loan Waivers, Legal Status for MSP and 2.5 Million Jobs in SP Manifesto",
-      "summary": "&nbsp;&nbsp; RuralVoice",
-      "crop": "All",
-      "type": "market",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "RuralVoice",
-      "publishedAt": "2026-11-27T06:06:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNFdEOFpyQ0NRUEpZY2FObmd4RkR5ZWVhNEtMQzBwNmd1bVR3V1FxdUV1V1V5RTJyeUVYcFQ4a0VYRTBwWU1DVTYwaERxVUJUbHpaM1RfRFhUc1FZMTBBQUd3YTZKWXFuRmY4WTNSSlpBQS1OVl9FUDg0VUpLVlAxRWtxSU1NLUJPZi1uZjBCdkphSVYwcWo4RVNqV1hGU2RHZlo0VTdjalFLQmJQQmRXamwzWjZULWNVNnZTc1gtdVoxQV81cXBXRVBpQ1JBZW5OVU5nMG1n?oc=5",
-      "sourceHome": "https://eng.ruralvoice.in",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -226,23 +303,6 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-11-26",
-      "title": "The New Era of Indian Agriculture and Allied Sectors",
-      "summary": "&nbsp;&nbsp; www.pib.gov.in",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "www.pib.gov.in",
-      "publishedAt": "2026-11-26T12:27:11.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUZxUkRCX05waVZTZThYT1g1a2h3NXFOTGlfSFFTS0lTTVBDcTl5eXhQZW03aHNzY0E2R0U1VWs3VXNzN2hYRkRpdTJWeGx6MXB0VEpPMGI2dkxzdmg5bmJnSFZhdDRKODlmLW1hb0wzbDh2N3lQQzNwaXRKWXhBbmlWY09ia2FJRXJvTW1Wd2NSMjhkcnYxTEhn?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
       "id": "sesame-seeds-high-prices-shift-in-buying-and-plant-diseases-2026-11-26",
       "title": "Sesame seeds: high prices, shift in buying and plant diseases",
       "summary": "&nbsp;&nbsp; Mundus Agri",
@@ -257,40 +317,6 @@
       "publishedAt": "2026-11-26T12:07:32.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcHd1c1pScl9zTkFCMnpVb1o0Z3hWd09XS29wSXdPMVRjREVLZ0p5SFk3SE9sdW11bUJZVGRuUkpEdV9qb0dvZy1fcGhyNFhjQXN5Y3BfSHlMYkpJOGpiazJzSV9XNy1zS3BCTTUyRENtM0xkeHNMcmpMYm9LT3pvdkdOSGdkcUo5WkhUc2JoNUJfSGt5emhBQTZ6Y2M?oc=5",
       "sourceHome": "https://www.mundus-agri.eu",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "rs-5-000-for-unemployed-farm-loan-waiver-big-promises-in-akhilesh-yadav-",
-      "title": "Rs 5,000 for unemployed, farm loan waiver: Big promises in Akhilesh Yadav's manifesto",
-      "summary": "&nbsp;&nbsp; India Today",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "India Today",
-      "publishedAt": "2026-11-26T11:33:59.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQVGRUaXRDbWNLUlRUYlFObG43RGVVR3VjUXY4N0Y3RUN2TFF3Qmh6emxnSDVrd3ljbWoxV3NQajBWU21vd0pVSzBQazdGemtRWFVmRDc4NndqNFVTUll0SmJrVXA0VWNMd2JqWFZNRjFsZmtnSTB2UFBCckwxbmFkckN5U1VUallqamE4cjZDc2dxcmRVLWVQUnIwVjU1NUpncEZlOVZZaUdKb3B1dGplQXgyRnl1cVRGTkEtb1hHMmZCdUxPS2JEN1BvY2IyUnJvd0g1Z0t4WTZpYTlTMWJZczI5VWx6SHZ3YzdTTF8wODJYR1BkV29KcVVzc9IBgAJBVV95cUxNbUwwYnJsMXc1dkNmdnFoZWxYNGhPSUxkQ1QzbkZDVzNROXdIbm9JTjBSbUo2SEFKT2hLMlFsX0xnT1dRbFByazItQTNFWjhrRjNKaTk5ZTdrMGFibHhJQkZlaE5oMTZEa3I0c3JUSVUwZU1TaDJHcTVta0hucHNrd3lJZDlmUFFQeVBDeHhlSFdXaW5VWUdGUnFzRHZEemVMNDVuVF9vNER5a1g1NWFZV1lCenAtS1VzSVFXQzY0TExKTW1SdmZDOTVIam9PS3RXanBmUjVfRVBIQ0hsRUxkbFFVdjFWTkt2dXVobWFZbUljYUt6YkdCa0ZaWjBabWtZ?oc=5",
-      "sourceHome": "https://www.indiatoday.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "chouhan-counters-ramesh-on-rural-distress-attacks-congress-2026-11-26",
-      "title": "Chouhan Counters Ramesh on Rural Distress, Attacks Congress",
-      "summary": "&nbsp;&nbsp; Rediff MoneyWiz",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Rediff MoneyWiz",
-      "publishedAt": "2026-11-26T09:45:30.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZmtxUzZRd0xodVoxQzFudFduT1BPRXoxa3R0ekk5LTg0T2tpdTBlU295aVdXcXI5aFp3Z0o2a0ZHTUdnZVhHaDdyM29MNkRHdDdHZ3AtXzQ4dy1OMkJiaHktWmRvdkdfVHNMM3d4UHczaWlJcGtPdTRvbFVGNHY3MnFFV2k5YXJqclVEaGUxRG5XVjk4TnRHLWFxV2xHV1VZNUJCV3BZeGY1cUVXUGxR0gG0AUFVX3lxTE5lRlhvWVBZSm9OQlhXTUMtNnJWMEtWR1Y2eFdTdnVhanEwZDZYZUNaWkZPQllISUZDeTQ0elVUTkdHeE9KMUo0c1I4aEF5cHR0SDJ0cFFmLXhZWUxnbHFGQlNKYWtrSHRwMFZpOFJMLUNLdEhqM3d5VmcxdUJuWDdhNm9ZQlJjN3dhOEJUS2tKZHktQnRrMi1qNTJaaENCRDdKMWdlVkxDRC1aeERiZm8taWZtMQ?oc=5",
-      "sourceHome": "https://money.rediff.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
