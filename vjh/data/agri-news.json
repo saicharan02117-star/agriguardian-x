@@ -1,9 +1,117 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T16:22:17.503Z",
+  "generatedAt": "2026-12-02T21:49:22.675Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
+    {
+      "id": "rural-development-in-india-2026-12-02",
+      "title": "Rural development in India",
+      "summary": "&nbsp;&nbsp; Britannica",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Britannica",
+      "publishedAt": "2026-12-02T09:16:20.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yMDdYU09YbUo5c0c3UHM4THFTdVRnU1RlbHFJdV9MU1NIdXdMR2NYbU4yb1pqRHVRTnJHUGtDSzBHU1dMY1RGLXNMRWFCbUU1dW9TdWpXQzhiMnpBVFdLWmNHdnRObWxUZEhJ?oc=5",
+      "sourceHome": "https://www.britannica.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "hp-farmers-insure-wheat-crops-by-dec-15-under-pmfby-2026-12-02",
+      "title": "HP Farmers: Insure Wheat Crops by Dec 15 Under PMFBY",
+      "summary": "&nbsp;&nbsp; Rediff MoneyWiz",
+      "crop": "Wheat",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Rediff MoneyWiz",
+      "publishedAt": "2026-12-02T08:03:59.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV1MzTzVzY2UxR1lUZFB6TlNQdDE5ZVFsaklzU0JSaEctS3djZGNwWEhMb2xmRzVTaDhhbGZMU0hud2Y1N2JMODFIeHZORHRjbHQwVVlUT2ZhSmstcnJTNDBleXNtaVluTWJyNk5Pc1dfWENRVXpNOGhQSG15Qjl5SmQ0WE81eHBlUmJ1NnpnTmxPZ09hVkVJV0R1ZWNfQ0d0WW9pMlpZVVpqUjjSAasBQVVfeXFMTVdTM081c2NlMUdZVGRQek5TUHQxOWVRbGpJc1NCUmhHLUt3Y2RjcFhITG9sZkc1U2g4YWxmTFNIbndmNTdiTDgxSHh2TkR0Y2x0MFVZVE9mYUprLXJyUzQwZXlzbWlZbk1icjZOT3NXX1hDUVV6TThoUEhteUI5eUpkNFhPNXhwZVJidTZ6Z05sT2dPYVZFSVdEdWVjX0NHdFlvaTJaWVVaalI4?oc=5",
+      "sourceHome": "https://money.rediff.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "turmeric-price-india-2-dec-2026-eur-1-80-kg-fob-2026-12-02",
+      "title": "Turmeric Price India, 2 Dec 2026: EUR 1.80/kg FOB",
+      "summary": "&nbsp;&nbsp; CMB News",
+      "crop": "Paddy",
+      "type": "market",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "CMB News",
+      "publishedAt": "2026-12-02T06:08:19.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWxGZ3h4SFE5VkRJTmRyb3ZYMFV6VGtFYlN4My1vQ2NVN3UyOXpycU85WGc1bWx0QzJzN0dMWGpTanhkTjJKRnZONnZqVHVIY0lLeEZqa1JDNFJPRUZKcU1HVVVpY0hPd2tpT180WHg1TDlDM2FzVlRpd1ZNeFV4akQyMV9sUWxSWkczNzNWU2NEa1lscXc?oc=5",
+      "sourceHome": "https://commodity-board.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "telangana-2026-27-2026-12-02",
+      "title": "Telangana: ‘ఎల్‌నినో ప్రభావం – యాసంగి పంటల ప్రణాళిక 2026-27’ పుస్తకావిష్కరణ!",
+      "summary": "&nbsp;&nbsp; HMTV",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "HMTV",
+      "publishedAt": "2026-12-02T05:07:39.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNmlib1hoektsSHpFTXl2SEswdE9GQ01maWZKRXFhekcxc2toTkxYa084NGFHLVFNakJqQTNqdWk3NUZhd1RZMFoxSkh1cm1wcHlFTC1NbzB3VFBCSE9DX2JwTmU0bjRva01RNmc4RjJENl9HUjkzUnJRal9qR0VIeXQ2UEd3OGtFTndrZ3hmREI3WFR0dXZtSTZwQS1NX1BIcGpWSkRLcTgtd9IBrwFBVV95cUxQd2NicUFlXzdhVkxGSGpSVG9KZ0pUeHg3elk3WjRIZ2dhaXVORmFqWFlDa1Jrd1U2blZaUGdjVzhkS2F1Tzd5Z3E3WE9wSWZNVnVScUJqMEZJZ3d4RklYT1JFRU93dmtrTncxT2g5VGlzaTRuek9wZFZCYi1GQnBqUTJra2xmdEIzUXNsZ19UNjRVVkRWY3FRSzdrcHFBcUtiVGozZFNZeDRvTUlCZnlZ?oc=5",
+      "sourceHome": "https://www.hmtvlive.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "2-2026-12-02",
+      "title": "తక్కువ నీటితో సాగయ్యే పంట.. ఎకరాకు రూ.2 లక్షల వరకు లాభం, రైతులకు కొత్త ఆదాయ మార్గం",
+      "summary": "&nbsp;&nbsp; Samayam Telugu",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "Samayam Telugu",
+      "publishedAt": "2026-12-02T03:24:48.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbnMxa29Oa0kyeVpKSWZwTFd0QkJfZE1xcTRYZENfc2MtRU1SLS05U00xelFqTW84WHZmU2ZXbVpqaUxlTUVCbXh5WTY3SlFSdUJyZTFoY280OU9SMXBKN1hmSlJORmhkWWk0MF9RVHpRaEVXMl9VS2tXR1kxbjZ3VEtrZDJHMHlMbFdTbEN5UUV3QzFnaGp4blUyMF9MY1JVNFcxWlhITW9GZ1BGZHZoSk5xRmJlSkZmc1RWbjlTSEpoSVBMWmFSbTZNVmRaTnRaMGdKYVQxemNYa1JIRWJxanRuelJEWnlMQnlLdEI3eHV6Z0xoOTZmOWxWRTRLT29vTm1fWkxDUGpaVEt1Q19qTnJuYURuZ9IBlgJBVV95cUxPbnMxa29Oa0kyeVpKSWZwTFd0QkJfZE1xcTRYZENfc2MtRU1SLS05U00xelFqTW84WHZmU2ZXbVpqaUxlTUVCbXh5WTY3SlFSdUJyZTFoY280OU9SMXBKN1hmSlJORmhkWWk0MF9RVHpRaEVXMl9VS2tXR1kxbjZ3VEtrZDJHMHlMbFdTbEN5UUV3QzFnaGp4blUyMF9MY1JVNFcxWlhITW9GZ1BGZHZoSk5xRmJlSkZmc1RWbjlTSEpoSVBMWmFSbTZNVmRaTnRaMGdKYVQxemNYa1JIRWJxanRuelJEWnlMQnlLdEI3eHV6Z0xoOTZmOWxWRTRLT29vTm1fWkxDUGpaVEt1Q19qTnJuYURuZw?oc=5",
+      "sourceHome": "https://telugu.samayam.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "central-team-reviews-drought-situation-in-nizamabad-2026-12-01",
+      "title": "Central team reviews drought situation in Nizamabad",
+      "summary": "&nbsp;&nbsp; The Hans India",
+      "crop": "All",
+      "type": "weather",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "The Hans India",
+      "publishedAt": "2026-12-01T20:30:38.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemNWRE5Dd1FKT0dHaE1aOHZJakx0RTRQdF9RTWNERTZ6T001VWdKb0gtT1hTT2ZlbkNXNUFiWlBPTHlzRGpGZ0lTaUFua05pNUJzaGR1SG0tUHRCMVltWTRrYlFCOVRrbTRFMVRfWml1SmVHc0owY29uZ2ZJVGVXTVRBX3NnUjY1czBsRVhyXzV3UURHSTJTaTc4Y2trVWYtS1gwME82dHE2bm9wZXdIM1ZqUnLSAbQBQVVfeXFMTnpjVkROQ3dRSk9HR2hNWjh2SWpMdEU0UHRfUU1jREU2ek9NNVVnSm9ILU9YU09mZW5DVzVBYlpQT0x5c0RqRmdJU2lBbmtOaTVCc2hkdUhtLVB0QjFZbVk0a2JRQjlUa200RTFUX1ppdUplR3NKMGNvbmdmSVRlV01UQV9zZ1I2NXMwbEVYcl81d1FER0kyU2k3OGNra1VmLUtYMDBPNnRxNm5vcGV3SDNWalJy?oc=5",
+      "sourceHome": "https://www.thehansindia.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
     {
       "id": "8-2026-12-01",
       "title": "రుణ రీషెడ్యూల్‌కు డిసెంబర్ 8 వరకు గడువు: మంత్రి తుమ్మల నాగేశ్వర రావు",
@@ -26,17 +134,17 @@
     {
       "id": "himachal-cm-advocates-for-promoting-turmeric-cultivation-in-seraj-2026-1",
       "title": "Himachal CM advocates for promoting turmeric cultivation in Seraj",
-      "summary": "&nbsp;&nbsp; The Hawk",
+      "summary": "&nbsp;&nbsp; Social News XYZ",
       "crop": "All",
       "type": "scheme",
       "regions": [
         "india"
       ],
       "language": "en",
-      "source": "The Hawk",
-      "publishedAt": "2026-12-01T12:42:45.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObURNdTVpRE1SMDA4UnllRy01TmNDakg0SElxQTdveWZNbnFSVktvT3N4blJaenEwdkE4QmRQS2pCZXVQVTFDdW1Ia1lGeTM4UzkybmR6eDRPNXpVamhCSzB3M0pVV3ZsUWJIMWJLcXdNRWVoRjBRQVQwaFBpbHgwclI1ckdqMERUNk1tWklUeDI3cHluVzZaRUFHcVFnUHFmbGxWSHQzXzMtS3lOZDRvcFgtR0JDeVhSNm44Z19hZG1xWkU?oc=5",
-      "sourceHome": "https://www.thehawk.in",
+      "source": "Social News XYZ",
+      "publishedAt": "2026-12-01T12:38:52.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNOElBUjBqcnE5Wm9ualN6WXg2bC1jWFpsSEVFdXBUOXY5SU42VFIwYlFXZUpWeTVSQS1VdWp4NTRES294eWN2Mk5ScDBLOVdOQ1o4NkdiM0NIZTNrZWx6QnJUM20zRU01VnBsMGVwN2RFU19RVmxSMkJva1NDODlqRHdZbzRPemtGM0dNQURDajNSTmtkNmN0RWYxOEZKUmkyYWY3R2ttSTVXOUFjdDI3N0ptdWJRY21UOWZVNGMxTnAzanJxOWR3TVRNYlNuNV9vRzZSRWxhMWRVUzdDMEJnWk9MeGtwYlZQbjZSY180Y2NvbFh5ZnI4VkVuMFRra1hDLXJiY3dTN19MWUpZNmNRX2tuUXh1TlNfWU9UVWw4SDB1VDR5Z3VXVGZSdWZQdlpXaUZreE5jbXjSAbgCQVVfeXFMTThJQVIwanJxOVpvbmpTell4NmwtY1habEhFRXVwVDl2OUlONlRSMGJRV2VKVnk1UkEtVXVqeDU0REtveHljdjJOUnAwSzlXTkNaODZHYjNDSGUza2VsekJyVDNtM0VNNVZwbDBlcDdkRVNfUVZsUjJCb2tTQzg5akR3WW80T3prRjNHTUFEQ2ozUk5rZDZjdEVmMThGSlJpMmFmN0drbUk1VzlBY3QyNzdKbXViUWNtVDlmVTRjMU5wM2pycTlkd01UTWJTbjVfb0c2UkVsYTFkVVM3QzBCZ1pPTHhrcGJWUG42UmNfNGNjb2xYeWZyOFZFbjBUa2tYQy1yYmN3UzdfTFlKWTZjUV9rblF4dU5TX1lPVFVsOEgwdVQ0eWd1V1RmUnVmUHZaV2lGa3hOY214?oc=5",
+      "sourceHome": "https://www.socialnews.xyz",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -136,6 +244,23 @@
       "imageKind": "publisher-thumbnail"
     },
     {
+      "id": "press-note-details-press-information-bureau-2026-12-01",
+      "title": "Press Note Details: Press Information Bureau",
+      "summary": "&nbsp;&nbsp; pib.gov.in",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "pib.gov.in",
+      "publishedAt": "2026-12-01T07:10:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaTBmbHptbEE1b3NqaTNKUkttUzZiU0lyRzI0TDJZNXc0U2ZGWHpISWJyUHFZSTJXNmpVczVGSHhaWUtGY3VvRncyemNTc0NhMy1OTkc3Q1dtZXVUYjBlUlUwX282NmRSOFJNakh2WnBPUTVRN0N5SHU5eXFZNDVOWDZ2RWVaUQ?oc=5",
+      "sourceHome": "https://pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
       "id": "unfavourable-weather-sows-uncertainty-for-india-s-farmers-economic-growt",
       "title": "Unfavourable weather sows uncertainty for India's farmers, economic growth",
       "summary": "&nbsp;&nbsp; Reuters",
@@ -155,23 +280,6 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "pm-modi-launches-projects-worth-rs-19-480-crore-in-assam-s-guwahati-rele",
-      "title": "PM Modi launches projects worth Rs 19,480 crore in Assam’s Guwahati; releases Rs 18,000 crore under PM-Kisan",
-      "summary": "&nbsp;&nbsp; DD News",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "DD News",
-      "publishedAt": "2026-11-30T19:00:30.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOXVWMmZaN1Z2alB2RFVvTkRZZG9NNnZXOWF4LXIwTGxtLWlCOUNkeEEtem0xMVhEVFlTNVVyZklZVmZURlR1VTNPMzFzYnRLenBoX2duTDUwLWJ2QXlINElreXA5YkRMNlRUWlk2RU5KcU5rQ044bVBKek1td2RhQkxROWtoX1NvSU1Yenc3WkgyOWdsU2V3dEJ0Y1gwbjVUeEVaOVJaUkpyMm52UDdnQjBNa1hMWWpZWXJHcG50dzdmX05GNy1wY3B3?oc=5",
-      "sourceHome": "https://ddnews.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
       "id": "20-2-5-2026-11-30",
       "title": "గోధుమ, వరి సాగుకు స్వస్తి- 20 ఎకరాల్లో బంతిపూల తోట- రూ.2.5 లక్షల ఆదాయం",
       "summary": "&nbsp;&nbsp; ETV Bharat",
@@ -185,7 +293,7 @@
       "language": "te",
       "source": "ETV Bharat",
       "publishedAt": "2026-11-30T17:27:51.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZkhRZm55Qm9NbTk0Y3FLZkZJQmU4My04UUIzNDh3cHU1YUFJTjY3SXV5aUNkTzhlX0tRamRWNmxzd3JwTzFOVno5Y0hkRUpiU0tma0VObG9fdEZZMW45TmxvSTlTM3FHNGxzX1U0NkV1Y0lVZzNJRXlRdklZczNGekpwUXVRRFc5X2hYbVlYTlNoU2RsTVJZdFF6Y2V0VnFXamtaaE5aNk9QT29yTlp3Zl84UU90SlA2MmFKM1YxcUFLTGpIYjZxQWh6d1VjR2liU2JCRUZlWFJrQVFJUWE40gHfAUFVX3lxTE1mSFFmbnlCb01tOTRjcUtmRklCZTgzLThRQjM0OHdwdTVhQUlONjdJdXlpQ2RPOGVfS1FqZFY2bHN3cnBPMU5WejljSGRFSmJTS2ZrRU5sb190RlkxbjlObG9JOVMzcUc0bHNfVTQ2RXVjSVVnM0lFeVF2SVlzM0Z6SnBRdVFEVzlfaFhtWVhOU2hTZGxNUll0UXpjZXRWcVdqa1poTlo2T1BPb3JOWndmXzhRT3RKUDYyYUozVjFxQUtMakhiNnFBaHp3VWNHaWJTYkJFRmVYUmtBUUlRYTg?oc=5",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcGgwa1UzXzB6ZGxac1k2dS10R28wYkFOQnhCd0R1LVJQX29POUc3cS1LX3B4MENrcWs2WXRIcUM4NjRpRkY4SjI1US1WUkxwdHcweGktNXM2cjNvejJZRG1DN0s5b3pHM3FLZUFDb3RPYjAyTVdEbXVVVmVacF91Q1lObXpRSkRWdEwydmR1emlpa3FEZDVYMlhKRzZzLVJrTkhBTWJRb2R5dWt4alBmOGlMckFpLXVadmxhY0xHSlJydS1QWk4zRXlZbDAxX2E2dWxETFlMT0ZQZ9IB3wFBVV95cUxNZkhRZm55Qm9NbTk0Y3FLZkZJQmU4My04UUIzNDh3cHU1YUFJTjY3SXV5aUNkTzhlX0tRamRWNmxzd3JwTzFOVno5Y0hkRUpiU0tma0VObG9fdEZZMW45TmxvSTlTM3FHNGxzX1U0NkV1Y0lVZzNJRXlRdklZczNGekpwUXVRRFc5X2hYbVlYTlNoU2RsTVJZdFF6Y2V0VnFXamtaaE5aNk9QT29yTlp3Zl84UU90SlA2MmFKM1YxcUFLTGpIYjZxQWh6d1VjR2liU2JCRUZlWFJrQVFJUWE4?oc=5",
       "sourceHome": "https://www.etvbharat.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
@@ -281,58 +389,6 @@
       "publishedAt": "2026-11-30T03:37:34.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPejBjd1JWdHdpMlp6VGZJSXdORkI3ODNFbXRFc056WEY0cnhhMktlYzlaU0ZjeHZvM3RwREtkMjNraGFxd1hOQVMyZ2xEWGhUMVdBM2JWbGRDWjdNbl90blFheXVld0hzS21ZMDdra1VGVnVxeFY3d0xjZUF6Q05SbnN4Q3BmN080VGlNLW9LNy1FNnVqQ1FlUDRqOEg4T29qajU5Vmw1WUpRVWNibXdCcEsyTWpHLUHSAbwBQVVfeXFMT25KRUhNWlptanFMQW5sY2tWOVFPQ1RtcnhVbzNuaXhRZEw1OUVDRG9IUjFoZG1TQTJjeTFYTDZ0bG1lNXYwUmFTX3RRbHBENkhQZGpsNUpKY2YzTE81ZDVVR252cFB6NjNYbjlkMkZPYW5Zd1k1TE84VzNHb0NuWXo2aVV2OWdaaTNsNDVRVnRDUlNiRFdMZ0ZiTF9QVmJKdVlyY3ZuYjlCY0o2LXFrQVRZM0ZSNkFiYUJZTjg?oc=5",
       "sourceHome": "https://www.hmtvlive.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-11-30",
-      "title": "The New Era of Indian Agriculture and Allied Sectors",
-      "summary": "&nbsp;&nbsp; www.pib.gov.in",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "www.pib.gov.in",
-      "publishedAt": "2026-11-30T00:46:13.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjd1l1OHQyU0ZmOXBTUXg3Qm9PT1hJamQtd0dUODcyalVLQVVKVEdDc3lVUmFPOE5yc1RzbnEwa0E3V211NmFHNDVfOFVDb2FzMVlZbWNLdjB0UDV2YlNIRzI5MHBZNERPRTNPSDlMdDkzQ2FtQnpyQw?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "farmers-body-seek-kharif-crops-procurement-at-msp-amid-losses-2026-11-29",
-      "title": "Farmers’ body seek Kharif crops procurement at MSP amid losses",
-      "summary": "&nbsp;&nbsp; The Times of India",
-      "crop": "All",
-      "type": "market",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "The Times of India",
-      "publishedAt": "2026-11-29T22:17:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRWRyNUx3OXVOaldab3pLZWF3Z1BodVJBTGwxLUg2c0F2VmRKT19HUU5DWmhBeW5MUU5McXFGZGllQUhvdzZsTW5mOF9aNnpWZ0dURXp6LU5wQWI4emxvYWN5dkhHbTYtcVN5M3pIaFFBMFRfQWZSaVo4ZFdpY0ZxVGJqUDdNZGVpYUhPTnVYTFRSY1czYW1HWmU2Y3pLdkl6aExSRjRGaFlHbkRiSjhBZWkzajBiTVc0c01aSS11UzFRYUhzME9oSXhHOWxUVUpq0gHWAUFVX3lxTFBJcVNpcFI4ZFJsTnJjS09OQmhrYlhXd05kc0tGd3kzdVAwSnE4ZXJEazNpemc4Ym1TbVhuMXhRcW84OG9ZUmpwUlBJa0FiRk1CWFVoOEtIdjJLMF80eDlZTHJDNExrSm5IOXNUMjh0Z1FrU2RBRVUwUXlINnF6Q3c3bkVxR3d2U01NNUhfU2VNeG9MSE5ZQU84NFphOUh2bDY2LU5aZndtVVNhV25ncVNUMkhBcEJpTUhpUmNHVUFhRTM3SkpJM0c3d1JMWkYxcmtRaE5UOXc?oc=5",
-      "sourceHome": "https://timesofindia.indiatimes.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "u-khand-s-mandua-breakthrough-draws-states-from-the-south-2026-11-28",
-      "title": "U’khand’s ‘mandua’ breakthrough draws states from the south",
-      "summary": "&nbsp;&nbsp; The Times of India",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "The Times of India",
-      "publishedAt": "2026-11-28T23:18:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ3BkM1lmS2doYWF2ZmpYUHdNT3RjMUtwYVZENnFEVmNFVTg4cldPYUQ0TFdnalNTc3UwYzltUU1fUkJ3UnJFRVZxU1FjN1NxZjI5RENwempzeThXMmJoZnRZanNvYU45b1dRNkV0U0dxYW1Ea0RBWlZfSVNqNW0tOHdfUFZQb2Z3SjVUMXFhUDFHcGRBTzRUNnktbmxyMy1vRFFLdVZRbjQ1cUhaYTRacWNUX1NrbmdCNVVzWDl2N2x5b2dWRWxCSEFkONIB0AFBVV95cUxOWFEzbVItQkxIdHQxMEVWa05QdWFhelFybFhLRGdmeVdpSHU1WmU4VEZ4SnNKaXhqeGpLSzJrWjlrd3RrbV9qZmNxXzR5RXczQW1qUzZOblJpb1R3bUE5MU5WbDhHUkNLRGFwU2NEUndxd3lYOFBEbzJlQVBTTm91dE1YUDBvOFp6bEVYUU9uMUFBVnlwUWxocDUwdDg0Zk9PMlJ5b0Q4MmxGOTl5dHJPbGR5SEQ0XzFIc2dSbzBKcHA2ZkQ2QVMtYm44QS1PSWRQ?oc=5",
-      "sourceHome": "https://timesofindia.indiatimes.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     }
