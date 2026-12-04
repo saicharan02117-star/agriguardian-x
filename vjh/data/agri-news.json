@@ -1,23 +1,146 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T21:49:22.675Z",
+  "generatedAt": "2026-12-04T01:18:07.516Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
     {
-      "id": "rural-development-in-india-2026-12-02",
-      "title": "Rural development in India",
-      "summary": "&nbsp;&nbsp; Britannica",
+      "id": "above-msp-prices-partly-offset-el-nin-o-s-crop-losses-open-imports-could",
+      "title": "Above-MSP Prices Partly Offset El Niño's Crop Losses. Open Imports Could Hurt Farmers",
+      "summary": "&nbsp;&nbsp; The Core",
+      "crop": "Paddy",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "The Core",
+      "publishedAt": "2026-12-04T00:30:28.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOem42WTVoLS1tVzE2MmJ3WldqMWJzUF9peERKRldvZHBidEY1cE02blJUNkFVeXg0eUlIRkhWdG5tYldPSXNwN0NDOXZhak5IVXliTjN3NHplWEFLNUlHU1JqaGtWSUI5UmM4OXNvcDBWZU5lMXNvWTNhNlNEaER4Z3VBRVJFeFNuZHN0UUtKUTRTOFd0MGtKZUpTRkNIenA5Zno4bmxxZ3F1WW1haUFSSlBZcGxydFJWWkM3bU9Dd2pYYU10TVdMZXJucw?oc=5",
+      "sourceHome": "https://www.thecore.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "press-note-details-press-information-bureau-2026-12-03",
+      "title": "Press Note Details: Press Information Bureau",
+      "summary": "&nbsp;&nbsp; www.pib.gov.in",
       "crop": "All",
       "type": "scheme",
       "regions": [
         "india"
       ],
       "language": "en",
-      "source": "Britannica",
-      "publishedAt": "2026-12-02T09:16:20.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yMDdYU09YbUo5c0c3UHM4THFTdVRnU1RlbHFJdV9MU1NIdXdMR2NYbU4yb1pqRHVRTnJHUGtDSzBHU1dMY1RGLXNMRWFCbUU1dW9TdWpXQzhiMnpBVFdLWmNHdnRObWxUZEhJ?oc=5",
-      "sourceHome": "https://www.britannica.com",
+      "source": "www.pib.gov.in",
+      "publishedAt": "2026-12-03T12:02:08.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcklKSG02aTB0T2pxZDI1SG1YalFENHZYczlQSXJvMlhDcXF1Q1NISkNGYkM3dGp2OGJYV2pWUTloT0phTjhxYnA1ZFphM1Y5Mlo2d2ZucVNkSnFhVG1CM1BJN2FnWldCTFh1a2ZpbkxyYnVabzlIU2U1WmprVXhYVnVhS1duamJVMDVn?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "economics-of-msp-is-india-s-procurement-architecture-distorting-cropping",
+      "title": "Economics of MSP: Is India's procurement architecture distorting cropping patterns?",
+      "summary": "&nbsp;&nbsp; AgroSpectrum India",
+      "crop": "All",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "AgroSpectrum India",
+      "publishedAt": "2026-12-03T10:40:43.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTk5KVGJXMFd2VnJpbTFUeDVpNTJvNWlyMHB4LTd2eTBqOFNHWlFWR1h1ZGh1cWRPT3FueERzWHlYOHRqLWlQT1VGbFE4SGp6YTExMmdkMmlsRkFFODlFNXBYTm1hQWxzWmthaWRaOVA1S3oyR3BFRXZqYW93T1JzcUtfelBGcTdEaHV5aTF2U2lyY1dZVWE5dFc1YUt6RVM3V2ROdlVzQ3Q0bDRhd1Q4cGFpcGdlZE9Kcmt3TnI2YThzODZLZW5ja2RUZC0?oc=5",
+      "sourceHome": "https://agrospectrumindia.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "telangana-2026-12-03",
+      "title": "Telangana: అందరికీ ఎల్ నినో గడ్డుకాలం.. ఈ రైతుకు మాత్రం ఆగని లాభాల వర్షం..",
+      "summary": "&nbsp;&nbsp; TV9 Telugu",
+      "crop": "All",
+      "type": "weather",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "TV9 Telugu",
+      "publishedAt": "2026-12-03T10:00:05.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWJKbzcxUGJMQUpBY3V3Sks1U2EyTkYxYVAwUkdxLWlNOUdrQ2dWZG55LXZhY2U0MEFzWFhFNzhzN2hGcWZxU25FZ3BrOWU4eVVTcjRESHJMYWtYSWFIREgyQm02T0pST1pxS2tOam1qWmR0QXdhMU9WalkzQ21iZlFZbENXNnFESkhkNWE4aW1nUGtKT1dZMjNzQUJHQWdhaUl5YlN4TnlQZU9kTGNv0gG0AUFVX3lxTE90TnF1SE83dzF3TjVaZEwzY29IN0d6MlprSlJjRzZvZGlsNEpoZ2pkMWlPVlZVS0lxMkgzelY2NkpUTTkxNG1kTll0RnJVWHduUFM0Zng5ck9JZFdyYTJxMmk3NDF1alFiZ1k0Tmh3TnVCM3JXSDlJR1p6UkVhZmhWNjh1S3RtTzN5a0xfZzExektZWm1pLW1pTFpsTzJVVDF1REVKazI4RDNYZGJ5VUVfR01Cdg?oc=5",
+      "sourceHome": "https://tv9telugu.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-12-03",
+      "title": "The New Era of Indian Agriculture and Allied Sectors",
+      "summary": "&nbsp;&nbsp; www.pib.gov.in",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "www.pib.gov.in",
+      "publishedAt": "2026-12-03T02:50:46.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUZxUkRCX05waVZTZThYT1g1a2h3NXFOTGlfSFFTS0lTTVBDcTl5eXhQZW03aHNzY0E2R0U1VWs3VXNzN2hYRkRpdTJWeGx6MXB0VEpPMGI2dkxzdmg5bmJnSFZhdDRKODlmLW1hb0wzbDh2N3lQQzNwaXRKWXhBbmlWY09ia2FJRXJvTW1Wd2NSMjhkcnYxTEhn?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "centre-clears-large-scale-potato-chana-and-tur-procurement-to-stabilise-",
+      "title": "Centre clears large-scale potato, chana and tur procurement to stabilise prices, support farmers",
+      "summary": "&nbsp;&nbsp; DD News",
+      "crop": "Paddy",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "DD News",
+      "publishedAt": "2026-12-02T19:16:30.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmI3UWxpcTZRWjZiWGZiZFQwNk5BWFhIWllQdG5sWVdKZ0R6X1Nud1dPdmQxRWFvMGZEYlk2a1JFRG4xTTJUNGV6SWxmVzZCMzlaYnk4cC1KMlZrUjNNVzJvTjM4akRsQzNadnlfalZIREdNZXdfZllGaTkzYnFVc3Fnb3ZOdkJ3QldsUTRpaE4wYWpsTmo4VkVZV2Z5MGgxNVVCQ0ZVblY0a09EaVBPaFpJMmRqSk1ycmlsWg?oc=5",
+      "sourceHome": "https://ddnews.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "pm-aasha-explained-from-msp-procurement-to-price-deficiency-payments-202",
+      "title": "PM-AASHA explained: From MSP procurement to price-deficiency payments",
+      "summary": "&nbsp;&nbsp; DD News",
+      "crop": "Paddy",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "DD News",
+      "publishedAt": "2026-12-02T18:58:07.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnN1eGRtVW9BNGt3UTB4QnBpblFtbVVGRFE4akZ5OWtGaXhja3p0ajc3aHh2a1h2WXdjWEpOYTNTcXJmZ2pidERMazZkMlVlOVEteTBSSG9FUmg1SjdyaTRXRkFxUG9mRktMUGNUQlIwRkQ4TXZnMVlpMThEcDVpQ0E5ckxIRVhodEZ5SkFEVzJNREd2QlFNM2JR?oc=5",
+      "sourceHome": "https://ddnews.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "telangana-1-2026-12-02",
+      "title": "Telangana: కేవలం ఒక్క గుంటలోనే రూ.1 లక్ష సంపాదన..! ఈ రైతు సాగు అదుర్స్ అంతే..",
+      "summary": "&nbsp;&nbsp; TV9 Telugu",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "TV9 Telugu",
+      "publishedAt": "2026-12-02T15:01:39.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZEhOUFNQdkt1Tk5ra0VwaG1Sd0JsNTNIdDlJRFk5Szd6clQ2eU15aHlrcVZpS1FXS2FOMTA4S3ZTcmRsMlRfNHVxZlFnYVpDNWg0a1cyLUQyZWJQRExXemlkYTZOUjdqVS1sYXhydXJpRGFvUGVacTVHaFJDY2ZxMnNzUkxNVk94OVdLMUlUdjNXZlF4TWpVdlVnRWlhMXlvejRRUFRxRzBiZkF4QjBjTXNuWkJsYVRmSFh6M1I1V1AwRGNy0gHKAUFVX3lxTE0zN05LOWtNS2tsVHNKMFc4cEQzWDdOSWxHbFY1Y0VPeDJ5MFFnWkJvQjY5bThoSk9TcTNvQ2pyMXgzbFdzQ2R4Yk1xbjUzUHl6eXNTVTQzV3N3bmFzZGF2ZjlvTUtlTzZFdllOZGxVU1R0SjlOTHh0d0Y5cnRtUDRNeG9CRmw2RzhXc1BzN0JXaF9tcGxyXzliNDhSOUdUc2Y2ZFg1aUpSRVVyUjlrMF8zYm5NdERiQW1NQUN2OV9BaWZZTlNPNFd3S2c?oc=5",
+      "sourceHome": "https://tv9telugu.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -96,19 +219,21 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "central-team-reviews-drought-situation-in-nizamabad-2026-12-01",
-      "title": "Central team reviews drought situation in Nizamabad",
-      "summary": "&nbsp;&nbsp; The Hans India",
-      "crop": "All",
-      "type": "weather",
+      "id": "14-69-2026-12-01",
+      "title": "యాసంగిలో14.69 లక్షల ఎకరాల్లోనే వరి!",
+      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "crop": "Paddy",
+      "type": "scheme",
       "regions": [
+        "telangana",
+        "south",
         "india"
       ],
-      "language": "en",
-      "source": "The Hans India",
-      "publishedAt": "2026-12-01T20:30:38.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemNWRE5Dd1FKT0dHaE1aOHZJakx0RTRQdF9RTWNERTZ6T001VWdKb0gtT1hTT2ZlbkNXNUFiWlBPTHlzRGpGZ0lTaUFua05pNUJzaGR1SG0tUHRCMVltWTRrYlFCOVRrbTRFMVRfWml1SmVHc0owY29uZ2ZJVGVXTVRBX3NnUjY1czBsRVhyXzV3UURHSTJTaTc4Y2trVWYtS1gwME82dHE2bm9wZXdIM1ZqUnLSAbQBQVVfeXFMTnpjVkROQ3dRSk9HR2hNWjh2SWpMdEU0UHRfUU1jREU2ek9NNVVnSm9ILU9YU09mZW5DVzVBYlpQT0x5c0RqRmdJU2lBbmtOaTVCc2hkdUhtLVB0QjFZbVk0a2JRQjlUa200RTFUX1ppdUplR3NKMGNvbmdmSVRlV01UQV9zZ1I2NXMwbEVYcl81d1FER0kyU2k3OGNra1VmLUtYMDBPNnRxNm5vcGV3SDNWalJy?oc=5",
-      "sourceHome": "https://www.thehansindia.com",
+      "language": "te",
+      "source": "Andhrajyothy",
+      "publishedAt": "2026-12-01T23:10:25.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSzFJeW5ZX1dQbGlMVlk5N2hoTzlYa1lPMndBelZrRDRKTXlzdktXT3VqWnFhRHBsTVJnc3o5SVBnWWR0U1pnMmN2QzNseV9MYXBucVlFaVA2TUxmNF82VWdyTzVLbWhNWkpGTDhCaWVyTXU4cC04SjlLNVZ6X3dnaklsbVE4X09aLWRtaVpOWFJPMVlZLWdPLWdKbjBpdkRaZ292SmJFeGVvc18tcDdYR0JmNDFWZjBxZy1lSVptVTBwbnNM?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -132,23 +257,6 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "himachal-cm-advocates-for-promoting-turmeric-cultivation-in-seraj-2026-1",
-      "title": "Himachal CM advocates for promoting turmeric cultivation in Seraj",
-      "summary": "&nbsp;&nbsp; Social News XYZ",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Social News XYZ",
-      "publishedAt": "2026-12-01T12:38:52.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNOElBUjBqcnE5Wm9ualN6WXg2bC1jWFpsSEVFdXBUOXY5SU42VFIwYlFXZUpWeTVSQS1VdWp4NTRES294eWN2Mk5ScDBLOVdOQ1o4NkdiM0NIZTNrZWx6QnJUM20zRU01VnBsMGVwN2RFU19RVmxSMkJva1NDODlqRHdZbzRPemtGM0dNQURDajNSTmtkNmN0RWYxOEZKUmkyYWY3R2ttSTVXOUFjdDI3N0ptdWJRY21UOWZVNGMxTnAzanJxOWR3TVRNYlNuNV9vRzZSRWxhMWRVUzdDMEJnWk9MeGtwYlZQbjZSY180Y2NvbFh5ZnI4VkVuMFRra1hDLXJiY3dTN19MWUpZNmNRX2tuUXh1TlNfWU9UVWw4SDB1VDR5Z3VXVGZSdWZQdlpXaUZreE5jbXjSAbgCQVVfeXFMTThJQVIwanJxOVpvbmpTell4NmwtY1habEhFRXVwVDl2OUlONlRSMGJRV2VKVnk1UkEtVXVqeDU0REtveHljdjJOUnAwSzlXTkNaODZHYjNDSGUza2VsekJyVDNtM0VNNVZwbDBlcDdkRVNfUVZsUjJCb2tTQzg5akR3WW80T3prRjNHTUFEQ2ozUk5rZDZjdEVmMThGSlJpMmFmN0drbUk1VzlBY3QyNzdKbXViUWNtVDlmVTRjMU5wM2pycTlkd01UTWJTbjVfb0c2UkVsYTFkVVM3QzBCZ1pPTHhrcGJWUG42UmNfNGNjb2xYeWZyOFZFbjBUa2tYQy1yYmN3UzdfTFlKWTZjUV9rblF4dU5TX1lPVFVsOEgwdVQ0eWd1V1RmUnVmUHZaV2lGa3hOY214?oc=5",
-      "sourceHome": "https://www.socialnews.xyz",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
       "id": "india-edible-oil-policy-telangana-s-production-push-2026-12-01",
       "title": "India Edible Oil Policy: Telangana’s Production Push",
       "summary": "&nbsp;&nbsp; Kalkine India",
@@ -164,25 +272,6 @@
       "publishedAt": "2026-12-01T12:37:00.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWUlFOTRSTVQydmloZkNCbFJJd2pxNW1MSV81ZDA3SXFUcGNLTFFXVm1EMmN4bHBtdkJ6Z2lDd19fTF9WTUNyRTZIbXNjUml6Z3RtMVQyNUFnbmZvdURFU2JFNnRvamlMV0tfdElqWFNySXVQOGs1Wi1fWEhsMzBSWDFXWV9sZmVfUFB2R2h6cmN6ZWNVNS1lMm53eDFWdnkxSm5BOHRTdUhXSWVXdlhyOA?oc=5",
       "sourceHome": "https://www.kalkine.co.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "crop-loans-8-hindustan-times-telugu-2026-12-01",
-      "title": "Crop Loans : రైతులకు పంట రుణాల రీషెడ్యూల్.. డిసెంబర్ 8 డెడ్‌లైన్! | Hindustan Times Telugu",
-      "summary": "&nbsp;&nbsp; Hindustan Times",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-01T12:10:56.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdmNsNHRxdGowQTZkV1hqTTM4S05WQm0tUnlBN1BsSW1xQy1OS2FBUjRnb1FBZlY3MkwwOFBjNWlRbnRNYkdMbVY3RldGU2ZsdDItLWVxS1NMZUpzRFYtU2NwakJOYnROVHBCUEJoQ0VfdjJBaTNVZk5aRk1ORVRzcVpsYnBYM0tzVGpiZ3BRRUhlLTdNNlA0azFSVWx0TUh0MFdUeUJmaHN0cUFIdXV0Zl9URENNSzRyVkRvR1ExM3hTRUwzVEpQdk5NaWZLc1RSMEFtOFBmYlg1eFhtMmtPbdIB5gFBVV95cUxNZTBIWHJ3Tkx5QnRYcjRWQjVqYlYya2h5bVlWa3BYVGhBTEljeS1DSy16TE1uSVRLa01JbGVmbVhhdTdmV25EM1lUS29DZXk3eEo1WVJqX05TY2Z6ajd6X09fZW5KQUpoNGNXTDFVWXJ6amFxclhrTk9SOXgxaHZZNWgtU052cXI2cWJlR1ozTEhvb1ZONmJIVENJRlZSQnBSNFYwWjhJN3l6RnZLUF9OcUJZMXpWUTlJVTdqVVZiZXQ2RHVTUmh0MGgyOG8wc1BmQktQSlR2ejh2aEZOMDdWTnd3QVVPZw?oc=5",
-      "sourceHome": "https://www.hindustantimes.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -244,19 +333,21 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "press-note-details-press-information-bureau-2026-12-01",
-      "title": "Press Note Details: Press Information Bureau",
-      "summary": "&nbsp;&nbsp; pib.gov.in",
-      "crop": "All",
-      "type": "scheme",
+      "id": "corn-city-2026-12-01",
+      "title": "Corn City: దేశంలో మొక్కజొన్న అత్యధికంగా పండే ప్రాంతం, అతిపెద్ద మార్కెట్, కార్న్ సిటీ గా ఏ నగరాన్ని పిలుస్తారో తెలుసా?",
+      "summary": "&nbsp;&nbsp; Asianet News Telugu",
+      "crop": "Maize",
+      "type": "market",
       "regions": [
+        "telangana",
+        "south",
         "india"
       ],
-      "language": "en",
-      "source": "pib.gov.in",
-      "publishedAt": "2026-12-01T07:10:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaTBmbHptbEE1b3NqaTNKUkttUzZiU0lyRzI0TDJZNXc0U2ZGWHpISWJyUHFZSTJXNmpVczVGSHhaWUtGY3VvRncyemNTc0NhMy1OTkc3Q1dtZXVUYjBlUlUwX282NmRSOFJNakh2WnBPUTVRN0N5SHU5eXFZNDVOWDZ2RWVaUQ?oc=5",
-      "sourceHome": "https://pib.gov.in",
+      "language": "te",
+      "source": "Asianet News Telugu",
+      "publishedAt": "2026-12-01T09:47:50.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ3VEWkQ0a2F4T3c5dTFSaWE0MnY5YUxMZ0NpaGRmWHd3dkN2NXpZcktITm9Yc3hxR1Y4NGk3S1ppbFZoYWdzOGlqdjJwQlR3dExXbU5pRFhhZThreHI4UzRSM3dxbXdJa2dfOXNBRnc1blJhZWNFM2ZzSDRtd2tPSzRpLWdnU1lyaTZNQ0VpQml6UG1acWdQOTJGVEN5UFN1dHItUWJoYUlvdVd5RmNZVEtaVnBydE9FOTAwNHkzNHFZaUpGV2FNX09TRWljdU5scFBUMkExanpibkhY0gHcAUFVX3lxTFBDdURaRDRrYXhPdzl1MVJpYTQydjlhTExnQ2loZGZYd3d2Q3Y1ellyS0hOb1hzeHFHVjg0aTdLWmlsVmhhZ3M4aWp2MnBCVHd0TFdtTmlEWGFlOGt4cjhTNFIzd3Ftd0lrZ185c0FGdzVuUmFlY0UzZnNING13a09LNGktZ2dTWXJpNk1DRWlCaXpQbVpxZ1A5MkZUQ3lQU3V0ci1RYmhhSW91V3lGY1lUS1pWcHJ0T0U5MDA0eTM0cVlpSkZXYU1fT1NFaWN1TmxwUFQyQTFqemJuSFg?oc=5",
+      "sourceHome": "https://telugu.asianetnews.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -276,119 +367,6 @@
       "publishedAt": "2026-12-01T06:34:00.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMFM0U29VZEpLSERsUmFOUTRqd0lnZlB0cHhUNFZjWm10R0tNN1l2VjRSLWhFcDduT1hEUmJCSDNiQ0lfbzN3ZVdnMWhCcVZXSUJpc1pjMms2TVh3bGl1NnJYR0VNcnhHTzZqUFR3SnJEalZJVThzQm5jUGxSaWF4aWpXVmpvQ3h1M0kyamJyVm5jM2tKakNNMmNnSEtHWHVibGNNMFgxMXFnNWNvY01OZE5vanVwQ0lWY01GX3lnVlpsc00?oc=5",
       "sourceHome": "https://www.reuters.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "20-2-5-2026-11-30",
-      "title": "గోధుమ, వరి సాగుకు స్వస్తి- 20 ఎకరాల్లో బంతిపూల తోట- రూ.2.5 లక్షల ఆదాయం",
-      "summary": "&nbsp;&nbsp; ETV Bharat",
-      "crop": "Paddy",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "ETV Bharat",
-      "publishedAt": "2026-11-30T17:27:51.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcGgwa1UzXzB6ZGxac1k2dS10R28wYkFOQnhCd0R1LVJQX29POUc3cS1LX3B4MENrcWs2WXRIcUM4NjRpRkY4SjI1US1WUkxwdHcweGktNXM2cjNvejJZRG1DN0s5b3pHM3FLZUFDb3RPYjAyTVdEbXVVVmVacF91Q1lObXpRSkRWdEwydmR1emlpa3FEZDVYMlhKRzZzLVJrTkhBTWJRb2R5dWt4alBmOGlMckFpLXVadmxhY0xHSlJydS1QWk4zRXlZbDAxX2E2dWxETFlMT0ZQZ9IB3wFBVV95cUxNZkhRZm55Qm9NbTk0Y3FLZkZJQmU4My04UUIzNDh3cHU1YUFJTjY3SXV5aUNkTzhlX0tRamRWNmxzd3JwTzFOVno5Y0hkRUpiU0tma0VObG9fdEZZMW45TmxvSTlTM3FHNGxzX1U0NkV1Y0lVZzNJRXlRdklZczNGekpwUXVRRFc5X2hYbVlYTlNoU2RsTVJZdFF6Y2V0VnFXamtaaE5aNk9QT29yTlp3Zl84UU90SlA2MmFKM1YxcUFLTGpIYjZxQWh6d1VjR2liU2JCRUZlWFJrQVFJUWE4?oc=5",
-      "sourceHome": "https://www.etvbharat.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "tg-encouraging-farmers-to-grow-different-oilseed-crops-agriculture-minis",
-      "title": "TG encouraging farmers to grow different oilseed crops: Agriculture Minister",
-      "summary": "&nbsp;&nbsp; The Hindu",
-      "crop": "Millet",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "The Hindu",
-      "publishedAt": "2026-11-30T16:28:49.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOazZBUjVERmE1LWZ6ZkxBVWlWcllBWjFtTmJBWDlJbnIxdUoybmRtNnZkZkl6MDhyNE5CZnVZUURtM1JVVXY1c3k3Tm5YUjZFNmZLTlh6ZWhlcGs4eDhiX01tNnRfRmdwdE5CRDZySHoxU0hyYUZvd0xBWWZjbElvb0F1ZFNIZkV6MExmdVBpdWtIOGpESzFjUE1sQmlYYVZxU0h3cHR0ZzZ2enJnNlpvQlZWbHowN1dBLXFjZUlwd3FKX1hOeHRSRnBMdXlJOW1MZUdfcDZsR3I1QdIB4AFBVV95cUxNQ3I5dHpJbjVRWnlHUzVjTmtoT09YRjkzTEstSGtrdnluQW9BMnhoWlJZa2E1ZDNhbWExT3Z3NFM1WkVzQWRhY3JTSlFtSU9ndW9ySmU0UWJKd2JOSDBKVmJ0dEo2ejAxbW9oTURPUGlRM2FGN0xvREZLblZTSThuVlVBbERTbGJFejBYeTdYaFRyMkZoSWRLa2Y2dFozYWs4UUtfNnpidV9NUXpUZ3ZudWgzbXdmeHJjV0hLNVpWWTNTOEIyWlMzdWJVU1BuWEx6M1BoLXAxSWE4NVJLb1Jmdg?oc=5",
-      "sourceHome": "https://www.thehindu.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "labour-shortage-delays-cotton-picking-in-adilabad-2026-11-30",
-      "title": "Labour Shortage Delays Cotton Picking in Adilabad",
-      "summary": "&nbsp;&nbsp; Deccan Chronicle",
-      "crop": "Cotton",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "Deccan Chronicle",
-      "publishedAt": "2026-11-30T15:50:22.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcmF3cGZyRzMwVE9GN0dSQkdvUzA3eXExbVNuNTdzYXM0M3BHZjhuS1FiUXVkRDNxd2FkRFh5dnI2SUttUVR5aTdKcWhQeGhia2lzdU1PcmFTY1FoVFB1N1pDRlpIS1UzSzk3YUxyeUd4NTRiaEpiam5scEhwN3FMQ2RzT0wydzgxa1ExXzdISGtnSmVMYTh2LVM3Q1FXZnhqRkphQ1RNaFJiVEMwcHlpTEdHcUdkd9IBuwFBVV95cUxOT0tBZGx3am1LcDZ4V0s3SDZVN2FmelBka3VwSmlLT1g2M2NxU0gzWG5GRjc2WFFITmw2NE5NSWxjUWRlNkROa0ZfM2hTVEczdjZaN3pRajZ1b1hwd1RBbGlLNGVWSzR4MjBMblc5cjJyQVJ2bDh1R09ISTJnU1h1Y3g1TGh5RzZqZ3BMclExZXFVQzA2MHc1a2Z4RzhWTjBfWkRtSjg0d3R1NzhkVlptWFdBZHlhQTZ3SFRN?oc=5",
-      "sourceHome": "https://www.deccanchronicle.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "ivpa-global-roundtable-2026-opens-in-hyderabad-with-focus-on-edible-oil-",
-      "title": "IVPA Global RoundTable 2026 Opens in Hyderabad with Focus on Edible Oil Supply and Price Risk",
-      "summary": "&nbsp;&nbsp; Newspatrolling.com",
-      "crop": "Paddy",
-      "type": "market",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "Newspatrolling.com",
-      "publishedAt": "2026-11-30T11:32:40.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkJVZTZhMGVPeTJ1dGRCSFRRUG5mQ3ZGd2lZTDd3TE9SeURVdmVubVlXUHdTbjZHVE1KT3djWlNnTTJRTkQ3dHljX0pjLVBvQ0dINmNPc2Q0Wkw2RzhzT0dIRG1XOHRqZ0hWUzNEN2dCdDh6SlpDdWd0SHpqZUlNQ01HdVdOMlg0ZlcyODRla1BIeVNLQkdEbVlaNEpiR2tMNk5faUFCTHJWbDVQcHdfTnpYTGRiSUd0RjF6d09n?oc=5",
-      "sourceHome": "https://newspatrolling.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "india-s-next-agricultural-revolution-will-be-ai-driven-jitendra-singh-20",
-      "title": "India’s next agricultural revolution will be AI-driven: Jitendra Singh",
-      "summary": "&nbsp;&nbsp; DD News",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "DD News",
-      "publishedAt": "2026-11-30T05:38:20.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnRlYnh5MXRqWUlJMkU1YmVBZ2prVy02UXlVZUlMV0FtZzV2TVA0TzRkSUM4OHd2Tmg4a3VfRXgzbVhBMXVOSDJCTVVkN2Z5ZGxWWXFkOTNBN0RaMUZRbU1UeW54MHdiSjM3ckg5RXEtcGpHYVFQcGp4UHVhRUJuSGh4WEQ1ajZGREhnMk9ubDIxUUtOMDduMi1n?oc=5",
-      "sourceHome": "https://ddnews.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "rabi-2026-6-2026-11-30",
-      "title": "Rabi 2026: యాసంగిలో వరికి బదులుగా ఇవే పంటలు.. 6 లక్షల ఎకరాల్లో సాగుకు రైతుల ఆసక్తి",
-      "summary": "&nbsp;&nbsp; HMTV",
-      "crop": "Paddy",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "HMTV",
-      "publishedAt": "2026-11-30T03:37:34.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPejBjd1JWdHdpMlp6VGZJSXdORkI3ODNFbXRFc056WEY0cnhhMktlYzlaU0ZjeHZvM3RwREtkMjNraGFxd1hOQVMyZ2xEWGhUMVdBM2JWbGRDWjdNbl90blFheXVld0hzS21ZMDdra1VGVnVxeFY3d0xjZUF6Q05SbnN4Q3BmN080VGlNLW9LNy1FNnVqQ1FlUDRqOEg4T29qajU5Vmw1WUpRVWNibXdCcEsyTWpHLUHSAbwBQVVfeXFMT25KRUhNWlptanFMQW5sY2tWOVFPQ1RtcnhVbzNuaXhRZEw1OUVDRG9IUjFoZG1TQTJjeTFYTDZ0bG1lNXYwUmFTX3RRbHBENkhQZGpsNUpKY2YzTE81ZDVVR252cFB6NjNYbjlkMkZPYW5Zd1k1TE84VzNHb0NuWXo2aVV2OWdaaTNsNDVRVnRDUlNiRFdMZ0ZiTF9QVmJKdVlyY3ZuYjlCY0o2LXFrQVRZM0ZSNkFiYUJZTjg?oc=5",
-      "sourceHome": "https://www.hmtvlive.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     }
