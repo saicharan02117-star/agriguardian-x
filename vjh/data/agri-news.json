@@ -1,9 +1,99 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T07:56:15.340Z",
+  "generatedAt": "2026-12-07T08:43:50.547Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
+    {
+      "id": "agristack-india-s-digital-push-to-transform-agricultural-service-deliver",
+      "title": "AgriStack: India’s Digital Push to Transform Agricultural Service Delivery",
+      "summary": "&nbsp;&nbsp; DD India",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "DD India",
+      "publishedAt": "2026-12-07T06:56:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnYzV2Njell2R2RHWUx2cTExNllLZUFybmdyVEMwRzBFZlMtWExqYl83cnVYT3FlbmdzQmhjSTNTVnhxTWhPcDR5S2xkNUlYU3R1TWhnaFduUHlabzhQcFJGVzQ1OGFwMktZb0tLTjRIWjREbEJDWHFud05hQlhVUUpLS21JUVQ3eEtpcVRjT092UVlQZl9ST0VtLXhuRXlOVlBOTzBn?oc=5",
+      "sourceHome": "https://ddindia.co.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "atmanirbhar-bharat-india-s-case-for-pulses-and-oilseeds-diversification-",
+      "title": "Atmanirbhar Bharat: India's Case for Pulses and Oilseeds Diversification",
+      "summary": "&nbsp;&nbsp; The Policy Edge",
+      "crop": "Pulses",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "The Policy Edge",
+      "publishedAt": "2026-12-07T03:07:31.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3Z1My1BR04tQ19XUG93T3FSd2V3Q3Y1TlhldU9CNlh0NHpwLVg0UWt4VXlTX1dkWEN1Ym9oMzZuVklUeG9xZjB6LWxlOHVSLTZIam9rbFFZbk1WNEhCVXEzX0JPQm56V1U1VW4yT183b25HdlFjVElCcUs5dHVidDI3SExaa1Rkc1Zjam5hU08tb00zb1BOUHhPS1hRcDQ?oc=5",
+      "sourceHome": "https://www.policyedge.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "2026-12-06",
+      "title": "‘రైతు భరోసా’కు ఎదురుచూపులు",
+      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "Andhrajyothy",
+      "publishedAt": "2026-12-06T19:50:29.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeWlhYUxtam9oelgyb3ZFTm8tbUw2NElEaXJQdFo1Z2xTT2NpV0E4OHRTLXZmNENmTXVnblBhRG90N2lDdUJfVnlsUG9NOFN5YUtqWDhDZ3AycWItNl8zSmhvbzRhamk2bmQwdFJCbFNRSWxvLU80Q3JMMF9JMDQ0TVVyMnZPdF81aEdkWjR2czFFSlFfUG8teQ?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "kumaram-bheem-asifabad-2026-12-06",
+      "title": "kumaram bheem asifabad- ధర ఉన్నా.. దిగుబడి లేదు",
+      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "crop": "All",
+      "type": "market",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "Andhrajyothy",
+      "publishedAt": "2026-12-06T17:27:16.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdzczMUtJM0lGemhjR3FKNjU3d0xEbFVhU0Z1NlFIZFVJY0N0VWxzaFRRYkxRNy1WOERsMEhPSG9vczF0X2ZmRnF2Qzl2SGVZcnh2cW5INi1sQVJMWVFtc1JpODc0VUdVYzR4RzJnWmNONU1Kb1ZJNTAwZVhhUF9kNGNvLXZSb2Uy?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "bharat-develops-four-new-wheat-varieties-to-beat-rising-heat-delayed-sow",
+      "title": "Bharat develops four new wheat varieties to beat rising heat, delayed sowing and water stress",
+      "summary": "&nbsp;&nbsp; Organiser",
+      "crop": "Wheat",
+      "type": "scheme",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "Organiser",
+      "publishedAt": "2026-12-06T07:53:44.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUTFJUFV4bGZ6VlFvTzBkNHRKQWltZEE3Ung3SVFzekVBSzFjTW1jSGVIeVFkci1ES0RaamRDVnV5SXZieklXdU5jX0RvZjFOS2I1bm5BWEtYRzdyZFpQLVprVW1fbEI3c0RuQkxSRWRQeDU2cDQ5OVU1Z2FwV0RBQjZNZi1Oc0dfdnBjUXhxR1NoakZsdTZpTEVSTGZudGVfMko4bGZVMW9IUTVPbHJtelNvVnQ0Ukx3cTBXRzJUQnB4SHlDdVFXM1RPemQxbUpweDFTN1pNNNIB3AFBVV95cUxQYmx0a0Q5QVZwZzg1cWRESXZRM0ZBYm40ZUo4azNpT2F1ZnkxRTYyNFNpb1RITWVyQmRYeHE2d1pKU0dZNjU2eEtxRFlUdkFHZUxCRkdTQ0wwY3UtZUZUU3ZFdlh5Q1VhTmwySnZja1Q0N1NLREstNnVnSkNGbGdTUWhqd2h4NVYtejlVZEc5X1pfdWpJV0VEZnZkWnVpVWdCTVlxaDlRdVFMLXVVTVIxYmRodms4MWJWNmdETHVaWmtBdUFUSVhzZXo2cGlqbnY2bTM1T0trZy0yTUpC?oc=5",
+      "sourceHome": "https://organiser.org",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
     {
       "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-12-05",
       "title": "The New Era of Indian Agriculture and Allied Sectors",
@@ -22,38 +112,38 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "2026-12-05",
-      "title": "గిరి రైతు పంట పండింది",
-      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "id": "project-unnati-strengthens-farmer-livelihoods-and-long-term-viability-of",
+      "title": "Project Unnati Strengthens Farmer Livelihoods and Long-Term Viability of Mango Cultivation in Andhra Pradesh",
+      "summary": "&nbsp;&nbsp; www.uniindia.com",
       "crop": "All",
       "type": "scheme",
       "regions": [
-        "telangana",
         "south",
         "india"
       ],
-      "language": "te",
-      "source": "Andhrajyothy",
-      "publishedAt": "2026-12-05T17:31:28.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzlEQ2tCVWZyamtacGhndmlPSDg5em1pckFzZEw1QkZDOElzaUJrdm1EaHFaY1ZZUlFObVdoSkI3ZDQtUDV0dUtyY25YOTlYcEN0TUc3WWhSYWxBNllILTA3SnAxRmRCSXRmUVk4dnJHYUg1azRCVFRBQXZGMUx6MldLbVdvY041bU1BQ1pmY1ZNNVIteDFDY0lSOFUxdGZxWTRNNUppYzVGMzJoanc?oc=5",
-      "sourceHome": "https://www.andhrajyothy.com",
+      "language": "en",
+      "source": "www.uniindia.com",
+      "publishedAt": "2026-12-05T17:51:52.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSzFMZ3c2ZjZjSF9XNWJUSmh4Mk8zZURTcUVhVE9DV2JkWG1tUWNKSkxPMUluUTdWSEhmT2lTd2ZLMHFZVHdIajZjRTZjSjhYNjJkTWlEUUE1YlJpUTZPRXBZaHA4dEJXaGdQMzBrNll6bUs2aXhTVmMwZ2hjYm5JczNyNG1seGxuenl4V2J1Mm9NMzAzcTFJcmZEckxFeFFaVjZUOGtzTlczclZiN1VHb0EtRmw0MEw4di1XbmxrTGZxck9fUWRNVGZ3Z3IyeGJCUVo1WDNkR3BQTXFWM2tPMXBpS0xiUVE?oc=5",
+      "sourceHome": "https://www.uniindia.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "india-creates-11-64-crore-farmer-ids-ahead-of-target-under-agristack-202",
-      "title": "India creates 11.64 crore farmer IDs ahead of target under AgriStack",
-      "summary": "&nbsp;&nbsp; IANS LIVE",
+      "id": "icar-promotes-climate-resilient-aquaculture-to-protect-fish-farmers-2026",
+      "title": "ICAR promotes climate-resilient aquaculture to protect fish farmers",
+      "summary": "&nbsp;&nbsp; The Times of India",
       "crop": "All",
       "type": "scheme",
       "regions": [
+        "south",
         "india"
       ],
       "language": "en",
-      "source": "IANS LIVE",
-      "publishedAt": "2026-12-05T05:58:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNlJ2WXU1QXdkYWp3MnhReC1hSXJEMG9yU2w3YktLeURzdjkzejRNeVZ5clV4YzBGazRSVUZOaEdUOEVQSXFGc0lGbUVTUmpPOHVtQlJiU20telhNcEp3TmFKLXdHOWZ6VmxCLVFkYTZVS0hxZ0RDR0NEM09FdjdlQjZfREFacVE1MGFiVVVYT196bTItcWwxYWpSQ1gzTlFsQ1ZHemF3?oc=5",
-      "sourceHome": "https://ianslive.in",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-05T01:58:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQVRfdmJ4N25UQ1gyRlZXS08wVjBvdGhUTEtNelo1T0V6UkJNRVZCd0dMdGwtbEc5ZHJhbENCaFdHdUZaS0o5UlBwaVhyamhtb1BndEdfY2ZVUzAwc2JualJ2dkNSRlpsa2NhSHhSQnpQbUZMSHRJSHY5OFdXZnpnYWozWkpIVVZGRW5MYkVfU1ZiZmtPM1NCdHlZVDM1MV9SVVZIZWlGMFFFV05vc2ZaVzVzQTZyVnJFNlZDU3BNQkVSVS0yY2NxVTNvUFJXVjZMOGFHQtIB2gFBVV95cUxQR1BoN0JxcGhCWWZoWTEwaHNSb09ZMllOSHhmQVdlV1JwY0hFQnBIMUtPTUI3eFRTX0dIRTVEYVRXVzlnRjIxelhYT1V3V0ZwbVgtcTJxaC1kN3RZR2UyeGxYbFdvSFNHUnRCLTAxTVVjUXA3WmFsdzctX1dvRl9uTzBhYWdNM2IzMFY1ZURURk1SSGdOLUFEUHc2UFRoZG9QMzhoNFJ2R19ZWUhieDIyemRkVXYtcWZiWGFXTlFrWFJOd3JpRXBFeVM3WlRpQXEwRC05bDNzenJVdw?oc=5",
+      "sourceHome": "https://timesofindia.indiatimes.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -96,36 +186,21 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "pm-aasha-explained-from-msp-procurement-to-price-deficiency-payments-202",
-      "title": "PM-AASHA explained: From MSP procurement to price-deficiency payments",
-      "summary": "&nbsp;&nbsp; DD News",
-      "crop": "Paddy",
-      "type": "market",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "DD News",
-      "publishedAt": "2026-12-04T18:39:19.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnN1eGRtVW9BNGt3UTB4QnBpblFtbVVGRFE4akZ5OWtGaXhja3p0ajc3aHh2a1h2WXdjWEpOYTNTcXJmZ2pidERMazZkMlVlOVEteTBSSG9FUmg1SjdyaTRXRkFxUG9mRktMUGNUQlIwRkQ4TXZnMVlpMThEcDVpQ0E5ckxIRVhodEZ5SkFEVzJNREd2QlFNM2JR?oc=5",
-      "sourceHome": "https://ddnews.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "press-note-details-press-information-bureau-2026-12-04",
-      "title": "Press Note Details: Press Information Bureau",
-      "summary": "&nbsp;&nbsp; www.pib.gov.in",
+      "id": "hindustan-times-telugu-2026-12-04",
+      "title": "ఇన్వెస్ట్ తెలంగాణ గ్లోబల్ సమ్మిట్‌లో ఫార్మ్ టు ఫోర్క్.. రైతులను పారిశ్రామికవేత్తలుగా మార్చే ప్లాన్! | Hindustan Times Telugu",
+      "summary": "&nbsp;&nbsp; Hindustan Times",
       "crop": "All",
       "type": "scheme",
       "regions": [
+        "telangana",
+        "south",
         "india"
       ],
-      "language": "en",
-      "source": "www.pib.gov.in",
-      "publishedAt": "2026-12-04T15:16:37.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcklKSG02aTB0T2pxZDI1SG1YalFENHZYczlQSXJvMlhDcXF1Q1NISkNGYkM3dGp2OGJYV2pWUTloT0phTjhxYnA1ZFphM1Y5Mlo2d2ZucVNkSnFhVG1CM1BJN2FnWldCTFh1a2ZpbkxyYnVabzlIU2U1WmprVXhYVnVhS1duamJVMDVn?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
+      "language": "te",
+      "source": "Hindustan Times",
+      "publishedAt": "2026-12-04T10:37:21.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWlFMYUEzT3NPdWhsM3Y5RjR2NDFGNnkzM2lTMUZYUURwRHBtVWU0UnQ0VU51SnBBYkpLbmxDRXl2QWF3ME9Ha0diTlVIaVc3Y3l3RzV2clNEOWpibmYxYVpBSlFURU9FNDd4M1dUUGprR1FSSlF3MUhQSUJXM05yUklVemkwOV9rWVF6bzdVM2tRVWdwNFluYXQ0VWNKc3FweWxjanhzRllsbklJZVpYRldTOWkxNUY1czZSUTBlbHJHaE5YbE5VMHhnbTFHS25tUWdvbHpzQlpVbVlWQmRfRUFaZEtSaWRQYmQ0czkxYkFPbVdP0gH6AUFVX3lxTE16WjdYYlhxQWFqY0dpWjhqb0FQMHQxN0xGRHc2d0haOXNPNnRYNUtFWUcydVhYUmJFc1ZISTlKT0NPM1poN3JiNDNTbkRWOHFpX3l2c1JvaHdSeDVkaEsyRWRZb2w1N2dyb3dtX3FnaE54bnBidkI5cnBqOXh5ODEyX00tbVAyNTdGeFBXOFA3MFhTanBHZ1Y5R3NRUFVJU0x0SlNGNzI5ODJYVE9RNndlbUhtY0FlUDVPMS1RS2dZb0g5NG9mTXBBbjlNTmZXUWZxMktDWld0LUFNZ0oyN3B4UzFkS1plSk00MlR3ZVhqX2hrQmc2a053T1E?oc=5",
+      "sourceHome": "https://www.hindustantimes.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -145,43 +220,6 @@
       "publishedAt": "2026-12-04T09:24:54.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVVFzSVpLMmpJQzNFazl5RlRSUmFOQzhDYlB1RllJMkcyLUFoTFI3Y0doT2lvd3p2QUotbUp4eTQxYnM3SE1PTnlWc2w2RnlVZ0I3ODhVRkpVRnFKN29nbEVZRUpGUUlPMGl6MTllVDNwMlV0eDMtU1ZaWWZOaXhiS096eVhBSXhqQlp6SDdENGRydHgxS2hVWkRjN1BpTGRxcXFpS3dYNG1SUlRCRVY4WEVOUFVaQ0R6SEJZelVyWlgtQVBCMkxkRVVIaTFXQlNtZjU2YXJYUldkZk9naUtqZTI4cFNtb3PSAe4BQVVfeXFMT3oyTV9qYy1kT3dDMmVjNDFHWGs1eTk0V0lQalVyUlgzQUFlbWZUSjBzajIzTlY2c0ctWWdIcU9EUmJsMlE3cElpWHFYY0tRVkp5MEtIWEFKQmtVdWdURFgxUzAwRHpzQjBBUEpXR05qNnQxNDBYd1RGTDItQnFIWld0YmNkNEJsSjdZZ2xYZDRUTHQ1c1ZaMXVwRGdkeWc4cUZpNmc4U0FnSlluRGtOb18zUzVDNzVDakFFMjJpYlQ5VXFmSkE2THNvbTlIZ1d5eFZKRmlYZGJIRnZJTWJ6M24tcDBNcmQxbUR4THN5UQ?oc=5",
       "sourceHome": "https://www.thehindu.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "tightening-supplies-could-add-hustle-and-bustle-to-grain-markets-2026-12",
-      "title": "Tightening supplies could add hustle and bustle to grain markets",
-      "summary": "&nbsp;&nbsp; Farm Progress",
-      "crop": "All",
-      "type": "weather",
-      "regions": [
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "Farm Progress",
-      "publishedAt": "2026-12-04T08:03:36.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYWp1SWZiVzdNRTZ3cVdFaTVWZ2RIa1B4Ym1UdGI2b0phWG9VVTNBQ2xWcElvbjk1b013US1HRFd5ZEFRVXFid1ptX3VVQXN3MGFmdldTWWdEZXNGenozaUxyQWxhbHdld2xKRndPOWd0eFZHZ1RXZ0lqdHMtTDlLT0xqQU1QVm5xN2hPS1pFSng5Y2J5RW9Sc2ZpbXl2M1hsRzV1T1hR?oc=5",
-      "sourceHome": "https://www.farmprogress.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "telangana-2026-12-03",
-      "title": "Telangana: అందరికీ ఎల్ నినో గడ్డుకాలం.. ఈ రైతుకు మాత్రం ఆగని లాభాల వర్షం..",
-      "summary": "&nbsp;&nbsp; TV9 Telugu",
-      "crop": "All",
-      "type": "weather",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "TV9 Telugu",
-      "publishedAt": "2026-12-03T10:00:05.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWJKbzcxUGJMQUpBY3V3Sks1U2EyTkYxYVAwUkdxLWlNOUdrQ2dWZG55LXZhY2U0MEFzWFhFNzhzN2hGcWZxU25FZ3BrOWU4eVVTcjRESHJMYWtYSWFIREgyQm02T0pST1pxS2tOam1qWmR0QXdhMU9WalkzQ21iZlFZbENXNnFESkhkNWE4aW1nUGtKT1dZMjNzQUJHQWdhaUl5YlN4TnlQZU9kTGNv0gG0AUFVX3lxTE90TnF1SE83dzF3TjVaZEwzY29IN0d6MlprSlJjRzZvZGlsNEpoZ2pkMWlPVlZVS0lxMkgzelY2NkpUTTkxNG1kTll0RnJVWHduUFM0Zng5ck9JZFdyYTJxMmk3NDF1alFiZ1k0Tmh3TnVCM3JXSDlJR1p6UkVhZmhWNjh1S3RtTzN5a0xfZzExektZWm1pLW1pTFpsTzJVVDF1REVKazI4RDNYZGJ5VUVfR01Cdg?oc=5",
-      "sourceHome": "https://tv9telugu.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     }
