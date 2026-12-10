@@ -1,116 +1,161 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T11:48:27.401Z",
+  "generatedAt": "2026-12-10T14:41:23.438Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
     {
-      "id": "2026-12-09",
-      "title": "వ్యవసాయాన్ని లాభసాటి పరిశ్రమగా మార్చడమే లక్ష్యం.. గ్లోబల్ సమ్మిట్‌లో మంత్రి తుమ్మల",
-      "summary": "&nbsp;&nbsp; Andhrajyothy",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "Andhrajyothy",
-      "publishedAt": "2026-12-09T11:08:04.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeEZmZUJxd3V0bXAwSS0wU19wUDhENWYzdzFqNEE2X25XSnNQVDc2WVBVVTRTVXl5R2lMQmo0Qkhxd1IzdkJPRllBM2NEaHNXS2IwZEQ4enRMUFgwZmRwbE5XMjdRV2g5RG9Ra0tadGdjalBQVU5HcUdSY2NxNFRqMGIwNkZ3RW8ta1E1SGlvZnBmaEhYU2ZRWjZkMWxzRmRKekx2RjlhVnZBRHNnWVNhOGRTMU9oYnF0eVR3ejQtUHI2WS1SZU5lR0xVQUpsaFJlcEZPNg?oc=5",
-      "sourceHome": "https://www.andhrajyothy.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "cabinet-hikes-msp-for-copra-by-over-rs-400-a-quintal-for-2027-season-202",
-      "title": "Cabinet hikes MSP for copra by over Rs 400 a quintal for 2027 season",
-      "summary": "&nbsp;&nbsp; IANS LIVE",
+      "id": "focus-on-soil-health-nutrient-efficiency-and-market-intelligence-for-nex",
+      "title": "Focus on soil health, nutrient efficiency and market intelligence for next farm revolution: ICAR’s Jat",
+      "summary": "&nbsp;&nbsp; The Economic Times",
       "crop": "All",
       "type": "market",
       "regions": [
         "india"
       ],
       "language": "en",
-      "source": "IANS LIVE",
-      "publishedAt": "2026-12-09T10:54:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWHRRajlOdncyVDNaSW9IM0RHTlZYaEsxcHFBUW1nT01XN25MZGVsOXM1WjhOUFYtdElHeUhKd1ZRM2RqOG03WGotemM4TXRXZGphcGVVNk5JQWdMTjZXd3p4QjZ0UmlwRXBaR0JtcnZ4YWZvTUFLZFdrYWtpUE11elZKdENIMEtTeDFDcElCY1FzOFRNdlhCV3JCV1Z6R0lVWEVqdndHVQ?oc=5",
-      "sourceHome": "https://ianslive.in",
+      "source": "The Economic Times",
+      "publishedAt": "2026-12-10T09:39:45.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNejRMV0RUX3VyNlc4OHFoeW05d3p1aDk2ZjBpZ2tUVmFfcktnVFpqdHhrM1hxdV90VW9zRHl5WVpkWDgtRUVTSU04MjFVXzRpbm9pcjc1MG9ZMmNtSUpzanBmWmlpdElhcXFTUGt3Sy1rNmdFczBhMU1GQ0ZfZnN3YlRxandVRHZPMWZ3YTZOcnZGb1B2c2hIS1hrUUticFA5NU5OZERGc0htaXJlejVudkU4Q1FEd2pONnBmWFJaQkRRSnFiUE94bnBBbmlVeUdGZFdXMmFYN20zcWlZa2gtZWQ5VC11cm56ZEV1bmtyWVJmallFMWZ4eDlLN3ZvZUdqNlFCWE1rTWl0Z9IBjwJBVV95cUxPYjhVTjJoTlJOZDA5QVllM1JwRko3c2F3ajJBVUVRa0RHdXE0bVYzR2Q5QkZMUmEwM1FaTmhRVDhrNXNzeHFFYkNBcGYwR29YanNMcXh6Q0YxZFRfQnZFcUU0ZTFVdnU3VmVwRUJFVlJrbmp4aVBOdklqQTlYQjFFc1R1TGF3YklNWHBzbnhtVVBNVGtjci1iWXo3WWtiZ0R6M05weDQ3WENyS1lsTjhjak5zTVlSSktJWk1uODl4WkIyVXB4UDRsRlZiQjYzQXp4LVFZRlQ0eGpySGZlNWNjZ1c2aDMyQy1MeGI4ZVFiMjFadk1Vd2Y4U042eDZzRUc4ZWlJZk1tRU5jdFg4Tl84?oc=5",
+      "sourceHome": "https://m.economictimes.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "7-2026-12-09",
-      "title": "రైతులకు భారీ గుడ్ న్యూస్.. 7 రకాల విత్తనాలు ఉచితంగా పంపిణీ!",
-      "summary": "&nbsp;&nbsp; BigTvLive",
+      "id": "agristack-building-digital-public-infrastructure-for-indian-agriculture-",
+      "title": "AgriStack: Building Digital Public Infrastructure for Indian Agriculture",
+      "summary": "&nbsp;&nbsp; Drishti IAS",
       "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "BigTvLive",
-      "publishedAt": "2026-12-09T09:56:38.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWEhjbnVhTW9mRGQ1U21lM2k5eEJ4bmVmSFMxWTNoZUlDZjk1THNBYkMzdzRpZm5lQzZZY3FVM3VpU0FBT0hsRkZsdW9GOFlSSlljS1pERF9LNkp6WTZnZzBpYWE3RDZ1dVNzVFZaMDd2aFQ1WE1oU3NaeGFub1pNTm9vN0lIaUV2ZzBOd091aUFkUXNjOF9URUtjYTl0R0hGMzM2bWgwV3FQcjNs?oc=5",
-      "sourceHome": "https://www.bigtvlive.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "what-do-punjab-s-farmers-need-to-shift-from-paddy-monoculture-2026-12-09",
-      "title": "What do Punjab’s farmers need to shift from paddy monoculture?",
-      "summary": "&nbsp;&nbsp; India Development Review",
-      "crop": "Paddy",
       "type": "scheme",
       "regions": [
         "india"
       ],
       "language": "en",
-      "source": "India Development Review",
-      "publishedAt": "2026-12-09T09:30:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOV9rOTlyendBeVNKU1B1Zi1YR2tQV0hTdHNwWVEydVBDMGpjWVl5bEhkUTJwV3VxenI1eURPYWdUd0NKbTBEQmxHY0JSTUFBYkhzSFpGT0hqZE5jTE9saUZKRUYtZV9fR1cyc09GOGsxYWVGNU5hNmswdEhWejFROTRDbUdUbDFYZEhtSTRoenlNUjVVRHo4b2NBRFBveEt0ZkdoQVNn?oc=5",
-      "sourceHome": "https://idronline.org",
+      "source": "Drishti IAS",
+      "publishedAt": "2026-12-10T08:22:50.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQnhNaVU2cVdfYTU4TG82N2JQbDFHMXBCUWxoV1FsUVdwR0lOVnctWnRaa1hheE5zY2RIT25OdjZTYTN1czJDWTh4ZlpJWTZCaHJ2VGhTWi1DcHE1VVBxQmlweEE4eTB3dVhlV00xSHFad0hUSnVGa3BwYnVzSGVHLTVVSHpPR1pYcG1jbXBzRE5EZXNBRGN1ZGVRcmdoS21qdUpfbE5BQnVEX01BNUNZX0ZTa0owMllqRlhHTXVMOTVmMko5UGJ4aFluUFE?oc=5",
+      "sourceHome": "https://www.drishtiias.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "thummala-nageswara-rao-2026-12-09",
-      "title": "Thummala Nageswara Rao: వ్యవసాయ రంగంలో ఏఐ, డ్రోన్లు.. యువత కోసం అగ్రి స్టార్టప్‌లకు ప్రోత్సాహం",
-      "summary": "&nbsp;&nbsp; HMTV",
-      "crop": "All",
-      "type": "scheme",
+      "id": "copra-msp-raised-to-12-428-for-2027-but-still-trails-kochi-market-price-",
+      "title": "Copra MSP Raised to ₹12,428 for 2027, but Still Trails Kochi Market Price",
+      "summary": "&nbsp;&nbsp; Industry Odisha",
+      "crop": "Paddy",
+      "type": "market",
       "regions": [
-        "telangana",
-        "south",
         "india"
       ],
-      "language": "te",
-      "source": "HMTV",
-      "publishedAt": "2026-12-09T08:51:21.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNVkNGa2VRVE1OZTBhZVBLT1YxcE9IblZKbVMxS0NvTmZiX0lSUGJpOG82MU02cnV5NkRXOUV1aU9wcTNYc0UtemR0QXduLVFQbEt0ajV6aEVMcW1sTnZvNlVDRjZFOGtmNUpxOUdGYUttd0tMbUtVOWNGTkwwRFRPWVZvSUx3b0QyVlpJX0xZaGJGQmoxV0NXX3V1eEg4RUlJbzFleGNIdW9wRDNEbFN1Tm41Ymg0dDlpQVFtVzE2TTZPV19sWXdMOF9WR2dqWjY3YWV4NTg4RWRJWDYtTXNqVFN5X0o3c2pLQ1p6RnlWLU1SZXFjWUotbVByZFQ1TDZGYWt6VVRwY9IBjAJBVV95cUxNSE0zRTJoX1BreVkxU3pmSXAxbF9rdC1rbF9WUEdIZTZoMUdILUg4YjVJdzdrQXg2TVg1VXBqNFpmUkdEWGlHc1hjZDByTHV4Qy1iWGI3dVExU1R2NkJxak1MSklfbnJHSGtzTzZzelk2WnJKaW5jQUZNeWxOWUpOTWRNWTNmVDE5T2huM2tRNHdUeWUtUXJpVXM3UEZITGFiWlRKcmtVVmxTNnRXSzhXR1lUSno2emNIZlZqVTJ6alpHU05TTUE5T01sZFpwOFhaVkZCQVVkN09vNUZzdzlSVUJ0QllaMHB6V3Mwd2haTXNtaUxvcTZ5bkh1MFpLaUhhajJKMmJ4OWVqclNS?oc=5",
-      "sourceHome": "https://www.hmtvlive.com",
+      "language": "en",
+      "source": "Industry Odisha",
+      "publishedAt": "2026-12-10T05:00:05.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQS1yZHFGcFFuNmhSSjRXZFY0Z01UMWU4Y1ZGOEpXaFQzSVRpbTZHcGRfbVNrcnR4bGQyejRXSnl6VTBVbHI1NUlVSFNCeXE1bXhwd3BLZUpJY20wdUdlbFdSZ2Y4U2pLbldLUUpmLWd1eU1uRzRHSzF0SzUtTXBSNHp6Mk1Zcy1JdklUM0tqNExvUnF6d0UyZ0ZhbUF5UTVEZGRMbmNWN2tPUFZuVzFrOA?oc=5",
+      "sourceHome": "https://www.industryodisha.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "20-2026-12-09",
-      "title": "రైతులకు రూ.20 వేల కోట్లకు పైగా పంట రుణమాఫీ చేశాం: మంత్రి తుమ్మల",
-      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "id": "farm-crisis-deepens-as-kharif-losses-give-way-to-rabi-drought-2026-12-10",
+      "title": "Farm crisis deepens as kharif losses give way to rabi drought",
+      "summary": "&nbsp;&nbsp; The Hans India",
+      "crop": "All",
+      "type": "weather",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "The Hans India",
+      "publishedAt": "2026-12-10T00:06:47.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX18xemNpUlJWcEFZX2U2a0V3NUVkMjdHMm1mekNOd0ttRThiZlV5MU1PaVNRaW5LV1pPTmhsRURVbS1VYTJUb0J2aFFzZWxiazdhWFRQbzVFZ2hfclFBMEFPTlZOZDlSNVZrYjdIYzBHRGRtN2I5eFBKQmpkbnVweWcwdFhVNFJBQ010OHpCMloyWmJDZXlKZ0loY1NQd0xYd3VjZDdnS1lnTjR4bzNldWk2WjE0WHZ4MzkzWNIBwgFBVV95cUxQNkpaOHUtYTk5VElIazhFWS0zQUJ4d2hkVERhWXZ1ZmJOVDNZV1oxT2NIa3lEVXRhdVlfYWp4ejJLQzczRlJ6ZE4ySHkyVFYtMUJBRlJfbjJ5YTQ1TU1GdEgtRllLcURlVEZ5V3pDTjBFNDUxZFpCXzh3UW9EN2JzUGN6TmU0c1J6UDliRWI1Vm9pZGtENkRPYXM4UUR4blc0d19ENjhTQWlVNm1FeEw5Z09xZVpPcEEzRE5FMS1JUGQzdw?oc=5",
+      "sourceHome": "https://www.thehansindia.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "the-mega-el-nin-o-is-here-our-food-and-water-systems-need-better-informa",
+      "title": "The Mega El Niño Is Here. Our Food and Water Systems Need Better Information to Manage It.",
+      "summary": "&nbsp;&nbsp; Columbia University",
       "crop": "All",
       "type": "scheme",
       "regions": [
-        "telangana",
         "south",
         "india"
       ],
-      "language": "te",
-      "source": "Andhrajyothy",
-      "publishedAt": "2026-12-09T05:44:58.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOREFZNnI5eG9nVk1pcXNtd0ZROERnTFdSV1dnOTVHbXFWUTczSkVPeUR6NUV1RkxNLUgzNVl1cXhZMDNGenVlRFYtbkZmclVZQ1JQUzdmZXFiYVZ1WFh0UHZtM1ZBTEdobk4zNFhwMFVoSGxCWmU4dFV0UWRPMkdDeUJXa3JUZjJZWEVCTFZQODVhYXZUamloV1Uzck5PVk1sU1N6Nno2S2p5YTFLdzJUMGt1bm9iejVjTG1nMHpmaklpdzlmR21uSFdUSWFnRTNJaGI3cTd6N3lGb195ZXRmWHlfdTFaUlZpMlktRG04bkhqcFZCaGJvN2F3?oc=5",
-      "sourceHome": "https://www.andhrajyothy.com",
+      "language": "en",
+      "source": "Columbia University",
+      "publishedAt": "2026-12-09T13:10:21.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDB2bnphNXlPaFVEeXkzclp6dUJzRnA3UnJpcmhOcFplSk9oQkpmZl9tYllRRG1MQW4tQVY2LUhpaTlvU0JsQi1sYTh5T0Z5WW1NdmxiNzdWV05kWl8zcWxVZU5DdDUxOUd6YnVmWlpzYkcyZzk5V0JhT1h0NUUtaWVGalA0ZU1RZ1JxTlBXWU5oeUJsTXNfSWgwMkd0V2ZwMWxlY1h4YlhaLVJKakkteE9CaFdEeWZZVmJsNG1RQk5DdWYyQm1PSUhxYi11MzA?oc=5",
+      "sourceHome": "https://news.climate.columbia.edu",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "soybean-farmers-urged-to-scout-for-red-crown-rot-as-disease-nears-south-",
+      "title": "Soybean Farmers Urged to Scout for Red Crown Rot as Disease Nears South Dakota",
+      "summary": "&nbsp;&nbsp; Wisevoter",
+      "crop": "All",
+      "type": "disease",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-09T13:08:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcFhNYXhxMkh0dVVSMzlYMm01NXFHS042aFpUY0hmN01uMjUzeTFlbTk4emRkc0Uyd1d2eVYwWldkZzZIcGZkamFaaExzSHB6TUNzZkN4cUUzV3F1UVM5SnRFQzB3Q2tqZ2FGeDlHQ0ZJWUtrWkczTmw0TEpGeXBCQTMzbV9LbzRBcmg2Z1R6emhxQQ?oc=5",
+      "sourceHome": "https://wisevoter.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "cabinet-raises-copra-msp-by-over-400-per-quintal-for-2027-season-milling",
+      "title": "Cabinet Raises Copra MSP By Over ₹400 Per Quintal For 2027 Season; Milling At ₹12,428, Ball At ₹12,917",
+      "summary": "&nbsp;&nbsp; Free Press Journal",
+      "crop": "All",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Free Press Journal",
+      "publishedAt": "2026-12-09T13:04:09.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWnBJTVEybEhNaFNUN3E2ZGZIcmZycnQ0YU9ZZURxQm16cTI2UzFXWDR4WWFjRno4b1pkbzdpMWVoalNELTZpYXhXenNyN1ZXOEtPZnBJWDJYZ3BpbUNVOWxDdGpfa0F2eTRoYmZiUWJvSGdvZGliNEpfU0lhZ0FKREx3ZHRhN19qNmo5b3FPMHdyMjBBOGRmc1VsbzQ2aG85OW1jNmI3dUUtaVlUMG1aZGw3ZkhNNzF0eEtsUUlwQ0N4dHVmeTdQY2gtWHM5ZHJVeWJDcXFiZ9IB1wFBVV95cUxOWnBJTVEybEhNaFNUN3E2ZGZIcmZycnQ0YU9ZZURxQm16cTI2UzFXWDR4WWFjRno4b1pkbzdpMWVoalNELTZpYXhXenNyN1ZXOEtPZnBJWDJYZ3BpbUNVOWxDdGpfa0F2eTRoYmZiUWJvSGdvZGliNEpfU0lhZ0FKREx3ZHRhN19qNmo5b3FPMHdyMjBBOGRmc1VsbzQ2aG85OW1jNmI3dUUtaVlUMG1aZGw3ZkhNNzF0eEtsUUlwQ0N4dHVmeTdQY2gtWHM5ZHJVeWJDcXFiZw?oc=5",
+      "sourceHome": "https://www.freepressjournal.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "minimum-support-price-for-copra-2027-2026-12-09",
+      "title": "Minimum Support Price for Copra 2027",
+      "summary": "&nbsp;&nbsp; www.pib.gov.in",
+      "crop": "Paddy",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "www.pib.gov.in",
+      "publishedAt": "2026-12-09T13:03:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPamlaWXZKSUd1UklaakpzQjNNWGd0NnN6OHRNb0NDbnFjVlZmcnBxZlNZZlZ2N2ZWN1p1VUxJWnh0UHRxanBVdFhEQzVUdkxPeTlBVUlQZHpOYUVHSk1uTUZXOTdhejhrSWpZWVY2d2Y4bUthWERpTVYyb050Z2dkcmNVNzhIN21SbnlZQ2ZyempzR0didFd3WA?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "cabinet-hikes-copra-msp-by-over-rs-400-per-quintal-for-2027-season-2026-",
+      "title": "Cabinet Hikes Copra MSP by Over Rs 400 Per Quintal for 2027 Season",
+      "summary": "&nbsp;&nbsp; The Avenue Mail",
+      "crop": "All",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "The Avenue Mail",
+      "publishedAt": "2026-12-09T13:00:54.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWW00cUV3SW53LVcwVWZnRWNUYkVZUS1JWmlVM0xHLU8zVXhwR0JPT29pd19GalBSSUF2THIyVWN5dEx0SUc0Nm1ody01SUp1eVdOejF1Y1YwQmgxTHRkOEFENGhEVlBaY0NnUFozZ1F5T1J2R2pUdXlIWDY4QlVCaEdsTVZyeV9iNDBxZUJlVDRTZWs?oc=5",
+      "sourceHome": "https://avenuemail.in",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -133,37 +178,20 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "farmers-shun-government-procurement-as-market-prices-outpace-msp-by-up-t",
-      "title": "Farmers shun government procurement as market prices outpace MSP by up to 30%",
-      "summary": "&nbsp;&nbsp; The Times of India",
-      "crop": "Paddy",
-      "type": "market",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-08T19:22:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc1p3NGN3cHBUS3hiQ3NUQnZTdjFtOU0zSGhFSjhJWXgtaXZEMVc3M2l2WU1VSTloYmdQNTNvWklWcVAwSmJseV8ydjhUTFlRcmFLbGVDMTBFUC1WN1NNcFlNX2I1QkdmbTRiSU5hWTcxQ2Z2ZEI0djFXNkU1b2VDYlRKR1lOYWgxa01PbkZsRXpuZkFBSGl0R0tLQmxxS0VyQUphTnZqdUFOcVFjYjB4RzZ2dXJGMnlnWDZOX005aXVyQk4xMTJUUXAybnBVaDI1ZzlTQ0phbGJ1UzZT0gHiAUFVX3lxTE9hU2plZHVid3VYbVA5TUhvdXhpeWFnZTFmV0FxR1FZU3pBT1NVYnVKSXRZRzFOeVp1Q2V4bGE5OFhvWVF4d0NLdXZNM3JXSkxCVkkyUUthenJyYlVza2g0UFo0NjV1RmdiVU1uWmQ0ZHVPNXdoMzljS3lIZFk4M2V0VzRRT205ZWhqR01qQmhvSFB4WDRlMURhUm1oNms4Vm5qeVFIbUp1b29WRUhWX2JPa0plN0JHYldvTDlKemJKZjFmaUxQaWtJVDhwV0FhaTBDdnZNUFVqRWYyU1NVNFdNbUE?oc=5",
-      "sourceHome": "https://timesofindia.indiatimes.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "climate-shocks-and-debt-strain-farmers-in-southern-brazil-2026-12-08",
-      "title": "Climate shocks and debt strain farmers in southern Brazil",
-      "summary": "&nbsp;&nbsp; The Cattle Site",
+      "id": "in-southern-brazil-farmers-are-caught-in-debt-trap-as-super-el-nin-o-thr",
+      "title": "In southern Brazil, farmers are caught in debt trap as super El Niño threatens crops",
+      "summary": "&nbsp;&nbsp; NewsBreak: Local News & Alerts",
       "crop": "All",
-      "type": "weather",
+      "type": "scheme",
       "regions": [
         "south",
         "india"
       ],
       "language": "en",
-      "source": "The Cattle Site",
-      "publishedAt": "2026-12-08T18:46:19.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOHl0UkpjMUFZbVNtZFVhd3JnWmtxeDBfNmUtRWd1R1VmaWlYb0w0U2NDS1lkQjg0VkhZV1hLS2tJRTNtWEJ3ZldBa1NjcjJaUkZWSWtsZksya2FvLVNLNFlPMDl4N0tLd3c3SkVCSkd5a2cyRmVWVk80UmVTTHdqMVAwYW1ka2o1Ym1QZmZGNUIydHFzTDQ4?oc=5",
-      "sourceHome": "https://www.thecattlesite.com",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-08T16:57:56.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNC0zZGdJeVRKaXp1WnVzbGhfcFJySklLY1JSSTdWVll3TXo5eERFYUlTQlhONVpTUU16X095SWtZMFl0UGVMYXdFazU5S09EN2RYd0xtZXpucHF0N3I1Nl9PTjg2LTZUQ2VnRmc5ZHI2S1lNVFhsU1VOTmd4RXQ2dmljTEVnWmxsUjFiZnhOSXFqd2NQUXZrMmZnVG1aR1BXa3B1RWs2eGI2UzBpQ1M2SzZHWkRmTVMzTmtsdjJJS2VLbmd3eUVEQnFrZ3JEZDNrZGhkZQ?oc=5",
+      "sourceHome": "https://www.newsbreak.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -217,60 +245,6 @@
       "publishedAt": "2026-12-08T14:46:14.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSUZxUkRCX05waVZTZThYT1g1a2h3NXFOTGlfSFFTS0lTTVBDcTl5eXhQZW03aHNzY0E2R0U1VWs3VXNzN2hYRkRpdTJWeGx6MXB0VEpPMGI2dkxzdmg5bmJnSFZhdDRKODlmLW1hb0wzbDh2N3lQQzNwaXRKWXhBbmlWY09ia2FJRXJvTW1Wd2NSMjhkcnYxTEhn?oc=5",
       "sourceHome": "https://www.pib.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "agriculture-2026-12-08",
-      "title": "Agriculture: ఒకప్పుడు పత్తి, సోయా మాత్రమే.. ఇప్పుడు కొత్త పంటలతో రైతులకు ఆదాయం డబుల్..!",
-      "summary": "&nbsp;&nbsp; News18 Telugu",
-      "crop": "Cotton",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "News18 Telugu",
-      "publishedAt": "2026-12-08T12:56:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbk8zcG8wQVZKcWdCd2ZEaWVtTlFmYUdERjg4bGNKSXFCN0pHOVRwbUN3cnNlaWNiU1hlNlMwamRjblJrRW1BNFYyTnZLTlJhbUJhWHE3SlM5U3ZKX0dzNlJjdG11azRSN2dPaWtHSW5rZnVPc0FnVFlZRnlEbGNUcnl6aDdWV0FhR1ZLdUdnTjgzNHJvSHVhX1UyaHVSMTV2SUtOd1F4ZS1sMnBIYzB1VjVURHdWbEZPNU1NbHplSjEzNDdHNU9iQnkyMEh1NmR2SExzNWZiQkxHaDFVUml1U0hMOGFxRENaZnp4OUl3?oc=5",
-      "sourceHome": "https://telugu.news18.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "blogdescription-2026-12-07",
-      "title": "BlogDescription",
-      "summary": "&nbsp;&nbsp; pib.gov.in",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "pib.gov.in",
-      "publishedAt": "2026-12-07T14:52:23.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBidVJmQTBtQ1ZhdnFmY3pXSTlGTlVsNlRuQXAwVVprZXAweXhNdGxwUGh5TElENUF1bUVFUUNzOWhvRUo1ODdYeng4RFJMT2hibHVVSkdJQVdOR29hVnY0V1Y4RUNKUQ?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "agribusiness-confidence-takes-a-hit-as-sector-pressures-mount-2026-12-07",
-      "title": "Agribusiness confidence takes a hit as sector pressures mount",
-      "summary": "&nbsp;&nbsp; Bizcommunity",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "Bizcommunity",
-      "publishedAt": "2026-12-07T09:36:04.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNzEtVFludGZPRmhfNDlRejRaQTI5SWcyMmdmN0lFSnYxbFl1N0pWNVRVaEc0dF9mX21sVGhzbmNxUUtGcmM0aDF3Nm5ISFdxRnBQdzRWR2tyd084enRvRkVJMVpKRU5lc1NOMUx1TmVUSGw2emwyZmpWdXBFMTA0ak9RZTJKRHR6el9jRVR5akMwdzA1S3VoWk9FTXMxMlFIYTlRY0tkUEdnQQ?oc=5",
-      "sourceHome": "https://www.bizcommunity.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     }
