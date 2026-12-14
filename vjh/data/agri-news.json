@@ -1,11 +1,84 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T13:41:33.225Z",
+  "generatedAt": "2026-12-14T14:39:33.921Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
     {
-      "id": "minimum-support-price-for-copra-2027-2026-12-13",
+      "id": "tummala-urges-centre-to-frame-comprehensive-agricultural-policy-2026-12-",
+      "title": "Tummala urges Centre to frame comprehensive agricultural policy",
+      "summary": "&nbsp;&nbsp; The Times of India",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-14T14:03:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX2ZKRGtvMGhmd1EwZEk2R1ZaekhfYUlOYjFvdWNqRVNJcXlNNHZMVVkxdlB4Y0pIbThEUDFBY2M4SXRQVGRJc2tPQjZXRzJ2ZG9MbzFVQmh3cWdLNWdKbmF1U2phaFZvbXFySkRveVNfZWFNckxCNS1kNXhhVmR4MHBfaTdCWTVUaWxhYUc0Y2hIcmtJNzhXYVBpS3VHeVAwb0RuUVNyR0kzS09nVzljdVkwZTNFU0ZwTkdnaXp0U3BCWTI5UUZwWXp3WjFZQzRwcWtRTXhQa9IB3AFBVV95cUxNNlp6Mi1DaFRORGRXQ0xPQll6UTJaWndiTlZNLWtoNmhCWVNPaXFrTXc4Z2MtYXFrSWp0NzZkTXNRMXZkSzl2WUR5MGRWaEdvMUphMTVIV3JHaDZWYUQ3WWU5SVpneTd2X2hOeFllMVlqNEZuSnNVNER1R2RhVjBxb3NHYVhCTGYtUFNoNzFBRTNnU05VQmFPQ0VaakJTUVNydzBEZVBfb19LRG1RdjBRT3J1d3R3Y0pIUGZ2Z3ZyWGtxUkJwWkItOHJIU2l5c3A4RmkzaFlvYVJzajBD?oc=5",
+      "sourceHome": "https://timesofindia.indiatimes.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "total-area-sown-in-india-s-current-kharif-season-crosses-1-016-57-lakh-h",
+      "title": "Total area sown in India’s current kharif season crosses 1,016.57 lakh hectares",
+      "summary": "&nbsp;&nbsp; DD News",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "DD News",
+      "publishedAt": "2026-12-14T13:09:06.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSUhua3Q4OEpCUDlqTWVGaU9zcjJMRUNnNmUxTUZZS0FRYU5VdjI1TXFVR2FEOTItc0R3Mm1uZC14Q0hJam5MaEhnM0s3eThuVFg3UEJlZjZGajVtOGFVbmZFWTZIQ1NlLUI2ZzRxRkx4aWpOc3l3LUZjbko4Y09zYjRXUU15UkppRnlla3c5SThkR1BqdE45T3JUMkxpZ0ljR3dybV9R?oc=5",
+      "sourceHome": "https://ddnews.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "record-breaking-el-nin-o-raises-concerns-over-global-agricultural-produc",
+      "title": "Record-breaking El Niño raises concerns over global agricultural production",
+      "summary": "&nbsp;&nbsp; AgroLatam",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "AgroLatam",
+      "publishedAt": "2026-12-14T13:05:24.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29UOEFRODM3NlZ6NlJxY0gzOXhORGtsR1VWeVByTFlKTWMwWVVmRlhjbzNUaFozSHYzdGFibzd1c1ZsUlFfQTJqWDMxazJ5U2gtT3EzbG53MG5OVXdMdE9MZXBYcWxNMURjaDZqbU5HZGtWTVBfLUdNNnMtaWp3bk9ZanR6bXE1RjQwNXI1RW1kTUZ5YzlvdDJzVkhFVmd3MDJmZi1VMVhNYU5LOFNIU3ZRVjg?oc=5",
+      "sourceHome": "https://www.agrolatam.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "mancherial-2026-12-14",
+      "title": "Mancherial: పంటల వైవిధ్యీకరణ, భూసేకరణపై సీఎస్ సంజయ్ జాజు సమీక్ష",
+      "summary": "&nbsp;&nbsp; HMTV",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "HMTV",
+      "publishedAt": "2026-12-14T12:13:12.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakxkOHdPMGo1dXlFNk5fUmJ3Q0NvOUotYjZEQ1dUeGdkU1I2c3BuQzlwdXJXc0ZxWTNpanJVWTllZ0VkYjVIbzN5UC1IcVBEZ2RWdFpUYVBhQnpSb0dHdl9LeG5aT0M0WmhqZEo1STdGOXlZaWRUWS1QOEVhRlk2Y21tOHJDeFM0NnlrWVh0NTJoZ2hvaHVTTjVsbzRqMHRfU0dqR0V2eUNEZEVIUGhlVVl5eTFXZ9IBuwFBVV95cUxPWlp5OTVCdWxtWDVmQUE2dGhlR0xsUXh5cU55dVhsOGpkUERHanNFakRWa29Vc2oxckVBR3RyR0Fad05aUGtMd3FOb0FWbEE2c1lhQUN3QjNfaTRuN0tycHZ6QUNJUHBKQ281c21Sd0FUZEFVekd0UkNoNkhINW1iRVQ0b214eTZFaU5BcDhaQkMyb3JST0tZOUlFVlY4Sy1YVWVTSlJaTE1XZWhodmpNbU94czhoU1VVdVBz?oc=5",
+      "sourceHome": "https://www.hmtvlive.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "minimum-support-price-for-copra-2027-2026-12-14",
       "title": "Minimum Support Price for Copra 2027",
       "summary": "&nbsp;&nbsp; Press Information Bureau",
       "crop": "Paddy",
@@ -15,9 +88,117 @@
       ],
       "language": "en",
       "source": "Press Information Bureau",
-      "publishedAt": "2026-12-13T05:06:22.000Z",
+      "publishedAt": "2026-12-14T11:52:48.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQUx3MXNWRE9BNmxtRXM0eXVQUHhwOGg0Snpqb1lHSUt6cDFqYlVXTlF6bkhvLVlJSGRjdnltbUlTc0RYZmlXQkpnVXlEVDdwQUVhN09aek9XOFBOU1lrazBPWm1FdlZmT2kxZkZxVGk0T2Y5UnBKT3BYM0s4ZHY5Z3d5OWswbTA?oc=5",
       "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "digital-agriculture-market-to-reach-us-53-04-billion-by-2033-2026-12-14",
+      "title": "Digital Agriculture Market to Reach US$53.04 Billion by 2033 |",
+      "summary": "&nbsp;&nbsp; openPR.com",
+      "crop": "All",
+      "type": "market",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "openPR.com",
+      "publishedAt": "2026-12-14T06:54:53.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNlh3S2d2OUFlZ0lscGs2NXJhOEl0V0VybTNnUmRVVHctVWc1U3dOTmd5Y1dCdmVZVE1jYnRXX2gzNk1mcFJGMDRkRWdENWNFdFFQZUxCQnN3WDJCeXpKTlNlYjBGQlBmZ0R2cnJGZXFOc293aEhFc2hTTTY3Ri1FSHpxR19VU2JWVGt0ZkZlTlZNVmNuTHBBUnBHeVA?oc=5",
+      "sourceHome": "https://www.openpr.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "india-s-biggest-aluminium-maker-is-down-to-a-day-s-bauxite-2026-12-14",
+      "title": "India’s biggest aluminium maker is down to a day’s bauxite",
+      "summary": "&nbsp;&nbsp; The Daily Brief by Zerodha",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "The Daily Brief by Zerodha",
+      "publishedAt": "2026-12-14T01:43:27.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yS2E1Q2IzZ19LMmlKdHdleklDZ3lENWdfMFNqMXM2am5rV1pQV2kyOWtYeVB2ZlY5THBfMkhBclJlS000eFdoQTR5SjhoeW9Ea0w4clZoOVJ1d1dndUlielUxZ3BGTVZpeWVBZTgxd2hKWFZWZ3l5RA?oc=5",
+      "sourceHome": "https://thedailybrief.zerodha.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "2026-12-13",
+      "title": "రైతును ముంచిన శనగ",
+      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "Andhrajyothy",
+      "publishedAt": "2026-12-13T18:51:01.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQVRhT0w3d3B1X1ZjN1VSREVLdEM5VElPUW1hYkJsYjNHcWZJazBlcVVsbUsyQ0duaFlKcS1zQ0IxZWl6YnVLekFXX2hpV200SHRzdlhLT0NCY1JTaFZkZ3ItUzVOamIwd1drb0ExbWhWSmtFZEJxMWlZOHM1M0paV2haMm10XzZhSVhpazJFU2hJeVYxT2tZ?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "pm-aasha-explained-from-msp-procurement-to-price-deficiency-payments-202",
+      "title": "PM-AASHA explained: From MSP procurement to price-deficiency payments",
+      "summary": "&nbsp;&nbsp; DD News",
+      "crop": "Paddy",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "DD News",
+      "publishedAt": "2026-12-13T18:35:20.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnN1eGRtVW9BNGt3UTB4QnBpblFtbVVGRFE4akZ5OWtGaXhja3p0ajc3aHh2a1h2WXdjWEpOYTNTcXJmZ2pidERMazZkMlVlOVEteTBSSG9FUmg1SjdyaTRXRkFxUG9mRktMUGNUQlIwRkQ4TXZnMVlpMThEcDVpQ0E5ckxIRVhodEZ5SkFEVzJNREd2QlFNM2JR?oc=5",
+      "sourceHome": "https://ddnews.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "when-farm-prices-crash-why-doesn-t-the-kitchen-bill-fall-2026-12-13",
+      "title": "When Farm Prices Crash, Why Doesn’t the Kitchen Bill Fall?",
+      "summary": "&nbsp;&nbsp; Global Agriculture",
+      "crop": "Paddy",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Global Agriculture",
+      "publishedAt": "2026-12-13T15:31:49.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVl9SRnRTTHlSVEZqZ3RhOHc0RmxBQkdUZENWZU4tZE5rM3BBOXF2SUFLdl9SUFhXU2drakphVjlOaUp2S0tHVWN4X0tOQ3hXbk9TdThiZFJLYkxEMS1WY2luOXd2eFZOZVRSMEhjWDVqNjA0cGstRTdpcENmWnlmYXpsYWxKSjc4MV9DU1FtYndNYVRnM0FxVDZYdGtoYU1qUU93NG5lTQ?oc=5",
+      "sourceHome": "https://www.global-agriculture.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "ai-5-2026-12-13",
+      "title": "ఉదయం సాగు, మధ్యాహ్నం AI కొలువు- ఎకరానికి రూ.5 లక్షలు సంపాదిస్తున్న టెకీ రైతు",
+      "summary": "&nbsp;&nbsp; ETV Bharat",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "ETV Bharat",
+      "publishedAt": "2026-12-13T11:03:28.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQUU2OEtQRlJHcXNlVllkdjhpQnNseUx2SWNaR2gzSXEtdWxHWUJzTEhwaUxFVnYwNDJKVXFGd2hCaGVFRi1pMW1pTWpPbzVjdU9qbjdkUk54dXNudDZUZ0lLb0J5SXhuYWthYVpmQlZqeUVUNTVLWG8tWEhOTFUtQ1BsT25SNU41enB6THctNzNESUxLekdDclFYaFk3clNZWllTZmIwSkNFVkF0SXVaeWZyUEFlUWl5Uk5mYWVxMlR5TGVnazlTalhrWW9lTThFX3MzcEw4eXZCX1ZWQU5BN0s2UdIB6AFBVV95cUxPM1lTeXI0TnZDemo1TkpiS3VGTVBuVWtsYlJoQ0RXQzJSNnIwVkJXS25nLVcyeDNoNzQ5MV82Tl9MRlQzbVF0TG9YWld3RXZZUm5hbFhPZ013elg0QUJIZHNiOEo2UmF5bkt4TTVJX1lQXzlocDJtV0daSGRtVEt5Ni11RHpQN1dpbEt4WXl5VmZZQ0ctS2IwOXowQk10QWdzMUtPQnpfczFaOElNbFZNWUtGak1oV3g0LUZnNkx3dXZjUWI2UjZLU3N0WFZDSXhqdzBhTEdSSHhyejJHZmRkU2FONVkta2Z0?oc=5",
+      "sourceHome": "https://www.etvbharat.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -95,90 +276,78 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-12-12",
-      "title": "The New Era of Indian Agriculture and Allied Sectors",
-      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "id": "chapata-mirchi-2026-12-12",
+      "title": "Chapata Mirchi: తక్కువ కారం.. అద్భుతమైన రంగు! తెలంగాణ స్పెషల్ చపాటా మిర్చి..",
+      "summary": "&nbsp;&nbsp; TV9 Telugu",
       "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Press Information Bureau",
-      "publishedAt": "2026-12-12T01:03:54.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jOGpOaEZEb1ZRYzFiQUc0c2NUOGRKNjNsNEN0OW5OeTlPcHpaT0laNkdWdEFfbHpQbk5DaDRkOFl6TjBMZGdFU3JYWENPb002TElrcjVqMC1SOVNhV0FwZk5uX1kzeTk0cTVEajlFSGd1WjdyRUJmZQ?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "pm-aasha-explained-from-msp-procurement-to-price-deficiency-payments-202",
-      "title": "PM-AASHA explained: From MSP procurement to price-deficiency payments",
-      "summary": "&nbsp;&nbsp; DD News",
-      "crop": "Paddy",
-      "type": "market",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "DD News",
-      "publishedAt": "2026-12-11T18:20:58.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnN1eGRtVW9BNGt3UTB4QnBpblFtbVVGRFE4akZ5OWtGaXhja3p0ajc3aHh2a1h2WXdjWEpOYTNTcXJmZ2pidERMazZkMlVlOVEteTBSSG9FUmg1SjdyaTRXRkFxUG9mRktMUGNUQlIwRkQ4TXZnMVlpMThEcDVpQ0E5ckxIRVhodEZ5SkFEVzJNREd2QlFNM2JR?oc=5",
-      "sourceHome": "https://ddnews.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "arunachal-cm-khandu-calls-for-branding-bagra-pineapple-expanding-market-",
-      "title": "Arunachal CM Khandu calls for branding Bagra pineapple, expanding market access for farmers",
-      "summary": "&nbsp;&nbsp; ET Government",
-      "crop": "All",
-      "type": "market",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "ET Government",
-      "publishedAt": "2026-12-11T13:43:16.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ0NLQTRLbG00NHkwbDBwV1VRRTIzaFRZc1ZhYVJNWFlOMzdyc3p4NzVQOWFGNTZFYTZEZG4zem4zQmhqNmZEMUJKdFFkMUZwbTZEd0N4RWZRU1N0d3ZjLVhDU1hUN002VW9pcUhGb21XOXV0MVBoaEFteno0U01kcXA1ajJNSU1yYVp1d1BFUnpVOE9rWlhqQ3Z0dDdlUlM3dUlTdm5YWnRBOUlHckxjU1A4djNfWGJZT1VtREEzV1M3UWZZby1lSmVhRXk0MWkwNUg2TlVQZGFabEltRmFpVFNSLS1CenpiU2hQOVYzWHBNOU5mdkhr0gH8AUFVX3lxTE1Ta1VMamZHV2Rkd3k4VTViRmUzVktJTXp1cHgteERLcWhuRmJRTlFmWEdQdnZ3bkpaQS1JWlk1VWd6WFNNTlFMUVZVdDk3ZEtJRHlYVmpWUVdQYVRKS3hGR2J3RGhEd1hxU2g2Q3ZWa1ZiSWN1X09NUGVpUldQbGNkSWRQZlh2WDQ3aURsU2VmeGM5T1E2Z0pGMVY5LWpSQnhOeHQ0VlE5T0ZRSTlMMTRwd2FEclZWR0dIQ3lEN2prMkFqOWZ5cjFXa0JOa1NXSnkxZW8xVURQcHlaNmxWaXY5SVNLbDdXMmFhV1QxWnJVZmtwT1Vaekc3X1BnSA?oc=5",
-      "sourceHome": "https://government.economictimes.indiatimes.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "india-s-next-agricultural-revolution-will-be-ai-driven-jitendra-singh-20",
-      "title": "India’s next agricultural revolution will be AI-driven: Jitendra Singh",
-      "summary": "&nbsp;&nbsp; DD News",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "DD News",
-      "publishedAt": "2026-12-10T19:56:50.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnRlYnh5MXRqWUlJMkU1YmVBZ2prVy02UXlVZUlMV0FtZzV2TVA0TzRkSUM4OHd2Tmg4a3VfRXgzbVhBMXVOSDJCTVVkN2Z5ZGxWWXFkOTNBN0RaMUZRbU1UeW54MHdiSjM3ckg5RXEtcGpHYVFQcGp4UHVhRUJuSGh4WEQ1ajZGREhnMk9ubDIxUUtOMDduMi1n?oc=5",
-      "sourceHome": "https://ddnews.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "telangana-farmers-resist-officials-push-to-switch-from-paddy-to-alternat",
-      "title": "Telangana farmers resist officials' push to switch from paddy to alternative crops amid water concerns",
-      "summary": "&nbsp;&nbsp; CNBC TV18",
-      "crop": "Paddy",
       "type": "scheme",
       "regions": [
         "telangana",
         "south",
         "india"
       ],
-      "language": "en",
-      "source": "CNBC TV18",
-      "publishedAt": "2026-12-10T15:00:24.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON3h4X1Q0d1VHR3c3cHAteFp2THJHRDYyQUJfa2tZVnNuS2RYTWxyaHplaHA3NE1OdTNqVVlhSVJqbUJsTFBqWkhXTGVpRExjdWZNTEl3YTB5Vzd0dTd3XzZ4cXlDeHhoTm1IYmczQTR0UGZGRlBQQ2dUcGhfbGNvR0I2VzdsckwwakVVamhKVFNRZlVQRHpOMkhSRjV0dVVHT253WVFCU3V3ZmVlQnNZajllaGRwbFhsOVgyeEF2N29jbXA3SFJJdTdSRzdRc1hobE5yYXp1ZzRGa1EteGfSAeMBQVVfeXFMTnNoTUs5Qkd6Rl9XODhLd1RUWDlYZjNzdU5wRWNMNFFDUy1RUjM3MnRDUFlKcHlaVTdWZ2kxRXEyNWZqU0tOeW12Qkd0ZjRZYkwtWHNBUFdNeXZlaVdIczhzLXNudlBzZ0plV2M0RE42VmdYQzhWTF9SdENjRWsteURHZk9INzR4ZkVPbkpfazRyUXZSclA1WHFwc1RjcGYyd3N2bkF1RFp4N0x2Yk9mUDE3WkZ2eXg3V1MyYkRSQkFZbk1Nc1BtUFNEX0Z3UXRjOEJUTW1VZGxXUGRLeUd1THNWZUU?oc=5",
-      "sourceHome": "https://www.cnbctv18.com",
+      "language": "te",
+      "source": "TV9 Telugu",
+      "publishedAt": "2026-12-12T05:54:29.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0dvUDZRM0g4aEFjTGZiWTd0WjZBa0s4a2d4ZDlxOEg4RUp0S1hPTG9rSWJpX09GcVdpVGlTNGo5OGRRMGs3NXZxUjNlSEp4RHgxcFdhdm9pMzB0SXZBZXNsNTB1cERhSTctdEtlTThnYi1BamlnSUo5a1pPeWRMeDU5VTE5OWFmeW1aYmpZOFdBQ2lnZVVVWFk1YUpxQjA5RmFTTVpoM3I5dktWdDhVOG9Xb9IBuAFBVV95cUxOanM2OXU4SmlISjRzZjdFQzUwYW1hZ1hOelQ1dTBwdVoxOVZvVGFULVdJbENHcFBPNFlBWDBmN3VsZDVVSTgxNmdKalZ6NnhRMFVZNzZoRTlqVFB2VjViU3R2eWpsUnM5MDZKT3VtSE51RHhWbjNWd2RVb09QU1lKdTZLX2ZqX3ZIYW9yWlh6RVFnd1VDaENwQTBqU3V1Q1p5MDFwSXhsaUlYOWtFOFlTS2c2ODBJU3RV?oc=5",
+      "sourceHome": "https://tv9telugu.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "3-2026-12-12",
+      "title": "వచ్చే ఖరీఫ్​ నుంచి పంటల బీమా అందించేందుకు సర్కారు ఏర్పాట్లు - కేబినెట్​ ముందుకు 3 కీలక ప్రతిపాదనలు",
+      "summary": "&nbsp;&nbsp; ETV Bharat",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "ETV Bharat",
+      "publishedAt": "2026-12-12T04:02:37.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaEpoLU5JMDhnWFlJbVktNTU4Z3ZscXdBQ2pNRVZrTHVhckVrcVNtenFETjZneE1hT3FORGFpVGZ5bV9HeEVqYWxLOWtHLXJyZXlrMVlpdFh1aDhGVU1zbWdiTkkxQWdvUm9Ra2NWNlpCLVlwMVZmZ05yU3RJR2JHWE5TUEpIRWJEeGlFdXhxeUs2MlFCZWRKc3EwRk1rSzF1dFJIOEdEOHlWTTljT3BuSXZtZnhsVFZUcHlINEhfbFp4d9IBxwFBVV95cUxQUXFoZjk3MzU0SEVZQ2RCVW9ham9JQ1dtTkFpZXBUOU5WbmEwMzJGN2oxYk5Wazd6S2pvMUhxNEZRN0xwSmFrMlVFa29RbG9fM3FTQ0VWcFYyaWpqdUJDZFBoWmVmdHByTTJDbmpfUEZ3TW5CN2hpaDRYWms4SVRpNGJ0T0gzdmtTVGR1QlR2aWJGZHVnUTE1a1AyOU5Uclh2cGRJNFFCQ3JCVWFwNW9TVTcwNEdENU1RZDdxczhjN3RDZ0MwbG5n?oc=5",
+      "sourceHome": "https://www.etvbharat.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "telangana-crop-insurance-2026-12-12",
+      "title": "Telangana Crop Insurance: తెలంగాణ రైతులకు శుభవార్త.. పంటల బీమాపై కీలక నిర్ణయం!",
+      "summary": "&nbsp;&nbsp; News18 Telugu",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "News18 Telugu",
+      "publishedAt": "2026-12-12T00:31:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOdF94VFlmT3ZrZml0TG4yeGpGNmllVUFSVUVfQXBYUmlCNWN4X3FUUnB1Q25aQkRualZQOHltQkVlUUhkaVNvT0tQb1Z0cGZlMTVJc28yMFpzQjFBNDV6TXJZM0htaEphdElqcUc5dFJua3QyeFBkQ25nNUtOaGRCVXAyNlBDbHJXMWFiTGRyV3QwcHZORVlySXVvUHVENFJYSHNwR21VcURXWjZrZGFWR1JtU0NYdkxqTFN3OHk2STZDMFI4RVBfNEdhNVV2MG9qNmVxXzFzYkZZSHNQa1ltcktGeV9DRjEwbV9pNnRmaWp2ZDVpcXk4RkQya2hoaWZKWVl0NV9rRlZwOEZJMEhlYTFiQ2tiUlNwOUNuWVBVX1ZnTV93ajRDbUk3eVhSMlZvUENabERsQWdEdGRDZXU5TnlJaVQwQQ?oc=5",
+      "sourceHome": "https://telugu.news18.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "telangana-news-2026-12-11",
+      "title": "Telangana News: ‘వానాకాలం’ నుంచి పంటల బీమా",
+      "summary": "&nbsp;&nbsp; Eenadu",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "Eenadu",
+      "publishedAt": "2026-12-11T22:34:02.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVQ0Vy1yTzRVaUtmR2tWLUxoNWhLSnZjUVE3bzlyLWRrYlJMb3Z2X09EeTd1Ti1UY0RBOFZLeTZRTWRoYkQ4b2kwYUVLVnltOHVwMVBkWWRLS3gybzQ0TEQwRVpzdVFEZTd2T3RzbUtQUTBRbG9VZmIzY1BjSzZJVS1TMEhpdF96N3o1ZXBfWGF3VUVWSy1fVnY2NmFLN3pwRDlVNk04RmFERGVONGfSAa4BQVVfeXFMUC1UNFctck80VWlLZkdrVi1MaDVoS0p2Y1FRN285ci1ka2JSTG92dl9PRHk3dU4tVGNEQThWS3k2UU1kaGJEOG9pMGFFS1Z5bTh1cDFQZFlkS0t4Mm80NExEMEVac3VRRGU3dk90c21LUFEwUWxvVWZiM2NQY0s2SVUtUzBIaXRfejd6NWVwX1hhd1VFVkstX1Z2NjZhSzd6cEQ5VTZNOEZhRERlTjRn?oc=5",
+      "sourceHome": "https://www.eenadu.net",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
