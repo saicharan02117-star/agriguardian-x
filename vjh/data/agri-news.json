@@ -1,25 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T19:43:57.337Z",
+  "generatedAt": "2026-12-16T11:50:42.534Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
     {
-      "id": "2026-12-15",
-      "title": "మన్యంలో దాల్చిన చెక్క సాగు",
-      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "id": "2026-12-16",
+      "title": "వర్షాధార పంటలను ప్రోత్సహిస్తేనే ఎల్​నినోను ఎదుర్కోగలం - వ్యవసాయ శాస్త్రవేత్తలు",
+      "summary": "&nbsp;&nbsp; ETV Bharat",
       "crop": "All",
-      "type": "scheme",
+      "type": "weather",
       "regions": [
         "telangana",
         "south",
         "india"
       ],
       "language": "te",
-      "source": "Andhrajyothy",
-      "publishedAt": "2026-12-15T17:48:59.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR2dnNnpBdmFwTGQycl96RDVjYlE1S3lNaDFMNlhud05kMEFNVFZHdndlUmpqWUJXWWR3YkhNN0YtSzdQc0V2Y2t0VThoTjBKT1FwSlNONUJEN2NpeUZLVHRjMWNtdkR3VWdyU2VqazRwcXpjSmdNX000VWVVY0RfMTltZDl5d0JKNVVyRDFnTTFnM0VVT2FYcDBNTzc2QWxMemM4V011MXBsV3FlMWQ5RFN4cV9EZGJHZFF5aEtDaTYwdw?oc=5",
-      "sourceHome": "https://www.andhrajyothy.com",
+      "source": "ETV Bharat",
+      "publishedAt": "2026-12-16T08:55:55.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMndBajNGa0dYaHAyQ01ZZWg0V3ZqaExGSEZXUG11ZHkwOXJScHpQM3ZYcGJhNXk2SkVhemNCOGhTcVRWTGtMemhabFRYQlJiM1FNb09DMXYzbGtvM1A1Rm42bjFyaVNLRXRZX01kVXJ2ZzAyanRUQjdzODFHZXRxOWsxYzBwYnNvQks0blZzWjNsaTBIS1BtRlBDanN3cEljLXFaN19na2JCYTl3TDhfTnh4S0JiaGNOMjdWSWtGOUlRQkFMQlFj0gHMAUFVX3lxTE5KVTh2ajNwd0RYd1h4SEVkRkluXzhKakVjZFFlS0JDdGF3bldUTks1TXREazBfLTF0alB4THZwLUQya0hPcEVhMWE4czh2eHN5VTRNWW9DalRQVVgxTVJzUzc2VlFzQ040cEtUUHJ3U2VyMnBWZUVtakNhdGF2ekEwRTBLZVNQRVVWX2IyaFF0MGpPbzJhWGR3dVJtalBFcTNjNGVIbDlzMU5JWm1HTVpFT3hLMUk1akJiV1BFckZXSWlmbXZPN3JjVjNmUA?oc=5",
+      "sourceHome": "https://www.etvbharat.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-12-16",
+      "title": "The New Era of Indian Agriculture and Allied Sectors",
+      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Press Information Bureau",
+      "publishedAt": "2026-12-16T03:01:57.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjd1l1OHQyU0ZmOXBTUXg3Qm9PT1hJamQtd0dUODcyalVLQVVKVEdDc3lVUmFPOE5yc1RzbnEwa0E3V211NmFHNDVfOFVDb2FzMVlZbWNLdjB0UDV2YlNIRzI5MHBZNERPRTNPSDlMdDkzQ2FtQnpyQw?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -34,45 +51,26 @@
       ],
       "language": "en",
       "source": "Global Agriculture",
-      "publishedAt": "2026-12-15T16:16:50.000Z",
+      "publishedAt": "2026-12-15T16:20:37.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ3ZjcTNNVzlkTENSTVZGUGZXSm1qR2dwMnJqbFZBcEFmSmcyQXl0RjM3UXJ3QjdWTXF4MUFGSGpPeHAzdG1SUTlvMWJXWWJzMUtoSGZpd19OVHctU2duTUJxaFZtWkctSlNIOWNiZXJLRHJIQ0Z6cGNhMGQ4UGpmdWgwWjI5dThid3NIVWQ3S1Bab2VsVG9YbEdyaVBMVjg1cFN4Qy0zSUVQdllvQk5DVWRWQzhiTDQ?oc=5",
       "sourceHome": "https://www.global-agriculture.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "india-s-biggest-aluminium-maker-is-down-to-a-day-s-bauxite-2026-12-15",
-      "title": "India’s biggest aluminium maker is down to a day’s bauxite",
-      "summary": "&nbsp;&nbsp; The Daily Brief by Zerodha",
+      "id": "tarikere-lift-and-drip-irrigation-scheme-brings-water-security-to-10-000",
+      "title": "Tarikere Lift and Drip Irrigation Scheme brings water security to 10,000+ farmers in drought hit Karnataka",
+      "summary": "&nbsp;&nbsp; AgroSpectrum India",
       "crop": "All",
-      "type": "scheme",
+      "type": "weather",
       "regions": [
         "india"
       ],
       "language": "en",
-      "source": "The Daily Brief by Zerodha",
-      "publishedAt": "2026-12-15T12:17:18.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yS2E1Q2IzZ19LMmlKdHdleklDZ3lENWdfMFNqMXM2am5rV1pQV2kyOWtYeVB2ZlY5THBfMkhBclJlS000eFdoQTR5SjhoeW9Ea0w4clZoOVJ1d1dndUlielUxZ3BGTVZpeWVBZTgxd2hKWFZWZ3l5RA?oc=5",
-      "sourceHome": "https://thedailybrief.zerodha.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "telangana-announces-online-registration-for-tenant-farmers-to-get-farmer",
-      "title": "Telangana announces online registration for tenant farmers to get farmers ID",
-      "summary": "&nbsp;&nbsp; The Hindu",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-15T12:13:27.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEhuVmxHYW5MRW1IV0VhdTlWQWdPalV2LXBPU3ZiRDE2eXB2a0c5bWxhcFBXWmowVWtkZTRkS3J3WW12NUFBNUE2MjRXcVYtMVBfajRXLThyc2xNR1cxVW45WDIzNG16cS1mOUVwRFBoMXBIREFUU2ZiTThpNW1KMGFMZGhDa1FBcGhyNkFDaFZsLS11dHJ3SDBjcjNrUmwxSWN2ZnhZbWxyOU93bU1RTFkxZ3U4b05iTXF2Yi10ZHdNcFU3N3dDUEpIVGhXZnBjdFNMdi05ZldFVGVBeUHSAeQBQVVfeXFMUFZhMUkxdDBoZWQtZ2d6bXIxNlppYUVxdi1VR3QzM2x0c0dsWHdXNmYxNDhNR0RXSVNPdlpsZDRQT3VQaVVNZWhWQS0tckkycTZEeTJyeWJ3R2NyVXZKVlRlLXpEQXdJYk5hNUZTOW1uOXVFdEdjUjhwRC0wWnFuS1lneXFQTHdBQXZWQXoza1NsT0lMQWMzeDRpX0E3QmNUc0MyNDR6aGQ2UDdsM0szZktkaUV3a0pOWVp3N0ZhNEZYZVJBemc0THBlUzdFdU9rT2k0UDhjOXA4X3QzMEdUdW5nVWJX?oc=5",
-      "sourceHome": "https://www.thehindu.com",
+      "source": "AgroSpectrum India",
+      "publishedAt": "2026-12-15T13:01:56.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYm9feEpPaC14ejNaN2w3eVMyU0tfcmVRZk1OanVhRWlJYXF3UUo2WDFsQW5HUzVGaUNIVk91ZWR0M05CU1pOQi1fZmxSQXlURUxaUUZnWm5aMlVKZW8wN0NtWEhUbk5PMWczWG9yOUg2TVRVR2c3ZDJzcFR5eloxUUduR0VkeFpmQXd6YWlTYTJudmlfTEJTUzZWZVRrbEdabEZGdHVLS3hFeWxtVWJVbC1JWGtiVVhjQkVNNnl4eEpyeVJ6Mkg1RnZVZTVIT1FxZHRBVGhsZDc1OTNUT0xtV2lpQlIyeFNW?oc=5",
+      "sourceHome": "https://agrospectrumindia.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -256,25 +254,6 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "mancherial-2026-12-14",
-      "title": "Mancherial: పంటల వైవిధ్యీకరణ, భూసేకరణపై సీఎస్ సంజయ్ జాజు సమీక్ష",
-      "summary": "&nbsp;&nbsp; HMTV",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "HMTV",
-      "publishedAt": "2026-12-14T12:13:12.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakxkOHdPMGo1dXlFNk5fUmJ3Q0NvOUotYjZEQ1dUeGdkU1I2c3BuQzlwdXJXc0ZxWTNpanJVWTllZ0VkYjVIbzN5UC1IcVBEZ2RWdFpUYVBhQnpSb0dHdl9LeG5aT0M0WmhqZEo1STdGOXlZaWRUWS1QOEVhRlk2Y21tOHJDeFM0NnlrWVh0NTJoZ2hvaHVTTjVsbzRqMHRfU0dqR0V2eUNEZEVIUGhlVVl5eTFXZ9IBuwFBVV95cUxPWlp5OTVCdWxtWDVmQUE2dGhlR0xsUXh5cU55dVhsOGpkUERHanNFakRWa29Vc2oxckVBR3RyR0Fad05aUGtMd3FOb0FWbEE2c1lhQUN3QjNfaTRuN0tycHZ6QUNJUHBKQ281c21Sd0FUZEFVekd0UkNoNkhINW1iRVQ0b214eTZFaU5BcDhaQkMyb3JST0tZOUlFVlY4Sy1YVWVTSlJaTE1XZWhodmpNbU94czhoU1VVdVBz?oc=5",
-      "sourceHome": "https://www.hmtvlive.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
       "id": "digital-agriculture-market-to-reach-us-53-04-billion-by-2033-2026-12-14",
       "title": "Digital Agriculture Market to Reach US$53.04 Billion by 2033 |",
       "summary": "&nbsp;&nbsp; openPR.com",
@@ -290,63 +269,6 @@
       "publishedAt": "2026-12-14T06:54:53.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNlh3S2d2OUFlZ0lscGs2NXJhOEl0V0VybTNnUmRVVHctVWc1U3dOTmd5Y1dCdmVZVE1jYnRXX2gzNk1mcFJGMDRkRWdENWNFdFFQZUxCQnN3WDJCeXpKTlNlYjBGQlBmZ0R2cnJGZXFOc293aEhFc2hTTTY3Ri1FSHpxR19VU2JWVGt0ZkZlTlZNVmNuTHBBUnBHeVA?oc=5",
       "sourceHome": "https://www.openpr.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "ai-5-2026-12-13",
-      "title": "ఉదయం సాగు, మధ్యాహ్నం AI కొలువు- ఎకరానికి రూ.5 లక్షలు సంపాదిస్తున్న టెకీ రైతు",
-      "summary": "&nbsp;&nbsp; ETV Bharat",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "ETV Bharat",
-      "publishedAt": "2026-12-13T11:03:28.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQUU2OEtQRlJHcXNlVllkdjhpQnNseUx2SWNaR2gzSXEtdWxHWUJzTEhwaUxFVnYwNDJKVXFGd2hCaGVFRi1pMW1pTWpPbzVjdU9qbjdkUk54dXNudDZUZ0lLb0J5SXhuYWthYVpmQlZqeUVUNTVLWG8tWEhOTFUtQ1BsT25SNU41enB6THctNzNESUxLekdDclFYaFk3clNZWllTZmIwSkNFVkF0SXVaeWZyUEFlUWl5Uk5mYWVxMlR5TGVnazlTalhrWW9lTThFX3MzcEw4eXZCX1ZWQU5BN0s2UdIB6AFBVV95cUxPM1lTeXI0TnZDemo1TkpiS3VGTVBuVWtsYlJoQ0RXQzJSNnIwVkJXS25nLVcyeDNoNzQ5MV82Tl9MRlQzbVF0TG9YWld3RXZZUm5hbFhPZ013elg0QUJIZHNiOEo2UmF5bkt4TTVJX1lQXzlocDJtV0daSGRtVEt5Ni11RHpQN1dpbEt4WXl5VmZZQ0ctS2IwOXowQk10QWdzMUtPQnpfczFaOElNbFZNWUtGak1oV3g0LUZnNkx3dXZjUWI2UjZLU3N0WFZDSXhqdzBhTEdSSHhyejJHZmRkU2FONVkta2Z0?oc=5",
-      "sourceHome": "https://www.etvbharat.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "el-nin-o-impact-drought-hit-telangana-sees-44-fall-in-tractor-sales-2026",
-      "title": "El Niño impact: Drought-hit Telangana sees 44% fall in tractor sales",
-      "summary": "&nbsp;&nbsp; The Hindu",
-      "crop": "All",
-      "type": "weather",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-13T04:08:37.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbHZ0TVNidDh1cklPbGNlWkVKUURzVW5BYjhESnFBcWN0b0VpZGVzMkttaDlKNUFqTmk3Vl9ieU5EYk43UVhneEVfZzA4SmRyR3RXLVd0c2VTNVdWa1BNS3YzNEhzODFDOVRVOTdHam01Vzh0MjgwUkF4REVGUXVmNFFsMGlPemZ4V2dCU3A4eUl3SUNaYTg5c2pwX093N1hIdDkzRlRZc041QVI2YW1oR1JIcDZubm5yVVA5TTBhcmpESVcwQ1g3Z29ONlJ5cktx0gHXAUFVX3lxTE1TZWJiSTlxN0JvQW1BUlQzNUJfejVZeUd3bGZMemx4elpxd003NkZ5cndnclR4QzZWRGZ6LVNON1VESzRadnJINUlpTEtYcmtUcWxBZXBfZ01ETHB0Mi1TZnFnMnRUdHFjSk9ySEFVN0lSbWVpWlkwcVI3VHEzNHJtZER2WkFtNmN0WVlMamQtRGRjRUkzTWVoWHJxckZUdGd1aExweHNtNkNTSnctR1A4Z3RjRlY0RTI3Y29YbzdBS0l0SjhfUXVOOVNWYS0wSVBmVWR2Wk44?oc=5",
-      "sourceHome": "https://www.thehindu.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "turmeric-prices-rise-in-india-13-dec-2026-eur-1-85-kg-fob-2026-12-13",
-      "title": "Turmeric Prices Rise in India, 13 Dec 2026: EUR 1.85/kg FOB",
-      "summary": "&nbsp;&nbsp; CMB News",
-      "crop": "Paddy",
-      "type": "market",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "CMB News",
-      "publishedAt": "2026-12-13T02:00:03.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZmlvc0NwUWxPVmQ4WnJyY0lvX1pWSXItdmhqSGlwV2NuemhzSk9FUXRpOFZ0a05lVDJIRjVfcUJxRXlvNU9UY3R6cEt4eGw2Y1E0ZTdsZlM3Zm5UU3FfZUtkdlNQYllnM2owYWZ6UXVqVS0wNXBWSE11Z210TnJ0b2RDMVgtN25senNjbUlHLTRyQ1B0?oc=5",
-      "sourceHome": "https://commodity-board.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     }
