@@ -1,9 +1,81 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T11:50:42.534Z",
+  "generatedAt": "2026-12-17T06:18:33.205Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
+    {
+      "id": "iit-bombay-techfest-company-demonstrates-ai-harnessing-for-agriculture-a",
+      "title": "IIT Bombay Techfest: Company Demonstrates AI Harnessing For Agriculture And Dairy Farming",
+      "summary": "&nbsp;&nbsp; ETV Bharat",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "ETV Bharat",
+      "publishedAt": "2026-12-16T15:18:59.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTURyV2tvUnhRLWN4M3Q3N2FjZTNEeGw0MXhBcHpiVlBScW9VYTBRcTZEaDY4M3JGek8zajlIeDRrZGJYUEk2NkgyOGR4cmNfOWJDeHZkWXRycHlpY0c4VzZId1BGbmtuaGFwd21URGJ6TzREVDd3QURfVTNLdndUSk4wdE5EeWI5ekU5SjV1SWJEVllvemEwcEd4ckF2dUVvMWNROTV1S2hic21XYnZIZVotZHNkVlI4SmlLOER6TmlvLXJCU2JreFZJeFJSZVhBZ19rYWxVSHFPc3fSAeABQVVfeXFMT3h1RndSWVJpNWx0UUxFdkxGb1hRWXlfN0dLd1YzR3dGc1UyWEl6M2FpRDhLNTF4ZnpOTHRWZTZfYlBWRVRoeGl3cVNLc3JnTmhhcnBjcVd1cUd0emdFMXlFMmtxR2tTRTBYaWpCT3VwMHJ1d1NfLWdwNzVJWVVhYWltMEhkcUphUkFLMm9ZR1cwXy1BNl9yZG9FZ3ZsSWloQmlLRFlIUnZFVVJfNm5FX09SQmc2S3JEbUUzUHFCY3ZNQTA0YjVNYWFUeF9GUDlTTHZiYVRnUzZDbVVUbFQ1amQ?oc=5",
+      "sourceHome": "https://www.etvbharat.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "freezing-soils-could-help-midwest-farmers-finish-corn-harvest-ahead-of-c",
+      "title": "Freezing Soils Could Help Midwest Farmers Finish Corn Harvest Ahead of Christmas",
+      "summary": "&nbsp;&nbsp; AgroLatam",
+      "crop": "Maize",
+      "type": "scheme",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "AgroLatam",
+      "publishedAt": "2026-12-16T14:22:01.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbWVmV3JtNWJCa0hTYXRaZTJldlpNbjRqRjJjN1lXWThUZ0Q3LWN2YzlzM1MxNjFtT1A3YTUxWUF1RUhzOVNXUzJXU3ZNUnAzX05Uc2JBWmhkRnE0azNtZ3FfNWt6dFZlS1lXX1JuN1NjMUJtTGNldm9hcmg0bGhVVXM2VUJHNHRLbS1QX0RmWVdMdERva3YycnlkWERadVQ3UDg0MVJMaVhoMklCdnZUcGNhZ1lsWXNmRmw0?oc=5",
+      "sourceHome": "https://www.agrolatam.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-12-16",
+      "title": "The New Era of Indian Agriculture and Allied Sectors",
+      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Press Information Bureau",
+      "publishedAt": "2026-12-16T14:12:22.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wVkVHVnFyS3dfWWE3aHlYZE9LV1FQR05ZYVRnaHlKWFNLa0VVWHZTTU8tX0EzWV9pV3BBTXJFUFdjTEV6X3RTNnE0VTI4LU90YmpzbkVUampVR2J2SEJ6Zmd6QWJ3ZGpzaHllWEV3eE5pXzYyeHc?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "brazil-s-soybean-crop-holds-up-despite-drought-in-the-northeast-and-floo",
+      "title": "Brazil's Soybean Crop Holds Up Despite Drought in the Northeast and Flooding in the South",
+      "summary": "&nbsp;&nbsp; AgroLatam",
+      "crop": "All",
+      "type": "weather",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "AgroLatam",
+      "publishedAt": "2026-12-16T12:12:59.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYTFpRXZEb2NHRGdTYS1qYnZOMkNnTHBEV0U5TEpoSnRrVGF3YzBJOHloamJHOWpQNTFocV95amxPYlZVVUlPVlpieGVXSms2MUExU2FUTGVNOU90YmlraXZJNGE0NXQ5cHQ0VnFYY3JOUFlvZHNjVXJncmhWTTF3bDFwUnV2Q2hsTDF2Zk5FOFZOSHU4cE9td1FvRlBJS2dVMEFGZXNPZVZ5blJrQzVlQWprQzhLSUo1enNfOGdlMDhjYVctamc?oc=5",
+      "sourceHome": "https://www.agrolatam.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
     {
       "id": "2026-12-16",
       "title": "వర్షాధార పంటలను ప్రోత్సహిస్తేనే ఎల్​నినోను ఎదుర్కోగలం - వ్యవసాయ శాస్త్రవేత్తలు",
@@ -24,36 +96,21 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-12-16",
-      "title": "The New Era of Indian Agriculture and Allied Sectors",
-      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "id": "1200-2026-12-16",
+      "title": "ఉల్లి క్వింటా రూ.1200",
+      "summary": "&nbsp;&nbsp; Andhrajyothy",
       "crop": "All",
       "type": "scheme",
       "regions": [
+        "telangana",
+        "south",
         "india"
       ],
-      "language": "en",
-      "source": "Press Information Bureau",
-      "publishedAt": "2026-12-16T03:01:57.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjd1l1OHQyU0ZmOXBTUXg3Qm9PT1hJamQtd0dUODcyalVLQVVKVEdDc3lVUmFPOE5yc1RzbnEwa0E3V211NmFHNDVfOFVDb2FzMVlZbWNLdjB0UDV2YlNIRzI5MHBZNERPRTNPSDlMdDkzQ2FtQnpyQw?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "india-sets-2027-copra-msp-at-rs-12-428-per-quintal-for-milling-grade-202",
-      "title": "India Sets 2027 Copra MSP at Rs. 12,428 per Quintal for Milling Grade",
-      "summary": "&nbsp;&nbsp; Global Agriculture",
-      "crop": "All",
-      "type": "market",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Global Agriculture",
-      "publishedAt": "2026-12-15T16:20:37.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ3ZjcTNNVzlkTENSTVZGUGZXSm1qR2dwMnJqbFZBcEFmSmcyQXl0RjM3UXJ3QjdWTXF4MUFGSGpPeHAzdG1SUTlvMWJXWWJzMUtoSGZpd19OVHctU2duTUJxaFZtWkctSlNIOWNiZXJLRHJIQ0Z6cGNhMGQ4UGpmdWgwWjI5dThid3NIVWQ3S1Bab2VsVG9YbEdyaVBMVjg1cFN4Qy0zSUVQdllvQk5DVWRWQzhiTDQ?oc=5",
-      "sourceHome": "https://www.global-agriculture.com",
+      "language": "te",
+      "source": "Andhrajyothy",
+      "publishedAt": "2026-12-16T05:47:59.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRDU3YktaX3VzVjBCb1FtYV9BQXRqOHpnT0o4X0NYWERkTnBaUHNLSFdIZFdwOFIyem9aZHR2QWFBSUVZQlg5a3c2eXJhN3k4cUs0SWFZYVYyRDYzank2Q3RQQ3l6YTlOSnUxaVpheHVjZlBoSFZTT0VtM1N3cmNGeDNHMm1YeXFOWUJ1QzJpVWgtaTBYWFo4NVRCdmltcHhaQUQzZHR3?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -130,23 +187,6 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "the-next-frontier-for-agri-stack-digitising-the-complex-informal-reality",
-      "title": "The next frontier for Agri Stack: Digitising the complex informal reality of Indian agriculture",
-      "summary": "&nbsp;&nbsp; Ideas for India",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Ideas for India",
-      "publishedAt": "2026-12-15T05:52:24.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcHNzdFZxaTNTQVF3UHNFel9NUS1YM2M4NGVkZ2xjcm9HWU5hblV1TlVod2JOS1JROWROQUZMaEJNaXpWdnNIMXFkYldhZlVITVhwdWphcHoxWDlaWmJuTE9lNGZPWXZBdUNrRkpuTFZ0b2ZQVTF3dTdyRVdodVl2YlRncHBlMGdsaHl1Tm1xRWc1SFNCZE1UbmdYb241djhyMXJ0Sm8td1hGZV9od19wNmxZSXZWS0dXbU9UeV9uamJpeVpUanJXaXlaSHZLRWlLdFdDSnA0Ulk4QQ?oc=5",
-      "sourceHome": "https://www.ideasforindia.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
       "id": "turmeric-prices-firm-in-india-fob-15-dec-2026-eur-1-85-kg-fob-2026-12-15",
       "title": "Turmeric Prices Firm in India FOB, 15 Dec 2026: EUR 1.85/kg FOB",
       "summary": "&nbsp;&nbsp; CMB News",
@@ -166,29 +206,14 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "minimum-support-price-for-copra-2027-2026-12-14",
-      "title": "Minimum Support Price for Copra 2027",
-      "summary": "&nbsp;&nbsp; Press Information Bureau",
-      "crop": "Paddy",
-      "type": "market",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Press Information Bureau",
-      "publishedAt": "2026-12-14T21:22:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE13WXU5VGRMaHVOMDE1VWJNdmFRWklnWmc5bE9xLU9QYndfLWQ4MEdzTHk2elhPTzI1SGlPaWU2NGJralFvdWlmTG9VTXN4MmZGN281cENoMm90cnU3bnRvOWJ5OTk?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
       "id": "tummala-urges-niti-aayog-to-advice-centre-on-linking-farming-to-wage-gua",
       "title": "Tummala urges NITI Aayog to advice Centre on linking farming to wage guarantee scheme",
       "summary": "&nbsp;&nbsp; The Hindu",
       "crop": "All",
       "type": "scheme",
       "regions": [
+        "telangana",
+        "south",
         "india"
       ],
       "language": "en",
@@ -219,23 +244,6 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "total-area-sown-in-india-s-current-kharif-season-crosses-1-016-57-lakh-h",
-      "title": "Total area sown in India’s current kharif season crosses 1,016.57 lakh hectares",
-      "summary": "&nbsp;&nbsp; DD News",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "DD News",
-      "publishedAt": "2026-12-14T13:09:06.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSUhua3Q4OEpCUDlqTWVGaU9zcjJMRUNnNmUxTUZZS0FRYU5VdjI1TXFVR2FEOTItc0R3Mm1uZC14Q0hJam5MaEhnM0s3eThuVFg3UEJlZjZGajVtOGFVbmZFWTZIQ1NlLUI2ZzRxRkx4aWpOc3l3LUZjbko4Y09zYjRXUU15UkppRnlla3c5SThkR1BqdE45T3JUMkxpZ0ljR3dybV9R?oc=5",
-      "sourceHome": "https://ddnews.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
       "id": "record-breaking-el-nin-o-raises-concerns-over-global-agricultural-produc",
       "title": "Record-breaking El Niño raises concerns over global agricultural production",
       "summary": "&nbsp;&nbsp; AgroLatam",
@@ -250,6 +258,43 @@
       "publishedAt": "2026-12-14T13:05:24.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29UOEFRODM3NlZ6NlJxY0gzOXhORGtsR1VWeVByTFlKTWMwWVVmRlhjbzNUaFozSHYzdGFibzd1c1ZsUlFfQTJqWDMxazJ5U2gtT3EzbG53MG5OVXdMdE9MZXBYcWxNMURjaDZqbU5HZGtWTVBfLUdNNnMtaWp3bk9ZanR6bXE1RjQwNXI1RW1kTUZ5YzlvdDJzVkhFVmd3MDJmZi1VMVhNYU5LOFNIU3ZRVjg?oc=5",
       "sourceHome": "https://www.agrolatam.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "mancherial-2026-12-14",
+      "title": "Mancherial: పంటల వైవిధ్యీకరణ, భూసేకరణపై సీఎస్ సంజయ్ జాజు సమీక్ష",
+      "summary": "&nbsp;&nbsp; HMTV",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "HMTV",
+      "publishedAt": "2026-12-14T12:13:12.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakxkOHdPMGo1dXlFNk5fUmJ3Q0NvOUotYjZEQ1dUeGdkU1I2c3BuQzlwdXJXc0ZxWTNpanJVWTllZ0VkYjVIbzN5UC1IcVBEZ2RWdFpUYVBhQnpSb0dHdl9LeG5aT0M0WmhqZEo1STdGOXlZaWRUWS1QOEVhRlk2Y21tOHJDeFM0NnlrWVh0NTJoZ2hvaHVTTjVsbzRqMHRfU0dqR0V2eUNEZEVIUGhlVVl5eTFXZ9IBuwFBVV95cUxPWlp5OTVCdWxtWDVmQUE2dGhlR0xsUXh5cU55dVhsOGpkUERHanNFakRWa29Vc2oxckVBR3RyR0Fad05aUGtMd3FOb0FWbEE2c1lhQUN3QjNfaTRuN0tycHZ6QUNJUHBKQ281c21Sd0FUZEFVekd0UkNoNkhINW1iRVQ0b214eTZFaU5BcDhaQkMyb3JST0tZOUlFVlY4Sy1YVWVTSlJaTE1XZWhodmpNbU94czhoU1VVdVBz?oc=5",
+      "sourceHome": "https://www.hmtvlive.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "origins-of-agriculture-japan-rice-farming-shifting-cultivation-2026-12-1",
+      "title": "Origins of agriculture - Japan, Rice Farming, Shifting Cultivation",
+      "summary": "&nbsp;&nbsp; Britannica",
+      "crop": "Paddy",
+      "type": "scheme",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "Britannica",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Wd2YzeUdNLWNvTXdoZVFYbXI4RWxqbFVvZjZER3V1TXdtanY0QVg5VDlnQVNxUTRlQUwwOW5JejBnZkw0S3hOLUY3Vl9wV1J6MVNVaTdrOU9LMWFteUVJ?oc=5",
+      "sourceHome": "https://www.britannica.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
