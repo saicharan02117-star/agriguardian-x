@@ -1,9 +1,175 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T06:18:33.205Z",
+  "generatedAt": "2026-12-18T05:42:45.463Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
+    {
+      "id": "telangana-14-2026-12-18",
+      "title": "Telangana: తెలంగాణ రైతులకు గుడ్ న్యూస్.. వరికి బదులు ఈ పంట వేస్తే ఎకరాకు రూ.14 వేలు",
+      "summary": "&nbsp;&nbsp; HMTV",
+      "crop": "Paddy",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "HMTV",
+      "publishedAt": "2026-12-18T05:12:19.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSmNGcF9TVENNZmg2dWNiQkVYSDZFY0pOZ09KNTRNdXBOMndSdy1tWDRibkFaMFVHekFlQ0VmSjZuWlRRWGNSbHB2ZjcyaXVsMENVNHk2RGIzUmVaUVh1dk9yRzJ3RjgydGNhaUxFS0ZsbGc4MVpWa1FIbjU1b3daNi1ZVzZCM0dXMDNFSmN3UXhIQUhKX3c0NF9UcFQ3TXFGYThPSHFscjVEWTJ5cjhHd2J6RlV5aTI4dWdSUzBB0gHDAUFVX3lxTE1TMy1UX0RvVkViS29PalgyY3BQLVZ5ak8wcjJxWVN1XzlkQ09VZDUyRm01elczVk90SEtva29MUWlEbTVaUk80dWdCVkhjbnc4RVBwQ1FHRFZPemxzRHB2QWhzNFlfdkI3RV8wX2prcHhfMFRhbklCZS1MNjk2LVVuaE1scUpPamZiU21Ud0FKd29DeHZxUzdBRXBidHBLOUF4MUYyVGRTUFZsSjhVNXRSeFJBOEU4NWpTTm9RZ29PTTJoQQ?oc=5",
+      "sourceHome": "https://www.hmtvlive.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "farming-idea-3-2026-12-18",
+      "title": "Farming Idea: పావు ఎకరంలో సాగు.. ఏడాదికి రూ.3కోట్ల ఆదాయం! ఈ పంట ఎలా సాగుచేయాలంటే?",
+      "summary": "&nbsp;&nbsp; TV9 Telugu",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "TV9 Telugu",
+      "publishedAt": "2026-12-18T04:30:55.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSHZHVjRWaWZyWnpIbXhrR1c2QkZSWXFBaHV5NVlZU0tpZzJuc2xtTHpzeWtody1LM1lFWEx2cU8yVWN3VlE4V1pIRjUya3AtY2tkejZpU1BIRVpUUTI1TmhvcXk1ZmtWVzBKWFlJQ3pVeUZmYzl5V2xaNlRWY3BmQ2N6MFNFQ1plZS1XSTZMOVVxT2VwX3pLM0M2QVVCOUFmbXNwOXkycFFuSmkzUzgwUkxDZWUzMzNuZGptdXlSdXN1azQ2d0VRLTBfZXN6ZllvZ0NaekhvdjdfclJ0eVpiMmxqZmtmUdIB6wFBVV95cUxQTFBBX0MtWHFteFdhWFBHcWtiUmY0bVM5dlRCLVhlZ093T0RtT1lzZzZSb24zUmRkZUsxVzFzUE5nNVhJUHNJR3phQWpUZWpQcHJMUEZ0S2tvaXVZbXFmWTkta0o4ZUY5VmFLMkxQNDF0bUlsdUdqRlN3V09VUUtmQWY4UGNHandvQmNsblJxMElzek0xaHQ5ckhTRHJSbUtNaEc4VE5XUHd4WGpBcjRfVDVOQmdGQTc4NEVscUJnc3lHUmh4ZVJIOGIwOWJiX3Ewb2FoZWxxdHpNTWhhRWRLSmF0UG52S2xTdmdJ?oc=5",
+      "sourceHome": "https://tv9telugu.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "turmeric-prices-plunge-13-500-quintal-in-a-month-farmers-worried-2026-12",
+      "title": "Turmeric prices plunge ₹13,500/quintal in a month, farmers worried",
+      "summary": "&nbsp;&nbsp; The Times of India",
+      "crop": "Paddy",
+      "type": "market",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-18T00:28:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOejJDNkRHSlc3bjhkUGVWX1ozaDhFN2FvSEZKMDhxRmpJQ2JTMjg3ZDdEMTBnVnR6SU5faTViSjVOS2FOZTRyYy13MHQ1eEFrblh6amZKTkUtdk5QMllGWFg3Z3Q2c1JtRW95RUtRVUNEZGdnZ3lwaWdfTk1fR1ZsSDVVeDJpRjNpT28yZHFGUW1fdUVXdU5UVU82WmM0czV2MHZSdmt4amh0dW95U0hmbXYtZUsyWVNVYkt4TmFpMG94U2EtTHhXUk5JNzJ1X3k2QXVPbG1GRdIB3AFBVV95cUxQNWx6aUhQa2c2TmJPX0tzT3BmTkQtem1tRzdrV2JXQ3BRaUJYZmJnbkpwQ1pKbWpZV1RNM0RnNXNJNUdpc2pFVFRvWWRSVm04akxsbWJITXNsdzhOT3FnNXk1R2hKY2NHQmJ5Q0pMbGFHS2lVQ1RST1JzeGt1dGlkS2ozMVpGY3VJdmNEaFlNQ2ZaWGtaVXdrbm9YOUxZNHcwdTFzXzdCMWE4QjNRQVhOQnBjdTZsT1k5d3h4cVljNTBNV1FfN19Gd045OV9OUUJiVlp3WHBIZGlaMzNS?oc=5",
+      "sourceHome": "https://timesofindia.indiatimes.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "7-crops-trade-below-msp-ragi-and-sunflower-face-steepest-price-gaps-2026",
+      "title": "7 crops trade below MSP, ragi and sunflower face steepest price gaps",
+      "summary": "&nbsp;&nbsp; AgroSpectrum India",
+      "crop": "Paddy",
+      "type": "disease",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "AgroSpectrum India",
+      "publishedAt": "2026-12-17T22:34:42.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVUdMaHZJUWtKSXdMRkN3anVxQURWZEFRS3FBdVpicXlGSWJzVDZ3OUtobWptcnFYMkdiZ1hpTVplWllpNWR4YzBCd2FHWWM3cVJhcHROWHZ1NVZXMW9UWkNFcXhtaWlFRUVYYmZQd0lNZmtHbE9yRUZiYmFkMVZnUlNOdG1NTllwR1pfVkVkTnBPcFFsVjVyOVd6dTJWb1JWRlpWTkpHU0Y2eV9qWEtWcnBzREZYM3pxRloxVg?oc=5",
+      "sourceHome": "https://agrospectrumindia.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "2026-12-17",
+      "title": "వరి సాగుపైనే రైతుల మక్కువ..!",
+      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "crop": "Paddy",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "Andhrajyothy",
+      "publishedAt": "2026-12-17T19:25:44.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSG1YMUJ1bXlOOE9sNmd3Y01hWnNqOGVobHR4VjZpbkI0alF3d1BwNUpaUGRNWmFuZzNVUXRVWXFWM3pBdS1oYzE2YmlQT3VoeWg1NnB4d2NUSnRtSzEtdTdqblNNMm5OeVBhMjJrMmthYnJEMktIM3Rpc1FySmJHX2VnYkgtR3pJTGJFeXE0cnF4RjlHa1k5SHhYeS1oXzFTeDNOOUZrdzB1cEdocW9HSzNYdXU5TWYxRFBhS281TQ?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "giz-pepsico-india-and-bayer-partner-to-advance-climate-resilient-maize-f",
+      "title": "GIZ, PepsiCo India and Bayer partner to advance climate-resilient maize farming in India",
+      "summary": "&nbsp;&nbsp; AgroSpectrum India",
+      "crop": "Maize",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "AgroSpectrum India",
+      "publishedAt": "2026-12-17T17:35:07.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObTdBU1VLdUdDRDAtbDB3bTdsU0lDZ2VZSzJGY01sOTRyQnlENEpZdnNJOFNLcHFMVW8xelBoNE1kZTlzLVk1cVBNZ0l3TzdVT3BrcElkdEUzZzJyc1ItQTcxRk1WR3NZeGRJaEdpSUdaa054MVhEUElWcEVjV1E2SnIybUNFZ0c4OXo1aXZxNUhib2EyTjRYbzJseFU5cWh5QlNzbW1adWJUSGFHYk1iZGZ2RlJHeGxwUlVqMGVNNVBsTi1VV2p4dllUVVg5RkVramc?oc=5",
+      "sourceHome": "https://agrospectrumindia.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "icar-2026-12-17",
+      "title": "వేసవిలో బీరసాగుతో అద్భుత ఫలితాలు - ICAR విత్తనాలతో సిరులు పండించిన రైతు",
+      "summary": "&nbsp;&nbsp; ETV Bharat",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "ETV Bharat",
+      "publishedAt": "2026-12-17T08:49:14.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNzJQeXhWUUZpaW9KWkQwNDYwY1Q1czFpUVRnNWJGQ3VnLXFjZ3gxMFlERTMtcTNWSkM0R0lGQldxcy1YR1E5R01IOVVKYWE0dHdhVG0tcmFQLVdwRGNQN0JFMDhXQWxxZl9VQVJNZTJPQ0Z2alBXWll1Y3pFcFFTT2JxOTBQVmZZeVJQeWtEWi1mRm1wM2FuZXh0bFhNbEJ4WWVSdmQzWUNNZHM0clJaYXNHNEFJeWZwWDJjTzY3UXVnVHRrNm9ya2VSUlVxZklBUlpqc2w5TnR4YzBqRHpMcEx3RElGTjY4ZXUxMdIB8gFBVV95cUxPSkd4QjhOSXBwVTJPWFZzLWZveFV1T0lKS3YyUGczTVo1VWhnX2E2clhsOGFPY2V3YmtiQ3NLSGZCWHRBT2JoY1JWa2NsNnhLeXVPSmhLdnBpV2pVT01MazFWcFBXdEtWQm1qcDNBbUxObU5xSkszUXFxQUpNZ21XaURSVUtQcDhXbzRKdzQ3UnVpcGlKZUVNRkRxaFJ4bkFIWEgxY016d0JvNld6U2JMa3ozaV9RdGIyVlQ1Q2ZHaXFJeGVEQng4eXl0dTNZOHVmWmdOemlfa28yYTRiSjhBaG9fNHVrWU50ZjdHM0ZYWEFlUQ?oc=5",
+      "sourceHome": "https://www.etvbharat.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "5-2026-12-17",
+      "title": "ఎకరానికి రూ.5 వేల పెట్టుబడితో రూ.లక్ష రాబడి- నీరు లేకుండానే సాగులో అదరగొడుతున్న రైతులు",
+      "summary": "&nbsp;&nbsp; ETV Bharat",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "ETV Bharat",
+      "publishedAt": "2026-12-17T07:01:45.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemVHZGNaQTdDdXVrMkctN2wzay1JUU1xX3R6U2RHdEpwVWFxajd0V0NSdWZpMUlxSHhlMlRZeWZPd01haWRYUElmN1RxMzRxSXQ0QmVmeHJsMFBuREV1WFkyNEwyTmM2YWdyMU9pNGR5NGRfRDU2anZaTFFEQ3JTTlI3Zm1zTkVnbnAwV1R3b3B1SUYwZU5la2NUOU0yR3VZdnlNZlE3VEF4UkU2LWI3M3lUUkgtRFBKMlhIc3NrZXFKZFkwS0hVTlFzRk1ZOEdpSFFN0gHYAUFVX3lxTE42Q3VaQ0p1c0RzaGRqSDJvRFNuWGtETEQ2dWVWMjZHVFE0MGFDY0dKaEM3NS1tU2hQOE4teUIxbmdtSFNEemNWbEQ1QkxaUkkzRnFMci1NVTRPUjBFYWxaeHE5UHN5ZHFTb1hURVgycHRubGloaXYwb19paEp4bW1BeFE3NHhpT1NRcHJITndXV21zMzVuUDFGX3RiT0VjLWpCOEh5eTU0SXIyRy1RYS04SG9mdTFkUERneVZjQmttVjVfWVN3SEZrZ1ctaGJudFE1MkxxX09XUg?oc=5",
+      "sourceHome": "https://www.etvbharat.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "ciari-sri-vijaya-puram-promotes-sustainable-agriculture-under-khet-bacha",
+      "title": "CIARI, Sri Vijaya Puram Promotes Sustainable Agriculture Under Khet Bachao Abhiyan at Tushnabad Village | Indian Council of Agricultural Research",
+      "summary": "&nbsp;&nbsp; Indian Council of Agricultural Research",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "Indian Council of Agricultural Research",
+      "publishedAt": "2026-12-17T03:31:43.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5rTlZOYUtmekVwdnE0OXpiZlQ2b25icXdjbWtvTUxYS3E5WENleC1CSFBFcGc5S2VaVjZpeENyUmlGekpEdHh6Zw?oc=5",
+      "sourceHome": "https://icar.org.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
     {
       "id": "iit-bombay-techfest-company-demonstrates-ai-harnessing-for-agriculture-a",
       "title": "IIT Bombay Techfest: Company Demonstrates AI Harnessing For Agriculture And Dairy Farming",
@@ -77,81 +243,28 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "2026-12-16",
-      "title": "వర్షాధార పంటలను ప్రోత్సహిస్తేనే ఎల్​నినోను ఎదుర్కోగలం - వ్యవసాయ శాస్త్రవేత్తలు",
-      "summary": "&nbsp;&nbsp; ETV Bharat",
-      "crop": "All",
-      "type": "weather",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "ETV Bharat",
-      "publishedAt": "2026-12-16T08:55:55.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMndBajNGa0dYaHAyQ01ZZWg0V3ZqaExGSEZXUG11ZHkwOXJScHpQM3ZYcGJhNXk2SkVhemNCOGhTcVRWTGtMemhabFRYQlJiM1FNb09DMXYzbGtvM1A1Rm42bjFyaVNLRXRZX01kVXJ2ZzAyanRUQjdzODFHZXRxOWsxYzBwYnNvQks0blZzWjNsaTBIS1BtRlBDanN3cEljLXFaN19na2JCYTl3TDhfTnh4S0JiaGNOMjdWSWtGOUlRQkFMQlFj0gHMAUFVX3lxTE5KVTh2ajNwd0RYd1h4SEVkRkluXzhKakVjZFFlS0JDdGF3bldUTks1TXREazBfLTF0alB4THZwLUQya0hPcEVhMWE4czh2eHN5VTRNWW9DalRQVVgxTVJzUzc2VlFzQ040cEtUUHJ3U2VyMnBWZUVtakNhdGF2ekEwRTBLZVNQRVVWX2IyaFF0MGpPbzJhWGR3dVJtalBFcTNjNGVIbDlzMU5JWm1HTVpFT3hLMUk1akJiV1BFckZXSWlmbXZPN3JjVjNmUA?oc=5",
-      "sourceHome": "https://www.etvbharat.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "1200-2026-12-16",
-      "title": "ఉల్లి క్వింటా రూ.1200",
-      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "id": "rabi-crops-face-bigger-el-nin-o-threat-as-farm-stress-deepens-2026-12-15",
+      "title": "Rabi crops face bigger El Niño threat as farm stress deepens",
+      "summary": "&nbsp;&nbsp; The Hindu",
       "crop": "All",
       "type": "scheme",
       "regions": [
         "telangana",
         "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "Andhrajyothy",
-      "publishedAt": "2026-12-16T05:47:59.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRDU3YktaX3VzVjBCb1FtYV9BQXRqOHpnT0o4X0NYWERkTnBaUHNLSFdIZFdwOFIyem9aZHR2QWFBSUVZQlg5a3c2eXJhN3k4cUs0SWFZYVYyRDYzank2Q3RQQ3l6YTlOSnUxaVpheHVjZlBoSFZTT0VtM1N3cmNGeDNHMm1YeXFOWUJ1QzJpVWgtaTBYWFo4NVRCdmltcHhaQUQzZHR3?oc=5",
-      "sourceHome": "https://www.andhrajyothy.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "tarikere-lift-and-drip-irrigation-scheme-brings-water-security-to-10-000",
-      "title": "Tarikere Lift and Drip Irrigation Scheme brings water security to 10,000+ farmers in drought hit Karnataka",
-      "summary": "&nbsp;&nbsp; AgroSpectrum India",
-      "crop": "All",
-      "type": "weather",
-      "regions": [
         "india"
       ],
       "language": "en",
-      "source": "AgroSpectrum India",
-      "publishedAt": "2026-12-15T13:01:56.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYm9feEpPaC14ejNaN2w3eVMyU0tfcmVRZk1OanVhRWlJYXF3UUo2WDFsQW5HUzVGaUNIVk91ZWR0M05CU1pOQi1fZmxSQXlURUxaUUZnWm5aMlVKZW8wN0NtWEhUbk5PMWczWG9yOUg2TVRVR2c3ZDJzcFR5eloxUUduR0VkeFpmQXd6YWlTYTJudmlfTEJTUzZWZVRrbEdabEZGdHVLS3hFeWxtVWJVbC1JWGtiVVhjQkVNNnl4eEpyeVJ6Mkg1RnZVZTVIT1FxZHRBVGhsZDc1OTNUT0xtV2lpQlIyeFNW?oc=5",
-      "sourceHome": "https://agrospectrumindia.com",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-15T23:00:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOclNtbG0yWDViX0F6RTNvTUtXNVB1TjZ6MFN1Z1hXWjdUdUFQQ1ZqTzBaOGZvWDEya3c5STI4bHRDaFRzd3JpVVdIamlsbnFSQmQxaXRZR0JGVzdpVThsenhnNTVaXzloOEd4dU5aVzF2TUhxVEVpbFNpSno1elcyRWRkLXFsbFdIZXVuc1ZOTGt1VUpZNXFZWHdFVFpxOEtOYnl3YzNpRHIwZWpTMU40eHZJYVB4M1FhMmJPSzNPONIBxgFBVV95cUxPaVRLRktScFlVeTA0aEMwa2xnTFZFbE0xaURWYkhQRkNabGFTN2FDamMtSlJaRm1oemMwM19ZREtLamh5ek9GTW9PN3lVODhPV3ZLV1JmSGp6WTluTFkwZVpGSG1Ub0FnOWZvME1vQ0taTWFZckVFLWNnSWZRQWlUaXdlRHhZVlhZd1VHeGxRcEoyb2ZzbW5uNG1ycl9uemxEOWxOVkNiLUlRV1Y5WVFiNVh1aGdYeEc1U2JvTVVkd21haGtqdFE?oc=5",
+      "sourceHome": "https://www.thehindu.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "maha-govt-plans-rs-1-156-crore-package-to-centre-for-horticulture-conser",
-      "title": "Maha govt plans Rs 1,156 crore package to Centre for horticulture conservation",
-      "summary": "&nbsp;&nbsp; tennews.in",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "tennews.in",
-      "publishedAt": "2026-12-15T12:06:56.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSzVzaDlaRXROaTFBbl8wQ242TXIxMEJzbnR1RTZWQmZzOF9HYmdkeGxDVTJqaXFoVzk0X2RhdFBRNHVQNGhTSFpSQkc5OTAtVGgyZFZJcG5GeUMtVEd4NzJpNlhMaGs3U3ZaSHFMUjRwTXF1WXZ0S1dVM01JdFFZbUg2Z0NVNmd2YUpuNHNETWcxaEwtTUJITmhadkRmQQ?oc=5",
-      "sourceHome": "https://tennews.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "jammikunta-2026-12-15",
-      "title": "Jammikunta: ఆయిల్ పామ్, కూరగాయల సాగు వైపు రైతులు మొగ్గు చూపాలి",
-      "summary": "&nbsp;&nbsp; HMTV",
+      "id": "telangana-announces-online-registration-for-tenant-farmers-to-get-farmer",
+      "title": "Telangana announces online registration for tenant farmers to get farmers ID",
+      "summary": "&nbsp;&nbsp; The Hindu",
       "crop": "All",
       "type": "scheme",
       "regions": [
@@ -159,11 +272,11 @@
         "south",
         "india"
       ],
-      "language": "te",
-      "source": "HMTV",
-      "publishedAt": "2026-12-15T10:56:07.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNVphQjM3VlJzaXB5V3VWV2xvT3dQWHBMR1FzTDFTZURvcEFqNjVTMWJ0VnJPSmo4WVVuT0xPLU9XTVhlTXZJeC1Da1RRXzZDT3NLLVB5NEI5TTVEUm9sZ2h6TlZDM0pVYk9aT1RXMlM2Z0liSk9YZlVaOFhsWWdfaFJLRkQxRTJESVFBUXVCc29xNmFIbnJMT054WHhYRzdVR3I5NkY3d3RRTjM2eWpObNIBtgFBVV95cUxPWUxMbDQ3Q1J3Y3ktcHRrYV9IakgtYzA3Um5qa29SaFROVU5BREVCYVU0MEN3VDlVSk0yR3ozMGxRQlduUkRJRmtiVjdZY0JsazdJc3FFSUUyRDAtQkI5S1F5aWJXMnB1RnhNMjQ0aTdGNUZnNWl5RlpXak55LVN3d09EcERRV2xEdWhrSUVxU2NiXzZoWnpTeGg2ZVJ4ZWFqWXhlc2pJREhjcGZWN1pBbFJlc3VGdw?oc=5",
-      "sourceHome": "https://www.hmtvlive.com",
+      "language": "en",
+      "source": "The Hindu",
+      "publishedAt": "2026-12-15T12:13:27.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEhuVmxHYW5MRW1IV0VhdTlWQWdPalV2LXBPU3ZiRDE2eXB2a0c5bWxhcFBXWmowVWtkZTRkS3J3WW12NUFBNUE2MjRXcVYtMVBfajRXLThyc2xNR1cxVW45WDIzNG16cS1mOUVwRFBoMXBIREFUU2ZiTThpNW1KMGFMZGhDa1FBcGhyNkFDaFZsLS11dHJ3SDBjcjNrUmwxSWN2ZnhZbWxyOU93bU1RTFkxZ3U4b05iTXF2Yi10ZHdNcFU3N3dDUEpIVGhXZnBjdFNMdi05ZldFVGVBeUHSAeQBQVVfeXFMUFZhMUkxdDBoZWQtZ2d6bXIxNlppYUVxdi1VR3QzM2x0c0dsWHdXNmYxNDhNR0RXSVNPdlpsZDRQT3VQaVVNZWhWQS0tckkycTZEeTJyeWJ3R2NyVXZKVlRlLXpEQXdJYk5hNUZTOW1uOXVFdEdjUjhwRC0wWnFuS1lneXFQTHdBQXZWQXoza1NsT0lMQWMzeDRpX0E3QmNUc0MyNDR6aGQ2UDdsM0szZktkaUV3a0pOWVp3N0ZhNEZYZVJBemc0THBlUzdFdU9rT2k0UDhjOXA4X3QzMEdUdW5nVWJX?oc=5",
+      "sourceHome": "https://www.thehindu.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -183,137 +296,6 @@
       "publishedAt": "2026-12-15T09:14:52.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUlRqM1JzUVg4cmh3NXgzbFJWVlZaaUFzWUxfZHlVSDlQbWE4MlJvVktoX09PNU5POVprTTBkRlhvbi1zM3BGWC1fZmU2aE9DYm1xY3F4TTZnZURxcFBYZVhmUU9Qd3F4ZlU4NUZwTDM1a2ZlOHdKcGJpUEpfMl9EQk1NdE9Ic2JQRmMtczZHWXYzbUlFTUtfRjBjSGRXSXg3WHJfRmRfbTJ2XzlYSC0xRzlDTmxsVWxpNlZBMDVrakhCYkQ1NmFFVGFRckNzQkozVnk1MFVzdURIVUVMeUNnWkhJd283MEUxX0dxWmNTTzdDX3dXSVg4UFBTNlFxYmvSAYQCQVVfeXFMUDQ5cjZrNTlodUE3UktrZS0zTWVkUGdKcWkyQWhnLWNxUFZuQ1lGTTMxdWM1QkcwN2djUl9DdzFFN19xNlFBem1BdXQzNGxuSjRQT3hGazk1MEpEcHZKRHltR0hhOG82RjFHYUFyTm5mblU1SE5nNXhNQURYUEV6dGJra0NjQnJFZjdUSGpBcEs2LXZ5am43dUlFT2E0MUNJenc5UnZRR0pxZ1FQQWY1Y0RnbEZKS1NUU1Rybi1RNHEtbGdPZkNNVDZmM0l5WXhVQ3A3cjQxTXhzYTFSelNPbWlGUndseW52clA0RXE0bDRPSm5sbTVJRnQyalFfRUxPVldhQnk?oc=5",
       "sourceHome": "https://m.economictimes.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "turmeric-prices-firm-in-india-fob-15-dec-2026-eur-1-85-kg-fob-2026-12-15",
-      "title": "Turmeric Prices Firm in India FOB, 15 Dec 2026: EUR 1.85/kg FOB",
-      "summary": "&nbsp;&nbsp; CMB News",
-      "crop": "Paddy",
-      "type": "market",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "CMB News",
-      "publishedAt": "2026-12-15T02:00:03.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOU1NR2JzUms5M0NWU0x6Vzdndm5oNDREd0UyT3hlaFgtZ1BfTFJWSndEZDlGam1sYTE5SDlIR0VKUWRqVWItLTZnRFk5LXg2OTE5VUpJN0J0TVpTQjFnZWN4ajBqaV9KR0NuQmFkTE52QWJHU0d2WjFSRzF4RWg2TmlwMjJYWkVYT3c?oc=5",
-      "sourceHome": "https://commodity-board.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "tummala-urges-niti-aayog-to-advice-centre-on-linking-farming-to-wage-gua",
-      "title": "Tummala urges NITI Aayog to advice Centre on linking farming to wage guarantee scheme",
-      "summary": "&nbsp;&nbsp; The Hindu",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-14T15:58:37.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdW9jLWtjVFhXVi1femZuZVR3d1ZzdUN1cDZELWQyckxZV0FGZ0w0V2MyclhJZzl1MWloOHJHckpwMmM3emlFRjU5TmdYbkQxVmpJeVhMdXN5VlJ6WEZhZlVHbU0tcDFBT0F4clRraDhGYnpFYXM0UjNkY0EwVXpfc1pIc25uVWtLWHBsNTFvQTdQY0FhS3E3cDZxOTdnQ2hQSnNpSU5NbFY3Mkl1ZldWcVdiWW5yTEJZMUs3aUZ4eUJ2MV9sRnMxSzFPMVJydmhVNnFMWEFCVGJNNFBQMk1WZDNmNm80Z0c5dlQzUjNBT1pId9IB-AFBVV95cUxNMllSRXR1WXRZSi1PMFk3VE55amdFd2pTcTZ1LXhGUFBDV0RONnJXc2NIc0FSV2pacnRvaUh0WS1ZOVZ4RzVjV0x6RFhYaFRDb3o3V1VRdnloNmFKXzRSaTJoT01jM1ZpRkdLRUtiWUlWWEMtdW9uOWVFTUZ6M3VEc0VvZnRxUzdncXh2RzNTQkxhWEQzWkN1c0tFMTE2a1ExQXRRVEJ4VXRvSmJQeWQwaE9zUmxIdlBSNTlQTWRqT2J5NVk4NVA1VXJHYlZoLVB4eGV2a0wyZDY1MUtDQnFGOFZQUDNCS0d3Z1N2Y2ZQTTNGSnVGakFCdA?oc=5",
-      "sourceHome": "https://www.thehindu.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "tummala-urges-centre-to-frame-comprehensive-agricultural-policy-2026-12-",
-      "title": "Tummala urges Centre to frame comprehensive agricultural policy",
-      "summary": "&nbsp;&nbsp; The Times of India",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-14T14:03:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX2ZKRGtvMGhmd1EwZEk2R1ZaekhfYUlOYjFvdWNqRVNJcXlNNHZMVVkxdlB4Y0pIbThEUDFBY2M4SXRQVGRJc2tPQjZXRzJ2ZG9MbzFVQmh3cWdLNWdKbmF1U2phaFZvbXFySkRveVNfZWFNckxCNS1kNXhhVmR4MHBfaTdCWTVUaWxhYUc0Y2hIcmtJNzhXYVBpS3VHeVAwb0RuUVNyR0kzS09nVzljdVkwZTNFU0ZwTkdnaXp0U3BCWTI5UUZwWXp3WjFZQzRwcWtRTXhQa9IB3AFBVV95cUxNNlp6Mi1DaFRORGRXQ0xPQll6UTJaWndiTlZNLWtoNmhCWVNPaXFrTXc4Z2MtYXFrSWp0NzZkTXNRMXZkSzl2WUR5MGRWaEdvMUphMTVIV3JHaDZWYUQ3WWU5SVpneTd2X2hOeFllMVlqNEZuSnNVNER1R2RhVjBxb3NHYVhCTGYtUFNoNzFBRTNnU05VQmFPQ0VaakJTUVNydzBEZVBfb19LRG1RdjBRT3J1d3R3Y0pIUGZ2Z3ZyWGtxUkJwWkItOHJIU2l5c3A4RmkzaFlvYVJzajBD?oc=5",
-      "sourceHome": "https://timesofindia.indiatimes.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "record-breaking-el-nin-o-raises-concerns-over-global-agricultural-produc",
-      "title": "Record-breaking El Niño raises concerns over global agricultural production",
-      "summary": "&nbsp;&nbsp; AgroLatam",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "AgroLatam",
-      "publishedAt": "2026-12-14T13:05:24.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29UOEFRODM3NlZ6NlJxY0gzOXhORGtsR1VWeVByTFlKTWMwWVVmRlhjbzNUaFozSHYzdGFibzd1c1ZsUlFfQTJqWDMxazJ5U2gtT3EzbG53MG5OVXdMdE9MZXBYcWxNMURjaDZqbU5HZGtWTVBfLUdNNnMtaWp3bk9ZanR6bXE1RjQwNXI1RW1kTUZ5YzlvdDJzVkhFVmd3MDJmZi1VMVhNYU5LOFNIU3ZRVjg?oc=5",
-      "sourceHome": "https://www.agrolatam.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "mancherial-2026-12-14",
-      "title": "Mancherial: పంటల వైవిధ్యీకరణ, భూసేకరణపై సీఎస్ సంజయ్ జాజు సమీక్ష",
-      "summary": "&nbsp;&nbsp; HMTV",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "HMTV",
-      "publishedAt": "2026-12-14T12:13:12.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakxkOHdPMGo1dXlFNk5fUmJ3Q0NvOUotYjZEQ1dUeGdkU1I2c3BuQzlwdXJXc0ZxWTNpanJVWTllZ0VkYjVIbzN5UC1IcVBEZ2RWdFpUYVBhQnpSb0dHdl9LeG5aT0M0WmhqZEo1STdGOXlZaWRUWS1QOEVhRlk2Y21tOHJDeFM0NnlrWVh0NTJoZ2hvaHVTTjVsbzRqMHRfU0dqR0V2eUNEZEVIUGhlVVl5eTFXZ9IBuwFBVV95cUxPWlp5OTVCdWxtWDVmQUE2dGhlR0xsUXh5cU55dVhsOGpkUERHanNFakRWa29Vc2oxckVBR3RyR0Fad05aUGtMd3FOb0FWbEE2c1lhQUN3QjNfaTRuN0tycHZ6QUNJUHBKQ281c21Sd0FUZEFVekd0UkNoNkhINW1iRVQ0b214eTZFaU5BcDhaQkMyb3JST0tZOUlFVlY4Sy1YVWVTSlJaTE1XZWhodmpNbU94czhoU1VVdVBz?oc=5",
-      "sourceHome": "https://www.hmtvlive.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "origins-of-agriculture-japan-rice-farming-shifting-cultivation-2026-12-1",
-      "title": "Origins of agriculture - Japan, Rice Farming, Shifting Cultivation",
-      "summary": "&nbsp;&nbsp; Britannica",
-      "crop": "Paddy",
-      "type": "scheme",
-      "regions": [
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "Britannica",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Wd2YzeUdNLWNvTXdoZVFYbXI4RWxqbFVvZjZER3V1TXdtanY0QVg5VDlnQVNxUTRlQUwwOW5JejBnZkw0S3hOLUY3Vl9wV1J6MVNVaTdrOU9LMWFteUVJ?oc=5",
-      "sourceHome": "https://www.britannica.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "digital-agriculture-market-to-reach-us-53-04-billion-by-2033-2026-12-14",
-      "title": "Digital Agriculture Market to Reach US$53.04 Billion by 2033 |",
-      "summary": "&nbsp;&nbsp; openPR.com",
-      "crop": "All",
-      "type": "market",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "openPR.com",
-      "publishedAt": "2026-12-14T06:54:53.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNlh3S2d2OUFlZ0lscGs2NXJhOEl0V0VybTNnUmRVVHctVWc1U3dOTmd5Y1dCdmVZVE1jYnRXX2gzNk1mcFJGMDRkRWdENWNFdFFQZUxCQnN3WDJCeXpKTlNlYjBGQlBmZ0R2cnJGZXFOc293aEhFc2hTTTY3Ri1FSHpxR19VU2JWVGt0ZkZlTlZNVmNuTHBBUnBHeVA?oc=5",
-      "sourceHome": "https://www.openpr.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     }
