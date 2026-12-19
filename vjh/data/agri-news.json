@@ -1,9 +1,77 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T05:42:45.463Z",
+  "generatedAt": "2026-12-19T05:32:07.054Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
+    {
+      "id": "minimum-support-price-for-copra-2027-2026-12-19",
+      "title": "Minimum Support Price for Copra 2027",
+      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "crop": "Paddy",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Press Information Bureau",
+      "publishedAt": "2026-12-19T03:15:49.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQUx3MXNWRE9BNmxtRXM0eXVQUHhwOGg0Snpqb1lHSUt6cDFqYlVXTlF6bkhvLVlJSGRjdnltbUlTc0RYZmlXQkpnVXlEVDdwQUVhN09aek9XOFBOU1lrazBPWm1FdlZmT2kxZkZxVGk0T2Y5UnBKT3BYM0s4ZHY5Z3d5OWswbTA?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "centre-approves-msp-procurement-of-over-3-lakh-tonnes-of-pulses-and-oils",
+      "title": "Centre Approves MSP Procurement of Over 3 Lakh Tonnes of Pulses and Oilseeds in UP, Chhattisgarh",
+      "summary": "&nbsp;&nbsp; https://www.newsage.in/",
+      "crop": "Pulses",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "https://www.newsage.in/",
+      "publishedAt": "2026-12-18T18:38:18.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS1ZEX3hWcVlmMnBoNC1MQk5WZUpSYVEzNUJONkdqTFAyNmE3ekRQQ1BURklKSUlNa29pZWdiR1Q0OHFILUdNMlZveFZuNkd3ZlhLOS0xLVZrY1MxYmQ4d1lxcjIzbGNCUXdWRHVhMm1LTWlla3lEcmpEWEpqRG9QN2UxZWNpakFCQXFrRlVBd18?oc=5",
+      "sourceHome": "https://www.newsage.in",
+      "imageUrl": "/vjh/assets/catalog/agriculture.jpg",
+      "imageKind": "category-fallback"
+    },
+    {
+      "id": "blogdescription-2026-12-18",
+      "title": "BlogDescription",
+      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Press Information Bureau",
+      "publishedAt": "2026-12-18T13:19:10.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBidVJmQTBtQ1ZhdnFmY3pXSTlGTlVsNlRuQXAwVVprZXAweXhNdGxwUGh5TElENUF1bUVFUUNzOWhvRUo1ODdYeng4RFJMT2hibHVVSkdJQVdOR29hVnY0V1Y4RUNKUQ?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "explainer-what-is-the-role-of-nafed-upsc-explained-2026-12-18",
+      "title": "Explainer - What is the role of NAFED? | UPSC | Explained",
+      "summary": "&nbsp;&nbsp; Manorama Yearbook",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Manorama Yearbook",
+      "publishedAt": "2026-12-18T10:06:07.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOamhFUHB1V1RCeWlITDBfNG1zWEpzZ0NLV3kyeFFHMFJxWFRiOG1BclNzRkRPeFlJR1ZkeVMwQTJRWEtramtUaGlXLWlJRmJKSnh2ajZKVnVpV3RtZkx1OC1jYVRydmtrVlBKdTZtaXBydXJ2TllVamh5TEVZRTczMXZTcW96V3Jvb1dLSW9lSFZZRi1DbVJFUw?oc=5",
+      "sourceHome": "https://www.manoramayearbook.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
     {
       "id": "telangana-14-2026-12-18",
       "title": "Telangana: తెలంగాణ రైతులకు గుడ్ న్యూస్.. వరికి బదులు ఈ పంట వేస్తే ఎకరాకు రూ.14 వేలు",
@@ -190,41 +258,6 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "freezing-soils-could-help-midwest-farmers-finish-corn-harvest-ahead-of-c",
-      "title": "Freezing Soils Could Help Midwest Farmers Finish Corn Harvest Ahead of Christmas",
-      "summary": "&nbsp;&nbsp; AgroLatam",
-      "crop": "Maize",
-      "type": "scheme",
-      "regions": [
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "AgroLatam",
-      "publishedAt": "2026-12-16T14:22:01.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbWVmV3JtNWJCa0hTYXRaZTJldlpNbjRqRjJjN1lXWThUZ0Q3LWN2YzlzM1MxNjFtT1A3YTUxWUF1RUhzOVNXUzJXU3ZNUnAzX05Uc2JBWmhkRnE0azNtZ3FfNWt6dFZlS1lXX1JuN1NjMUJtTGNldm9hcmg0bGhVVXM2VUJHNHRLbS1QX0RmWVdMdERva3YycnlkWERadVQ3UDg0MVJMaVhoMklCdnZUcGNhZ1lsWXNmRmw0?oc=5",
-      "sourceHome": "https://www.agrolatam.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-12-16",
-      "title": "The New Era of Indian Agriculture and Allied Sectors",
-      "summary": "&nbsp;&nbsp; Press Information Bureau",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Press Information Bureau",
-      "publishedAt": "2026-12-16T14:12:22.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wVkVHVnFyS3dfWWE3aHlYZE9LV1FQR05ZYVRnaHlKWFNLa0VVWHZTTU8tX0EzWV9pV3BBTXJFUFdjTEV6X3RTNnE0VTI4LU90YmpzbkVUampVR2J2SEJ6Zmd6QWJ3ZGpzaHllWEV3eE5pXzYyeHc?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
       "id": "brazil-s-soybean-crop-holds-up-despite-drought-in-the-northeast-and-floo",
       "title": "Brazil's Soybean Crop Holds Up Despite Drought in the Northeast and Flooding in the South",
       "summary": "&nbsp;&nbsp; AgroLatam",
@@ -243,59 +276,19 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "rabi-crops-face-bigger-el-nin-o-threat-as-farm-stress-deepens-2026-12-15",
-      "title": "Rabi crops face bigger El Niño threat as farm stress deepens",
-      "summary": "&nbsp;&nbsp; The Hindu",
+      "id": "global-agrochemical-launches-2026-new-herbicides-insecticides-fungicides",
+      "title": "Global Agrochemical Launches 2026: New Herbicides, Insecticides, Fungicides and Biologicals",
+      "summary": "&nbsp;&nbsp; Global Agriculture",
       "crop": "All",
-      "type": "scheme",
+      "type": "disease",
       "regions": [
-        "telangana",
-        "south",
         "india"
       ],
       "language": "en",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-15T23:00:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOclNtbG0yWDViX0F6RTNvTUtXNVB1TjZ6MFN1Z1hXWjdUdUFQQ1ZqTzBaOGZvWDEya3c5STI4bHRDaFRzd3JpVVdIamlsbnFSQmQxaXRZR0JGVzdpVThsenhnNTVaXzloOEd4dU5aVzF2TUhxVEVpbFNpSno1elcyRWRkLXFsbFdIZXVuc1ZOTGt1VUpZNXFZWHdFVFpxOEtOYnl3YzNpRHIwZWpTMU40eHZJYVB4M1FhMmJPSzNPONIBxgFBVV95cUxPaVRLRktScFlVeTA0aEMwa2xnTFZFbE0xaURWYkhQRkNabGFTN2FDamMtSlJaRm1oemMwM19ZREtLamh5ek9GTW9PN3lVODhPV3ZLV1JmSGp6WTluTFkwZVpGSG1Ub0FnOWZvME1vQ0taTWFZckVFLWNnSWZRQWlUaXdlRHhZVlhZd1VHeGxRcEoyb2ZzbW5uNG1ycl9uemxEOWxOVkNiLUlRV1Y5WVFiNVh1aGdYeEc1U2JvTVVkd21haGtqdFE?oc=5",
-      "sourceHome": "https://www.thehindu.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "telangana-announces-online-registration-for-tenant-farmers-to-get-farmer",
-      "title": "Telangana announces online registration for tenant farmers to get farmers ID",
-      "summary": "&nbsp;&nbsp; The Hindu",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "The Hindu",
-      "publishedAt": "2026-12-15T12:13:27.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdEhuVmxHYW5MRW1IV0VhdTlWQWdPalV2LXBPU3ZiRDE2eXB2a0c5bWxhcFBXWmowVWtkZTRkS3J3WW12NUFBNUE2MjRXcVYtMVBfajRXLThyc2xNR1cxVW45WDIzNG16cS1mOUVwRFBoMXBIREFUU2ZiTThpNW1KMGFMZGhDa1FBcGhyNkFDaFZsLS11dHJ3SDBjcjNrUmwxSWN2ZnhZbWxyOU93bU1RTFkxZ3U4b05iTXF2Yi10ZHdNcFU3N3dDUEpIVGhXZnBjdFNMdi05ZldFVGVBeUHSAeQBQVVfeXFMUFZhMUkxdDBoZWQtZ2d6bXIxNlppYUVxdi1VR3QzM2x0c0dsWHdXNmYxNDhNR0RXSVNPdlpsZDRQT3VQaVVNZWhWQS0tckkycTZEeTJyeWJ3R2NyVXZKVlRlLXpEQXdJYk5hNUZTOW1uOXVFdEdjUjhwRC0wWnFuS1lneXFQTHdBQXZWQXoza1NsT0lMQWMzeDRpX0E3QmNUc0MyNDR6aGQ2UDdsM0szZktkaUV3a0pOWVp3N0ZhNEZYZVJBemc0THBlUzdFdU9rT2k0UDhjOXA4X3QzMEdUdW5nVWJX?oc=5",
-      "sourceHome": "https://www.thehindu.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "agrochemical-demand-to-remain-subdued-in-fy27-recovery-likely-next-fisca",
-      "title": "Agrochemical demand to remain subdued in FY27; recovery likely next fiscal: CropLife chairman",
-      "summary": "&nbsp;&nbsp; The Economic Times",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-15T09:14:52.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUlRqM1JzUVg4cmh3NXgzbFJWVlZaaUFzWUxfZHlVSDlQbWE4MlJvVktoX09PNU5POVprTTBkRlhvbi1zM3BGWC1fZmU2aE9DYm1xY3F4TTZnZURxcFBYZVhmUU9Qd3F4ZlU4NUZwTDM1a2ZlOHdKcGJpUEpfMl9EQk1NdE9Ic2JQRmMtczZHWXYzbUlFTUtfRjBjSGRXSXg3WHJfRmRfbTJ2XzlYSC0xRzlDTmxsVWxpNlZBMDVrakhCYkQ1NmFFVGFRckNzQkozVnk1MFVzdURIVUVMeUNnWkhJd283MEUxX0dxWmNTTzdDX3dXSVg4UFBTNlFxYmvSAYQCQVVfeXFMUDQ5cjZrNTlodUE3UktrZS0zTWVkUGdKcWkyQWhnLWNxUFZuQ1lGTTMxdWM1QkcwN2djUl9DdzFFN19xNlFBem1BdXQzNGxuSjRQT3hGazk1MEpEcHZKRHltR0hhOG82RjFHYUFyTm5mblU1SE5nNXhNQURYUEV6dGJra0NjQnJFZjdUSGpBcEs2LXZ5am43dUlFT2E0MUNJenc5UnZRR0pxZ1FQQWY1Y0RnbEZKS1NUU1Rybi1RNHEtbGdPZkNNVDZmM0l5WXhVQ3A3cjQxTXhzYTFSelNPbWlGUndseW52clA0RXE0bDRPSm5sbTVJRnQyalFfRUxPVldhQnk?oc=5",
-      "sourceHome": "https://m.economictimes.com",
+      "source": "Global Agriculture",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSm5YNzJNLW1id2ZDRlRmTzBhMWI4ci1LcUZSNnF4TDBEaW9zMmRfS2c0eUZVR1NDdU1xaVlaeThjdEg3d2dSTUlWVkc4RVViVUUzVk12YlZTdGFPVGdLR011ZklWaDFGZnB2dFNFSzlfRHBjNHpHZkRPR1VCZ2x1NGpNa0NGb0RYZmYxWHlmaTJ3b1pobi1zaWVQZU4zR2tMNjM3RmFSX25uZjlwRVVLNDlxZW90U21zQ05qcjJvWTVxLVZQR3FTZHVaQ1ZreXRmbkIyZUZaYw?oc=5",
+      "sourceHome": "https://www.global-agriculture.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     }
