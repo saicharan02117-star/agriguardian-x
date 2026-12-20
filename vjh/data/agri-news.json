@@ -1,9 +1,133 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:32:07.054Z",
+  "generatedAt": "2026-12-20T05:27:02.340Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
+    {
+      "id": "bharatnet-3-189-2026-12-20",
+      "title": "BharatNet: తెలంగాణలో ప్రతి ఇంటికీ హైస్పీడ్ ఇంటర్నెట్.. రూ.3,189 కోట్లతో భారీ ప్రాజెక్టు",
+      "summary": "&nbsp;&nbsp; HMTV",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "HMTV",
+      "publishedAt": "2026-12-20T04:41:38.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWU1HbVh1Q1l6ZTZHTGRicnZNZ3hUNm1nTU9haFp2YlFMN0NfODZUWk81eHg3YmY4LXlGZzJfTFMyR1YyM3ludWlTSzFpUzB5YnRid3c5TkdPV3ZpUDUxSzJpcXRBc1hoTkxjY1Z5aC00aFcxZUdYSVhpNDBveVJla0FLanNuYkhkUUlyc3o0TlVBemRyd2p3cldEUWdRRTYzQ3VubDY4dUw2N0pwS2wwSkpmTkEzQTgzNEVKVmxfRXJwTG1IcVE0bThBQdIB0AFBVV95cUxNcVhUdE8wVHVVRVJvaTE0TkNXLXZXWmhzU2NUazJma1ZlOFZSNUVXMWNkVDFJV3l4S3VFSlFJSDJJMUpnemtvS2kwZ2lHWl8wNEJoOEhkMTk5di1hME1YQlBoeEx5cU9jUlh5YncwSjVSUWJYdVNETWhoZ0s0bnh3dWxDTFRENWVCd2RyaDI2WmlYZWpDcXhaVGplQVVaOTZldlRkajIzcGpSWExZTmthRi1CTDMyMUNCZ2hVZGZzcngzV3BVdl9CaWNDb3Z6QkhQ?oc=5",
+      "sourceHome": "https://www.hmtvlive.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "making-ai-work-for-pakistan-s-farmers-2026-12-20",
+      "title": "Making AI work for Pakistan’s farmers",
+      "summary": "&nbsp;&nbsp; The News Pakistan",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "The News Pakistan",
+      "publishedAt": "2026-12-20T01:16:18.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2xQT3BsVWh2bnFHUzlvM0F1R2FzREhGeFJadFo2aUhVejdfMlczSjNnTWNDbEotRC1iRGE0ZjhuWURxblFJNTh6TnNRQjl5SldiNkVXQnZxLTRoMHc5NllnVENBakRXOHYxaldnVGZFN0NfWF8tNnFodnB6YkRzd1gtUTE?oc=5",
+      "sourceHome": "https://www.thenews.pk",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "assam-pijush-hazarika-reviews-agriculture-and-irrigation-schemes-in-baja",
+      "title": "Assam: Pijush Hazarika reviews agriculture and irrigation schemes in Bajali, Barpeta; directs officials to ensure farmer-centric implementation",
+      "summary": "&nbsp;&nbsp; Dailyhunt",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Dailyhunt",
+      "publishedAt": "2026-12-19T20:41:56.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPU2dSMFVXN2x2SU5NYWhsZDNLQlJnalM1TDU0RkE0cGh3RG85VERzcFB3b2M3WWFyLUVTTndJd3NHR0t1aklKSDhqZFJsRWVrQ1M4N2k0UHltalVLMDF1TkZVdDYwLUk3eGh6VTEwalRhRFJnT3dIN1dRZ3NqRjVCbUtVZWdvTkZ6Rk1CcDN4ajFOM2UwS1Z6c29vN09ibGFQdERkTW5tN2w1UGNHdVF4Yy1pbnBYNllmX0NkLUdHUGhpaDVXS1RZZUFEcXY3QmNIUG5NOWM1di1OX2FHaVQxWjF2Vm9XaWkxLXBsZlBxRVpsRDkza2RwOFBPRllseGI1dEp4U3hKdE9ZTXVLT1p6Q1JwaVY2NnRWeDAzMWlxa3hhUWJQMndJM0t0WlR4RV9nNTJqUzVJLWVjS0cwN3ZzTFlsZU5sNV96?oc=5",
+      "sourceHome": "https://m.dailyhunt.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "india-approves-msp-procurement-of-3-02-lakh-tonnes-of-pulses-and-oilseed",
+      "title": "India Approves MSP Procurement of 3.02 Lakh Tonnes of Pulses and Oilseeds in Uttar Pradesh, Chhattisgarh",
+      "summary": "&nbsp;&nbsp; Dailyhunt",
+      "crop": "Pulses",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Dailyhunt",
+      "publishedAt": "2026-12-19T14:46:38.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOS3k5Yy0zZEU3bEhsanhNVmlQYU5WWFlYenFtdklXaHRRM0xQNm16RVlDdGZ0N0QwQk1QaGFzN09VOEpRYzRXWV96cjhyV2NENDZfVy1TMFBXRHlORDRjODBEVFRSMTZBdV95OXZUbUEtbFNTcWhfYkx2ZDRkZnliakk1dmhBLU5fdk9INjB3MFlHaWxWMmo1cEpsbW1qMG5TalVDTkVpR0kwZ29sMGIyOWlOOTFqS0Z0d2xfN0ZuSUFRam5IMTdwUnB1TmYtemtCUkpFcUNhUjY0SUNiQ091X2JJWHAybFFuRFZSSHI3UFlBbmdZWFRBRTBlMHBVMTU1QXNxeF9XTzNPeG5MZS1kM21aMUMwcUlDZWpfOUIzZzlSS05aWmo4azBMcVp0UQ?oc=5",
+      "sourceHome": "https://m.dailyhunt.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "scientists-offer-farmers-tips-on-climate-resilient-agriculture-2026-12-1",
+      "title": "Scientists Offer Farmers Tips on Climate-Resilient Agriculture",
+      "summary": "&nbsp;&nbsp; The Hans India",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "The Hans India",
+      "publishedAt": "2026-12-19T13:54:25.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnpVbnpVOFk1dVpXRXhzR1BQR29HcFEzdHJ6c1laX0lRaGNKaVp0cHdKVjBaenQ4WnRjTmN1TXMwQ3Fyb3pZUUp2b2w4ZVZacHM3TGNpUkhRTmhQejQ2ZXZuc0NZbGhWUGU5QlFIMnBEWkdUdmI0QkVnUzNWWkRnNHRTdU5BYkNRUEIzR1FSUTZpZ25qS1RhcVc5M3djVlAwS3FFQVpNUnItZnJPcnfSAbMBQVVfeXFMTTZJV215ZFJTeUtpLWdWZm1EdDd1YW9yZ0c3MEFXT2Y1M0J4SEw4Q215TDYtQUpacTd5TXVtdTFoYmd4dVl6NWdnaW0zanM1X0ZZLWw4Z1BlQlhvNFcyUDRQbzVEdWRRQUNfWGppTF9RZjk4MGFVdEpZeG9jWFY3dTZFSVp1em45TG84YnZ3VHFvM1p6N2xWRU81RjZUakx2eGt1cVdWMXgxeVBZNy1rMVY0c0U?oc=5",
+      "sourceHome": "https://www.thehansindia.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "a-big-gift-for-farmers-of-uttar-pradesh-and-chhattisgarh-union-minister-",
+      "title": "A big gift for farmers of Uttar Pradesh and Chhattisgarh: Union Minister Shri Shivraj Singh Chouhan approves procurement of over 3 lakh metric tonnes of pulses and oilseeds at MSP",
+      "summary": "&nbsp;&nbsp; Kashmir Despatch",
+      "crop": "Pulses",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Kashmir Despatch",
+      "publishedAt": "2026-12-19T13:32:10.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPZU9lOU9lMWhkZ3R2WnhFVV94SnNLTjNUV3FPRVQ3V3ZjU3NPRjVDYTJkSlVaVG5uSUFOLUoyYUFFZlBXRVAyTDVwME8yWDJTS1A4Uk9rXy1YSGxoUkJkMWZ2U21qT3VsenlhV0RUY0ljbDFQU2dobFlrNXhZUzRCRTZLZlFWck1GR0E1bnJ6M3QybXNHNUo0SUlEdHppckpocjIxZkF4ZEdwYXFqVnZpTWpuUlRmVGpQMHJVR1lxeGU2bXFUbmNSRGxCTDFHQ1BIaWZMNEptVjJSVDEyZW1LV1lKV3Rrd1Qwendqdm53MWJWZ011UFZkVmR4M1dSbmJjRFZqalpUVDQwWWtydHE0SXBWOGd3ckExQ19BUDNtMlE2RUlfM2dkUGxwQTVicFZw?oc=5",
+      "sourceHome": "https://kashmirdespatch.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-12-19",
+      "title": "The New Era of Indian Agriculture and Allied Sectors",
+      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Press Information Bureau",
+      "publishedAt": "2026-12-19T12:51:20.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jOGpOaEZEb1ZRYzFiQUc0c2NUOGRKNjNsNEN0OW5OeTlPcHpaT0laNkdWdEFfbHpQbk5DaDRkOFl6TjBMZGdFU3JYWENPb002TElrcjVqMC1SOVNhV0FwZk5uX1kzeTk0cTVEajlFSGd1WjdyRUJmZQ?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
     {
       "id": "minimum-support-price-for-copra-2027-2026-12-19",
       "title": "Minimum Support Price for Copra 2027",
@@ -35,8 +159,8 @@
       "publishedAt": "2026-12-18T18:38:18.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS1ZEX3hWcVlmMnBoNC1MQk5WZUpSYVEzNUJONkdqTFAyNmE3ekRQQ1BURklKSUlNa29pZWdiR1Q0OHFILUdNMlZveFZuNkd3ZlhLOS0xLVZrY1MxYmQ4d1lxcjIzbGNCUXdWRHVhMm1LTWlla3lEcmpEWEpqRG9QN2UxZWNpakFCQXFrRlVBd18?oc=5",
       "sourceHome": "https://www.newsage.in",
-      "imageUrl": "/vjh/assets/catalog/agriculture.jpg",
-      "imageKind": "category-fallback"
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
     },
     {
       "id": "blogdescription-2026-12-18",
@@ -52,6 +176,25 @@
       "publishedAt": "2026-12-18T13:19:10.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBidVJmQTBtQ1ZhdnFmY3pXSTlGTlVsNlRuQXAwVVprZXAweXhNdGxwUGh5TElENUF1bUVFUUNzOWhvRUo1ODdYeng4RFJMT2hibHVVSkdJQVdOR29hVnY0V1Y4RUNKUQ?oc=5",
       "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "jainath-2026-12-18",
+      "title": "Jainath: ఉద్యాన పంట సాగుతో అధిక లాభాలు: ఎమ్మెల్యే పాయల్ శంకర్!",
+      "summary": "&nbsp;&nbsp; HMTV",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "HMTV",
+      "publishedAt": "2026-12-18T11:32:01.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWGhfZTZEbG9DTXdNbnBKd3JFQXE1dlV0bEhEdTYtTVJrUG40ZWR6QnItaFpsaWQ3eUp4TjZuS2Nwdjc2MmdqRFZUYWhDS1FIUmlsMFVzdTlZUXppeWpiSHhOVjZDN0p2WWJHY2dvcnZ2bDkzLU5LZkp0Rnp6aUVld3RpZHYzQWZyUUgwUmt6cHBpYnFvRXN3SUxCdjJZZjYzZ0hv0gGoAUFVX3lxTE93N1pxbjQ5TnRDX3NBNGRNRmdxUWJFdWh5NURBY3VUTFdtdWNZRFVmWEYyOHlHSWFUOW0yNl9YV214ZDVSVWkxY1FMQl9ybkNUOVlUNkgyUnRKY0JQSXJDRHhJT0paTFYzdklmU2hBWEVqMTh1ZmJWdVhrd0dtZlh1bUJyOG12Wk8xV0QwV0JMUzJQeDVpWDhoV3d4ZE9Fb0FUVWk0anNIaQ?oc=5",
+      "sourceHome": "https://www.hmtvlive.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -130,23 +273,6 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "7-crops-trade-below-msp-ragi-and-sunflower-face-steepest-price-gaps-2026",
-      "title": "7 crops trade below MSP, ragi and sunflower face steepest price gaps",
-      "summary": "&nbsp;&nbsp; AgroSpectrum India",
-      "crop": "Paddy",
-      "type": "disease",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "AgroSpectrum India",
-      "publishedAt": "2026-12-17T22:34:42.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVUdMaHZJUWtKSXdMRkN3anVxQURWZEFRS3FBdVpicXlGSWJzVDZ3OUtobWptcnFYMkdiZ1hpTVplWllpNWR4YzBCd2FHWWM3cVJhcHROWHZ1NVZXMW9UWkNFcXhtaWlFRUVYYmZQd0lNZmtHbE9yRUZiYmFkMVZnUlNOdG1NTllwR1pfVkVkTnBPcFFsVjVyOVd6dTJWb1JWRlpWTkpHU0Y2eV9qWEtWcnBzREZYM3pxRloxVg?oc=5",
-      "sourceHome": "https://agrospectrumindia.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
       "id": "2026-12-17",
       "title": "వరి సాగుపైనే రైతుల మక్కువ..!",
       "summary": "&nbsp;&nbsp; Andhrajyothy",
@@ -162,23 +288,6 @@
       "publishedAt": "2026-12-17T19:25:44.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSG1YMUJ1bXlOOE9sNmd3Y01hWnNqOGVobHR4VjZpbkI0alF3d1BwNUpaUGRNWmFuZzNVUXRVWXFWM3pBdS1oYzE2YmlQT3VoeWg1NnB4d2NUSnRtSzEtdTdqblNNMm5OeVBhMjJrMmthYnJEMktIM3Rpc1FySmJHX2VnYkgtR3pJTGJFeXE0cnF4RjlHa1k5SHhYeS1oXzFTeDNOOUZrdzB1cEdocW9HSzNYdXU5TWYxRFBhS281TQ?oc=5",
       "sourceHome": "https://www.andhrajyothy.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "giz-pepsico-india-and-bayer-partner-to-advance-climate-resilient-maize-f",
-      "title": "GIZ, PepsiCo India and Bayer partner to advance climate-resilient maize farming in India",
-      "summary": "&nbsp;&nbsp; AgroSpectrum India",
-      "crop": "Maize",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "AgroSpectrum India",
-      "publishedAt": "2026-12-17T17:35:07.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObTdBU1VLdUdDRDAtbDB3bTdsU0lDZ2VZSzJGY01sOTRyQnlENEpZdnNJOFNLcHFMVW8xelBoNE1kZTlzLVk1cVBNZ0l3TzdVT3BrcElkdEUzZzJyc1ItQTcxRk1WR3NZeGRJaEdpSUdaa054MVhEUElWcEVjV1E2SnIybUNFZ0c4OXo1aXZxNUhib2EyTjRYbzJseFU5cWh5QlNzbW1adWJUSGFHYk1iZGZ2RlJHeGxwUlVqMGVNNVBsTi1VV2p4dllUVVg5RkVramc?oc=5",
-      "sourceHome": "https://agrospectrumindia.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -217,78 +326,6 @@
       "publishedAt": "2026-12-17T07:01:45.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemVHZGNaQTdDdXVrMkctN2wzay1JUU1xX3R6U2RHdEpwVWFxajd0V0NSdWZpMUlxSHhlMlRZeWZPd01haWRYUElmN1RxMzRxSXQ0QmVmeHJsMFBuREV1WFkyNEwyTmM2YWdyMU9pNGR5NGRfRDU2anZaTFFEQ3JTTlI3Zm1zTkVnbnAwV1R3b3B1SUYwZU5la2NUOU0yR3VZdnlNZlE3VEF4UkU2LWI3M3lUUkgtRFBKMlhIc3NrZXFKZFkwS0hVTlFzRk1ZOEdpSFFN0gHYAUFVX3lxTE42Q3VaQ0p1c0RzaGRqSDJvRFNuWGtETEQ2dWVWMjZHVFE0MGFDY0dKaEM3NS1tU2hQOE4teUIxbmdtSFNEemNWbEQ1QkxaUkkzRnFMci1NVTRPUjBFYWxaeHE5UHN5ZHFTb1hURVgycHRubGloaXYwb19paEp4bW1BeFE3NHhpT1NRcHJITndXV21zMzVuUDFGX3RiT0VjLWpCOEh5eTU0SXIyRy1RYS04SG9mdTFkUERneVZjQmttVjVfWVN3SEZrZ1ctaGJudFE1MkxxX09XUg?oc=5",
       "sourceHome": "https://www.etvbharat.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "ciari-sri-vijaya-puram-promotes-sustainable-agriculture-under-khet-bacha",
-      "title": "CIARI, Sri Vijaya Puram Promotes Sustainable Agriculture Under Khet Bachao Abhiyan at Tushnabad Village | Indian Council of Agricultural Research",
-      "summary": "&nbsp;&nbsp; Indian Council of Agricultural Research",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "Indian Council of Agricultural Research",
-      "publishedAt": "2026-12-17T03:31:43.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5rTlZOYUtmekVwdnE0OXpiZlQ2b25icXdjbWtvTUxYS3E5WENleC1CSFBFcGc5S2VaVjZpeENyUmlGekpEdHh6Zw?oc=5",
-      "sourceHome": "https://icar.org.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "iit-bombay-techfest-company-demonstrates-ai-harnessing-for-agriculture-a",
-      "title": "IIT Bombay Techfest: Company Demonstrates AI Harnessing For Agriculture And Dairy Farming",
-      "summary": "&nbsp;&nbsp; ETV Bharat",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "ETV Bharat",
-      "publishedAt": "2026-12-16T15:18:59.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTURyV2tvUnhRLWN4M3Q3N2FjZTNEeGw0MXhBcHpiVlBScW9VYTBRcTZEaDY4M3JGek8zajlIeDRrZGJYUEk2NkgyOGR4cmNfOWJDeHZkWXRycHlpY0c4VzZId1BGbmtuaGFwd21URGJ6TzREVDd3QURfVTNLdndUSk4wdE5EeWI5ekU5SjV1SWJEVllvemEwcEd4ckF2dUVvMWNROTV1S2hic21XYnZIZVotZHNkVlI4SmlLOER6TmlvLXJCU2JreFZJeFJSZVhBZ19rYWxVSHFPc3fSAeABQVVfeXFMT3h1RndSWVJpNWx0UUxFdkxGb1hRWXlfN0dLd1YzR3dGc1UyWEl6M2FpRDhLNTF4ZnpOTHRWZTZfYlBWRVRoeGl3cVNLc3JnTmhhcnBjcVd1cUd0emdFMXlFMmtxR2tTRTBYaWpCT3VwMHJ1d1NfLWdwNzVJWVVhYWltMEhkcUphUkFLMm9ZR1cwXy1BNl9yZG9FZ3ZsSWloQmlLRFlIUnZFVVJfNm5FX09SQmc2S3JEbUUzUHFCY3ZNQTA0YjVNYWFUeF9GUDlTTHZiYVRnUzZDbVVUbFQ1amQ?oc=5",
-      "sourceHome": "https://www.etvbharat.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "brazil-s-soybean-crop-holds-up-despite-drought-in-the-northeast-and-floo",
-      "title": "Brazil's Soybean Crop Holds Up Despite Drought in the Northeast and Flooding in the South",
-      "summary": "&nbsp;&nbsp; AgroLatam",
-      "crop": "All",
-      "type": "weather",
-      "regions": [
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "AgroLatam",
-      "publishedAt": "2026-12-16T12:12:59.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYTFpRXZEb2NHRGdTYS1qYnZOMkNnTHBEV0U5TEpoSnRrVGF3YzBJOHloamJHOWpQNTFocV95amxPYlZVVUlPVlpieGVXSms2MUExU2FUTGVNOU90YmlraXZJNGE0NXQ5cHQ0VnFYY3JOUFlvZHNjVXJncmhWTTF3bDFwUnV2Q2hsTDF2Zk5FOFZOSHU4cE9td1FvRlBJS2dVMEFGZXNPZVZ5blJrQzVlQWprQzhLSUo1enNfOGdlMDhjYVctamc?oc=5",
-      "sourceHome": "https://www.agrolatam.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "global-agrochemical-launches-2026-new-herbicides-insecticides-fungicides",
-      "title": "Global Agrochemical Launches 2026: New Herbicides, Insecticides, Fungicides and Biologicals",
-      "summary": "&nbsp;&nbsp; Global Agriculture",
-      "crop": "All",
-      "type": "disease",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Global Agriculture",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSm5YNzJNLW1id2ZDRlRmTzBhMWI4ci1LcUZSNnF4TDBEaW9zMmRfS2c0eUZVR1NDdU1xaVlaeThjdEg3d2dSTUlWVkc4RVViVUUzVk12YlZTdGFPVGdLR011ZklWaDFGZnB2dFNFSzlfRHBjNHpHZkRPR1VCZ2x1NGpNa0NGb0RYZmYxWHlmaTJ3b1pobi1zaWVQZU4zR2tMNjM3RmFSX25uZjlwRVVLNDlxZW90U21zQ05qcjJvWTVxLVZQR3FTZHVaQ1ZreXRmbkIyZUZaYw?oc=5",
-      "sourceHome": "https://www.global-agriculture.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     }
