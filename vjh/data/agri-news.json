@@ -1,9 +1,62 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T05:27:02.340Z",
+  "generatedAt": "2026-12-21T05:59:23.453Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
+    {
+      "id": "2026-12-20",
+      "title": "ఎల్‌నినోకు ఎదురొడ్డి!",
+      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "Andhrajyothy",
+      "publishedAt": "2026-12-20T18:13:04.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYzRScmNPMTNXbktwazNFb1ZlSkVGLVp5aE5wVzBoSS1NaVNFNFRjYW1nVjhSX3p2YmV2LVJuNXlJTnlnaGg0R2t4SU0xMGJaVEdxeEZjOHdHVnZqcHFjTmJCbWdVRWlOZ3Q5N0hvelliaVhIY1JXaDRpQ1JBZ3BadXVFZy1UNnNTdE9GYkRYSVRNVjk0YmpMZlNn?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "punjab-farmers-protest-over-aap-not-fulfilling-demands-652-detained-by-p",
+      "title": "Punjab farmers protest over AAP not fulfilling demands; 652 detained by police",
+      "summary": "&nbsp;&nbsp; The New Indian Express",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "The New Indian Express",
+      "publishedAt": "2026-12-20T15:41:59.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeFRkMVdQT2Jqd0hzQUJ1Z3NNM2l6S0pEYlh5bldfWTVYSFEwZmxBTU5rSkd6blZ4YWphaTlzYzRCNzhRNW1uNFdCQ21SMGlxWEhETUNqME9jUUc4V0ZVOTh2WFUyWGp0TFZtYUFxUks4ZHVjMVJqaEI1RU1KUUxGbFQxbTNOSUhycDl1b2VMTnBrYklJdHoxUm1vUWhXMTY3S3MzaW4yT1dQV2F0X0tIM2xqVUxkOGRZR0FRUnlia2xMcy1zUTlr0gHUAUFVX3lxTE05T0huSVl5TWdMa2tDTk52SVhRVWtmYjlLbExra3QxMFBlUkI4LUFTTjVYaE9WQTNXWi14Y0xIOS10SnR6RUM0U2ZKSWc0UUFKWmJILXo1cGxqNXFHLU5FSVZCVWtCVjU4WFRKVGhwRUM5MjFpc3RKRHhoWnVVOVlMNVQxMEltdGs2d3RCLXpwdTIzbzlES2F5cmdwTGduLUVNU1dKSmRxSkpZQVJSN3J2WHAyelBZb3Bvbm91MnAtY216LUhlVEN3YnZnYlZsX1BZUEti?oc=5",
+      "sourceHome": "https://www.newindianexpress.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-12-20",
+      "title": "The New Era of Indian Agriculture and Allied Sectors",
+      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Press Information Bureau",
+      "publishedAt": "2026-12-20T13:49:29.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjd1l1OHQyU0ZmOXBTUXg3Qm9PT1hJamQtd0dUODcyalVLQVVKVEdDc3lVUmFPOE5yc1RzbnEwa0E3V211NmFHNDVfOFVDb2FzMVlZbWNLdjB0UDV2YlNIRzI5MHBZNERPRTNPSDlMdDkzQ2FtQnpyQw?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
     {
       "id": "bharatnet-3-189-2026-12-20",
       "title": "BharatNet: తెలంగాణలో ప్రతి ఇంటికీ హైస్పీడ్ ఇంటర్నెట్.. రూ.3,189 కోట్లతో భారీ ప్రాజెక్టు",
@@ -24,6 +77,25 @@
       "imageKind": "publisher-thumbnail"
     },
     {
+      "id": "3-189-2026-12-20",
+      "title": "ఇక పల్లెల్లోనూ హైస్పీడ్ నెట్.. రూ.3,189 కోట్లతో భారీ ప్రాజెక్టు",
+      "summary": "&nbsp;&nbsp; iDreamPost",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "iDreamPost",
+      "publishedAt": "2026-12-20T04:07:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWjJFMnhlZDJtQjd5a1o1WEFhN1JwYWNWMHBva2stbkkyd3hyck13V1pFZW5zNUNMQTN6XzBLYWxlSWdDLWo3QnRodUpEcFdHVG81MlJ0Nm1CWmt2VjBFeFlkck9PcEtsMzNqbk9DOHJ3X1pIYXFFSW5iTk8yQjNkckFhenN2Qi1UV3Nkek42ZVVpaHU3Tm9seGF1SEdidTQ0MlNtNVRGbWpiam1DT09rbkNHMUxlcWNmU2hsbWVHWnBoQ0k4bzREUjN0dmdwdlnSAdQBQVVfeXFMT0xzS2M4YUUtZmIzYXZjd0FyNU5PT240RG9aQlFOODJmZWhCcmtfZUU3U2lyVEhwTkhpdmdORkFVdW5NZFljUVNUSVJRZmNIdllBZ20telRMOGFaN1pvRWtwM1loVTdZbjNQZTk1WVFOLTBWU19SVHJkek00NVNLUmlZc3gxdVo2eXB3VVVJYUQ0UE45emNyNVgteU9STjV0V3JETHZORzhibVVtNjQtSE5jWEZkMWtrZXd4RWhEUm04dGtJVVNqZmdMRDBEQWJ5RVY3bkE?oc=5",
+      "sourceHome": "https://idreampost.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
       "id": "making-ai-work-for-pakistan-s-farmers-2026-12-20",
       "title": "Making AI work for Pakistan’s farmers",
       "summary": "&nbsp;&nbsp; The News Pakistan",
@@ -38,6 +110,23 @@
       "publishedAt": "2026-12-20T01:16:18.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2xQT3BsVWh2bnFHUzlvM0F1R2FzREhGeFJadFo2aUhVejdfMlczSjNnTWNDbEotRC1iRGE0ZjhuWURxblFJNTh6TnNRQjl5SldiNkVXQnZxLTRoMHc5NllnVENBakRXOHYxaldnVGZFN0NfWF8tNnFodnB6YkRzd1gtUTE?oc=5",
       "sourceHome": "https://www.thenews.pk",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "tarikere-lift-and-drip-irrigation-scheme-brings-water-security-to-10-000",
+      "title": "Tarikere Lift and Drip Irrigation Scheme brings water security to 10,000+ farmers in drought hit Karnataka",
+      "summary": "&nbsp;&nbsp; AgroSpectrum India",
+      "crop": "All",
+      "type": "weather",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "AgroSpectrum India",
+      "publishedAt": "2026-12-19T22:47:05.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYm9feEpPaC14ejNaN2w3eVMyU0tfcmVRZk1OanVhRWlJYXF3UUo2WDFsQW5HUzVGaUNIVk91ZWR0M05CU1pOQi1fZmxSQXlURUxaUUZnWm5aMlVKZW8wN0NtWEhUbk5PMWczWG9yOUg2TVRVR2c3ZDJzcFR5eloxUUduR0VkeFpmQXd6YWlTYTJudmlfTEJTUzZWZVRrbEdabEZGdHVLS3hFeWxtVWJVbC1JWGtiVVhjQkVNNnl4eEpyeVJ6Mkg1RnZVZTVIT1FxZHRBVGhsZDc1OTNUT0xtV2lpQlIyeFNW?oc=5",
+      "sourceHome": "https://agrospectrumindia.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -112,70 +201,40 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-12-19",
-      "title": "The New Era of Indian Agriculture and Allied Sectors",
-      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "id": "it-tells-the-farmer-what-to-do-2026-12-18",
+      "title": "It tells the farmer what to do! రైతు ఏం చేయాలో చెప్పేస్తుంది!",
+      "summary": "&nbsp;&nbsp; Andhrajyothy",
       "crop": "All",
       "type": "scheme",
       "regions": [
+        "telangana",
+        "south",
         "india"
       ],
-      "language": "en",
-      "source": "Press Information Bureau",
-      "publishedAt": "2026-12-19T12:51:20.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jOGpOaEZEb1ZRYzFiQUc0c2NUOGRKNjNsNEN0OW5OeTlPcHpaT0laNkdWdEFfbHpQbk5DaDRkOFl6TjBMZGdFU3JYWENPb002TElrcjVqMC1SOVNhV0FwZk5uX1kzeTk0cTVEajlFSGd1WjdyRUJmZQ?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
+      "language": "te",
+      "source": "Andhrajyothy",
+      "publishedAt": "2026-12-18T18:10:17.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0ZkME0tdFljd2Jrc0hnQlJzU2dIQ3V4Ukc4SFhpQUNiUXk1aXZHUWc0emstelNRdDlZdl84OVhXRElQdjUzOHNvbC1GUXdPLV9yWHl5MXVPWTdpa0ZpTHlGb2pKUElNS2FlcTlNd3FTb21Yckl3VGdJZERwNXN2TjFXdU1mRVNicDFqUkllSDBiMnVTV3oycVZBR1Mwa2dNVlFwWjhlbDI?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "minimum-support-price-for-copra-2027-2026-12-19",
-      "title": "Minimum Support Price for Copra 2027",
-      "summary": "&nbsp;&nbsp; Press Information Bureau",
-      "crop": "Paddy",
-      "type": "market",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Press Information Bureau",
-      "publishedAt": "2026-12-19T03:15:49.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQUx3MXNWRE9BNmxtRXM0eXVQUHhwOGg0Snpqb1lHSUt6cDFqYlVXTlF6bkhvLVlJSGRjdnltbUlTc0RYZmlXQkpnVXlEVDdwQUVhN09aek9XOFBOU1lrazBPWm1FdlZmT2kxZkZxVGk0T2Y5UnBKT3BYM0s4ZHY5Z3d5OWswbTA?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "centre-approves-msp-procurement-of-over-3-lakh-tonnes-of-pulses-and-oils",
-      "title": "Centre Approves MSP Procurement of Over 3 Lakh Tonnes of Pulses and Oilseeds in UP, Chhattisgarh",
-      "summary": "&nbsp;&nbsp; https://www.newsage.in/",
-      "crop": "Pulses",
-      "type": "market",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "https://www.newsage.in/",
-      "publishedAt": "2026-12-18T18:38:18.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS1ZEX3hWcVlmMnBoNC1MQk5WZUpSYVEzNUJONkdqTFAyNmE3ekRQQ1BURklKSUlNa29pZWdiR1Q0OHFILUdNMlZveFZuNkd3ZlhLOS0xLVZrY1MxYmQ4d1lxcjIzbGNCUXdWRHVhMm1LTWlla3lEcmpEWEpqRG9QN2UxZWNpakFCQXFrRlVBd18?oc=5",
-      "sourceHome": "https://www.newsage.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "blogdescription-2026-12-18",
-      "title": "BlogDescription",
-      "summary": "&nbsp;&nbsp; Press Information Bureau",
-      "crop": "All",
+      "id": "kumaram-bheem-asifabad-2026-12-18",
+      "title": "kumaram bheem asifabad- పత్తి రైతు దిగాలు",
+      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "crop": "Cotton",
       "type": "scheme",
       "regions": [
+        "telangana",
+        "south",
         "india"
       ],
-      "language": "en",
-      "source": "Press Information Bureau",
-      "publishedAt": "2026-12-18T13:19:10.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBidVJmQTBtQ1ZhdnFmY3pXSTlGTlVsNlRuQXAwVVprZXAweXhNdGxwUGh5TElENUF1bUVFUUNzOWhvRUo1ODdYeng4RFJMT2hibHVVSkdJQVdOR29hVnY0V1Y4RUNKUQ?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
+      "language": "te",
+      "source": "Andhrajyothy",
+      "publishedAt": "2026-12-18T17:02:53.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQlJyM0NvTmZTeVpQdjZsNFdvd0docWFxTHpNVlVjblNZZS1PQ05MTnJhbVZlS3JVNFhBZGN6UHI3eF84Rm5DZkEyMFVWcGFjLTROU05RRTFCOTVVejVUczJsbkhGRF9VeWRzWGxMZmhDV3JJd2pMTkt0RmJHTU84eHhjZTh1a1doSzdrLVRR?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -199,133 +258,20 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "explainer-what-is-the-role-of-nafed-upsc-explained-2026-12-18",
-      "title": "Explainer - What is the role of NAFED? | UPSC | Explained",
-      "summary": "&nbsp;&nbsp; Manorama Yearbook",
+      "id": "the-soybean-market-is-trying-to-tell-us-something-2026-12-18",
+      "title": "The soybean market is trying to tell us something",
+      "summary": "&nbsp;&nbsp; Farm Progress",
       "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Manorama Yearbook",
-      "publishedAt": "2026-12-18T10:06:07.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOamhFUHB1V1RCeWlITDBfNG1zWEpzZ0NLV3kyeFFHMFJxWFRiOG1BclNzRkRPeFlJR1ZkeVMwQTJRWEtramtUaGlXLWlJRmJKSnh2ajZKVnVpV3RtZkx1OC1jYVRydmtrVlBKdTZtaXBydXJ2TllVamh5TEVZRTczMXZTcW96V3Jvb1dLSW9lSFZZRi1DbVJFUw?oc=5",
-      "sourceHome": "https://www.manoramayearbook.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "telangana-14-2026-12-18",
-      "title": "Telangana: తెలంగాణ రైతులకు గుడ్ న్యూస్.. వరికి బదులు ఈ పంట వేస్తే ఎకరాకు రూ.14 వేలు",
-      "summary": "&nbsp;&nbsp; HMTV",
-      "crop": "Paddy",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "HMTV",
-      "publishedAt": "2026-12-18T05:12:19.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSmNGcF9TVENNZmg2dWNiQkVYSDZFY0pOZ09KNTRNdXBOMndSdy1tWDRibkFaMFVHekFlQ0VmSjZuWlRRWGNSbHB2ZjcyaXVsMENVNHk2RGIzUmVaUVh1dk9yRzJ3RjgydGNhaUxFS0ZsbGc4MVpWa1FIbjU1b3daNi1ZVzZCM0dXMDNFSmN3UXhIQUhKX3c0NF9UcFQ3TXFGYThPSHFscjVEWTJ5cjhHd2J6RlV5aTI4dWdSUzBB0gHDAUFVX3lxTE1TMy1UX0RvVkViS29PalgyY3BQLVZ5ak8wcjJxWVN1XzlkQ09VZDUyRm01elczVk90SEtva29MUWlEbTVaUk80dWdCVkhjbnc4RVBwQ1FHRFZPemxzRHB2QWhzNFlfdkI3RV8wX2prcHhfMFRhbklCZS1MNjk2LVVuaE1scUpPamZiU21Ud0FKd29DeHZxUzdBRXBidHBLOUF4MUYyVGRTUFZsSjhVNXRSeFJBOEU4NWpTTm9RZ29PTTJoQQ?oc=5",
-      "sourceHome": "https://www.hmtvlive.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "farming-idea-3-2026-12-18",
-      "title": "Farming Idea: పావు ఎకరంలో సాగు.. ఏడాదికి రూ.3కోట్ల ఆదాయం! ఈ పంట ఎలా సాగుచేయాలంటే?",
-      "summary": "&nbsp;&nbsp; TV9 Telugu",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "TV9 Telugu",
-      "publishedAt": "2026-12-18T04:30:55.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSHZHVjRWaWZyWnpIbXhrR1c2QkZSWXFBaHV5NVlZU0tpZzJuc2xtTHpzeWtody1LM1lFWEx2cU8yVWN3VlE4V1pIRjUya3AtY2tkejZpU1BIRVpUUTI1TmhvcXk1ZmtWVzBKWFlJQ3pVeUZmYzl5V2xaNlRWY3BmQ2N6MFNFQ1plZS1XSTZMOVVxT2VwX3pLM0M2QVVCOUFmbXNwOXkycFFuSmkzUzgwUkxDZWUzMzNuZGptdXlSdXN1azQ2d0VRLTBfZXN6ZllvZ0NaekhvdjdfclJ0eVpiMmxqZmtmUdIB6wFBVV95cUxQTFBBX0MtWHFteFdhWFBHcWtiUmY0bVM5dlRCLVhlZ093T0RtT1lzZzZSb24zUmRkZUsxVzFzUE5nNVhJUHNJR3phQWpUZWpQcHJMUEZ0S2tvaXVZbXFmWTkta0o4ZUY5VmFLMkxQNDF0bUlsdUdqRlN3V09VUUtmQWY4UGNHandvQmNsblJxMElzek0xaHQ5ckhTRHJSbUtNaEc4VE5XUHd4WGpBcjRfVDVOQmdGQTc4NEVscUJnc3lHUmh4ZVJIOGIwOWJiX3Ewb2FoZWxxdHpNTWhhRWRLSmF0UG52S2xTdmdJ?oc=5",
-      "sourceHome": "https://tv9telugu.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "turmeric-prices-plunge-13-500-quintal-in-a-month-farmers-worried-2026-12",
-      "title": "Turmeric prices plunge ₹13,500/quintal in a month, farmers worried",
-      "summary": "&nbsp;&nbsp; The Times of India",
-      "crop": "Paddy",
       "type": "market",
       "regions": [
-        "telangana",
         "south",
         "india"
       ],
       "language": "en",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-18T00:28:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOejJDNkRHSlc3bjhkUGVWX1ozaDhFN2FvSEZKMDhxRmpJQ2JTMjg3ZDdEMTBnVnR6SU5faTViSjVOS2FOZTRyYy13MHQ1eEFrblh6amZKTkUtdk5QMllGWFg3Z3Q2c1JtRW95RUtRVUNEZGdnZ3lwaWdfTk1fR1ZsSDVVeDJpRjNpT28yZHFGUW1fdUVXdU5UVU82WmM0czV2MHZSdmt4amh0dW95U0hmbXYtZUsyWVNVYkt4TmFpMG94U2EtTHhXUk5JNzJ1X3k2QXVPbG1GRdIB3AFBVV95cUxQNWx6aUhQa2c2TmJPX0tzT3BmTkQtem1tRzdrV2JXQ3BRaUJYZmJnbkpwQ1pKbWpZV1RNM0RnNXNJNUdpc2pFVFRvWWRSVm04akxsbWJITXNsdzhOT3FnNXk1R2hKY2NHQmJ5Q0pMbGFHS2lVQ1RST1JzeGt1dGlkS2ozMVpGY3VJdmNEaFlNQ2ZaWGtaVXdrbm9YOUxZNHcwdTFzXzdCMWE4QjNRQVhOQnBjdTZsT1k5d3h4cVljNTBNV1FfN19Gd045OV9OUUJiVlp3WHBIZGlaMzNS?oc=5",
-      "sourceHome": "https://timesofindia.indiatimes.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "2026-12-17",
-      "title": "వరి సాగుపైనే రైతుల మక్కువ..!",
-      "summary": "&nbsp;&nbsp; Andhrajyothy",
-      "crop": "Paddy",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "Andhrajyothy",
-      "publishedAt": "2026-12-17T19:25:44.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSG1YMUJ1bXlOOE9sNmd3Y01hWnNqOGVobHR4VjZpbkI0alF3d1BwNUpaUGRNWmFuZzNVUXRVWXFWM3pBdS1oYzE2YmlQT3VoeWg1NnB4d2NUSnRtSzEtdTdqblNNMm5OeVBhMjJrMmthYnJEMktIM3Rpc1FySmJHX2VnYkgtR3pJTGJFeXE0cnF4RjlHa1k5SHhYeS1oXzFTeDNOOUZrdzB1cEdocW9HSzNYdXU5TWYxRFBhS281TQ?oc=5",
-      "sourceHome": "https://www.andhrajyothy.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "icar-2026-12-17",
-      "title": "వేసవిలో బీరసాగుతో అద్భుత ఫలితాలు - ICAR విత్తనాలతో సిరులు పండించిన రైతు",
-      "summary": "&nbsp;&nbsp; ETV Bharat",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "ETV Bharat",
-      "publishedAt": "2026-12-17T08:49:14.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNzJQeXhWUUZpaW9KWkQwNDYwY1Q1czFpUVRnNWJGQ3VnLXFjZ3gxMFlERTMtcTNWSkM0R0lGQldxcy1YR1E5R01IOVVKYWE0dHdhVG0tcmFQLVdwRGNQN0JFMDhXQWxxZl9VQVJNZTJPQ0Z2alBXWll1Y3pFcFFTT2JxOTBQVmZZeVJQeWtEWi1mRm1wM2FuZXh0bFhNbEJ4WWVSdmQzWUNNZHM0clJaYXNHNEFJeWZwWDJjTzY3UXVnVHRrNm9ya2VSUlVxZklBUlpqc2w5TnR4YzBqRHpMcEx3RElGTjY4ZXUxMdIB8gFBVV95cUxPSkd4QjhOSXBwVTJPWFZzLWZveFV1T0lKS3YyUGczTVo1VWhnX2E2clhsOGFPY2V3YmtiQ3NLSGZCWHRBT2JoY1JWa2NsNnhLeXVPSmhLdnBpV2pVT01MazFWcFBXdEtWQm1qcDNBbUxObU5xSkszUXFxQUpNZ21XaURSVUtQcDhXbzRKdzQ3UnVpcGlKZUVNRkRxaFJ4bkFIWEgxY016d0JvNld6U2JMa3ozaV9RdGIyVlQ1Q2ZHaXFJeGVEQng4eXl0dTNZOHVmWmdOemlfa28yYTRiSjhBaG9fNHVrWU50ZjdHM0ZYWEFlUQ?oc=5",
-      "sourceHome": "https://www.etvbharat.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "5-2026-12-17",
-      "title": "ఎకరానికి రూ.5 వేల పెట్టుబడితో రూ.లక్ష రాబడి- నీరు లేకుండానే సాగులో అదరగొడుతున్న రైతులు",
-      "summary": "&nbsp;&nbsp; ETV Bharat",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "ETV Bharat",
-      "publishedAt": "2026-12-17T07:01:45.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemVHZGNaQTdDdXVrMkctN2wzay1JUU1xX3R6U2RHdEpwVWFxajd0V0NSdWZpMUlxSHhlMlRZeWZPd01haWRYUElmN1RxMzRxSXQ0QmVmeHJsMFBuREV1WFkyNEwyTmM2YWdyMU9pNGR5NGRfRDU2anZaTFFEQ3JTTlI3Zm1zTkVnbnAwV1R3b3B1SUYwZU5la2NUOU0yR3VZdnlNZlE3VEF4UkU2LWI3M3lUUkgtRFBKMlhIc3NrZXFKZFkwS0hVTlFzRk1ZOEdpSFFN0gHYAUFVX3lxTE42Q3VaQ0p1c0RzaGRqSDJvRFNuWGtETEQ2dWVWMjZHVFE0MGFDY0dKaEM3NS1tU2hQOE4teUIxbmdtSFNEemNWbEQ1QkxaUkkzRnFMci1NVTRPUjBFYWxaeHE5UHN5ZHFTb1hURVgycHRubGloaXYwb19paEp4bW1BeFE3NHhpT1NRcHJITndXV21zMzVuUDFGX3RiT0VjLWpCOEh5eTU0SXIyRy1RYS04SG9mdTFkUERneVZjQmttVjVfWVN3SEZrZ1ctaGJudFE1MkxxX09XUg?oc=5",
-      "sourceHome": "https://www.etvbharat.com",
+      "source": "Farm Progress",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wMVR3UDJBR1lJUmU1b2NGQjlmQ2phY1htUnVYeE01c1BrOU4wcEl2SS1KZDJMYnRxaXB1Vm5iUVZVYjVwdDh4ajVKVzA0dnRtcHFpRFhLeUFzUUNxU1VFd1FSTjdCZ2x3OXRoZzdpT0dmREhkZTZGRw?oc=5",
+      "sourceHome": "https://www.farmprogress.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     }
