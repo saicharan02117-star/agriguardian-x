@@ -1,9 +1,101 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T06:54:13.023Z",
+  "generatedAt": "2026-12-23T06:21:45.524Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
+    {
+      "id": "national-farmers-day-2026-can-ai-and-technology-transform-indian-agricul",
+      "title": "National Farmers' Day 2026: Can AI And Technology Transform Indian Agriculture?",
+      "summary": "&nbsp;&nbsp; NDTV",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "NDTV",
+      "publishedAt": "2026-12-23T02:48:40.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0xtTWgxNjlwYlQzNmQtb3J6MzJrdWJVUjlmd2Ixdlc2ZkphTk9kNUtwMS1TT2c5U1ZLVkVfS2pMMEM4M0V0VFJkNl9WNkR2NzlDVzBQY3ZWRU1lVmNvSjFBbm15bDVvcmY5NDdhUV9ESE0yOTR3aWdEX0VQcTJxd2FWOFc3ZVVIekQxYmtaN3d0bENPX2VqRTRlR1Zud2ZwYkQ4STAyeE5aQnpzNlVIQnF5eljSAbwBQVVfeXFMTTdrdk9lbU1XdV8wWkIyaktycFV2a0s5ZGxCNS05S2FDM1VZZFNScWo0UmVYZUZucXZtLVllZnBoaDM1VzEwaU41ZUNXNHhXdmNvb1V4Q2lsWENGUU52cUN0bTRfd01ZdVF3c3NiNHF6Y1F1WmVFUFBfNlFzQjRoSG40OW5lVklodzd6RkFaVEtBOWxCcmVLUVh5UzVYRHd2X1Y0dFAydmdHeDR2VC1VOThYWEtyVVNkVXZXSnU?oc=5",
+      "sourceHome": "https://www.ndtv.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "2026-12-22",
+      "title": "ఆరుతడి పంటలను సాగు చేయాలి",
+      "summary": "&nbsp;&nbsp; AndhraJyothy",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "AndhraJyothy",
+      "publishedAt": "2026-12-22T19:06:49.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSzlYdWt6YTUwQzdCZVNpZi1NemlmRnJ6YTZ0YXZpWkJMOWNSb2Z1TjZ2Ul9xTEhvZndDak9GMS00cWhhcDRHem9rYVM0Z2ZzVVhiQWJmdWwycE9SNERQYkhMYjU0cTRQTDNPYnNwX1BMOVRlYlpFZnJQLWRwSU9sWHYtX1IzUE1XZ29lQURYRmJQeV9fM3g1VlNJZFloeWpjWFNSdjIxcjMxdDVxWFFFUXZodV92TGNvaHMwdFFsYV9RZzRo?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "minimum-support-price-for-copra-2027-2026-12-22",
+      "title": "Minimum Support Price for Copra 2027",
+      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "crop": "Paddy",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Press Information Bureau",
+      "publishedAt": "2026-12-22T15:22:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlZ2FWVXdhZko1eE9OU1FYYzdZZWxxTFV1VlZqTFFPM0w3SXVFZ2dnTm16bTJIODV2SFFObHY5enRDcHdpNTZCMVdpc1RhZE41RVFSRFhEXzVfT2lIRkpDcnBycUdWSnpIVVhkMS1zYVgwRGxWUDNtYlp3?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "sircilla-2026-12-22",
+      "title": "Sircilla: వరి సాగుకు బదులు ప్రత్యామ్నాయ పంటలు: కలెక్టర్!",
+      "summary": "&nbsp;&nbsp; HMTV",
+      "crop": "Paddy",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "HMTV",
+      "publishedAt": "2026-12-22T11:17:10.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHdUakVyMkIyYzQybDdLaURFcFJWc2xjVzFuenZWbXpUaDIyWU11cTJaMXR0SkwzaVR6LURWNGZGVXZWcnlQa05jdVMxSTdWaXJCdEw0Z3RHYVhTRll0bnZKVmo4TVlTNUJsZ1pSWThpajk3TnZnWnZaLVlFQ3ZVakxubVlQQ21TS1RkcWtza2lIYmtlUGJqUUt4dFZPdzJCOW94aUhn0gGrAUFVX3lxTE40MVNxTV9iZ1Z3ZWV1cDRlTHZVampJMFJJaFV6UlpEeHhzeDdXWTdKMEpVWWtmdkFTbTBncW1pY09lOGZIVkVaaE9ucEhVUUthaHQ1NHAwemszZzlrMjljbkF1RWtqdzVEZGc3dl8yYklNRXQ2UkoxTTNLOWNlVGNLbWdUMVhRWV9zM2EwQ2lZeXJmcWVKaEwtaWJEdXdyZHVrOXl0UThpaDRQaw?oc=5",
+      "sourceHome": "https://www.hmtvlive.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "india-records-13-monsoon-rainfall-deficit-farm-regions-show-signs-of-dro",
+      "title": "India records 13% monsoon rainfall deficit; farm regions show signs of drought",
+      "summary": "&nbsp;&nbsp; Business Today",
+      "crop": "All",
+      "type": "weather",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "Business Today",
+      "publishedAt": "2026-12-22T08:55:48.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTBHa1pvX29PWjRaLUFjbzZUdGlBeGx5UWdPZVFfR0RJSEJyS0VuaDBsb3NLMzNmWG9IOHYyXzllbUg2WmtNSFhCUVdjSmREcFhNMUdYdFRhQTQ4NzIyS1FCSTVLX212NXdpZ1A3VklrcGk1SzA4NDNrLUJ0OGh5ak9HcGVlbVdTMTE5d2lzZmZlcmVfVDFRaEZjMURjRGJPTXBJeXNYd0ZSc2ZtaW40eWZvb3IwOHViVC1wYTN1SjFhdFhDZEdPM3c2QVJqY0dsLTZBR2xSQWREZUln0gHiAUFVX3lxTE01eTNRdFFhWXI1ZGNNaUxCc1BKS1B0eG9UQVVhVnNucTFyVFEzTTdOZmxucEVwaW1aRFJLUU1QS2JTa0NUU20xN254RjQwbDJiSERyVGZiQkowc1h6NGYtVmlYR1VyUS1uVGVVUW1YcTgwdmpfYkd2dExzNXhMRndybUFENHZOa0FVTEtvVjNfZFViR19oaXlkc0VvNUhkNzYwdnRHcXNsS19tdUQwX2lHQ09qVTE3QXVfdFY2b0NNcExjZVZ6T20wR3JfWWdhWUt1UW5nSkRUWUxZR05iUDhjZGc?oc=5",
+      "sourceHome": "https://www.businesstoday.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
     {
       "id": "alwar-mustard-farming-model-2026-12-22",
       "title": "Alwar Mustard Farming Model: రైతుల ఆదాయం పెంచే అల్వార్‌ మోడల్‌.. తెలంగాణలోనూ అమలుకు సర్కారు ప్లాన్‌!",
@@ -24,21 +116,39 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "2026-12-22",
-      "title": "తెలంగాణలోనూ కొత్త సాగు పద్ధతి.. రైతుల ఆదాయం పెంచే 'అల్వార్‌' మోడల్‌",
-      "summary": "&nbsp;&nbsp; Samayam Telugu",
-      "crop": "All",
-      "type": "scheme",
+      "id": "turmeric-prices-steady-in-india-22-dec-2026-eur-2-50-kg-fob-2026-12-22",
+      "title": "Turmeric Prices Steady in India, 22 Dec 2026: EUR 2.50/kg FOB",
+      "summary": "&nbsp;&nbsp; CMB News",
+      "crop": "Paddy",
+      "type": "market",
       "regions": [
         "telangana",
         "south",
         "india"
       ],
-      "language": "te",
-      "source": "Samayam Telugu",
-      "publishedAt": "2026-12-22T01:55:31.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOVdTekhaMkxsZHd4WkdrWXdXczcxdllCNHI3c0hoSzlCcFF5bkZkLVBlX3NDLTJ5MlR4bUpvWFFPbGl5WXRRdlpjUkdweDFFeV9DYXBBeDM1ZnlBTHViZndDbXU4UVUzZTFHSklFNlIzNmhJWS1RN1pWRGd3Q0U5amFfdExBSTBKcVJyR2FNeFMyM1BvcXdrTnpJZkRFVVFueVJNdzF6aFhmd2dfWm9ZejVScEZGV1NnY3UtcVN0eHBYc3hjdjdHcVVvdjR5MXlFOWl4MHRHeEZweGtuMWRJctIB5gFBVV95cUxOZHNERVNzTVNCcGdQOF9INTN2YUROcmtMTWlDLTRVc1BYODQydmNPZENIUlJhdzFKSV9KRzJPcEFoTzFGd0JRTFI2YktOamR5bVJZVWVHZUxwOG5UX0h4Y21Hakp1bEt0TTU4dVlDcFl0OTQ2bTVqU2hXWktNM3o0eFgzODBFTWlBV1F0UFRoVEdReXlweWhGLTRtTWNPWm9zM2hiSVFTMTZSd2J4c0JNZmV5ZjJ5QjVHMkE3a1Z6WlI1VzE1dEloRldydlN5bUk0bVFQQ0pncURNMGF6TDQxYXUtQUk3QQ?oc=5",
-      "sourceHome": "https://telugu.samayam.com",
+      "language": "en",
+      "source": "CMB News",
+      "publishedAt": "2026-12-22T02:00:13.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdWJsb0hxMEhwbjhZaFA3akloRW40T3JFY1I2aDFPNXdhcVc2MzdsLXBRTWhueXBBX2tKTk9Hb0ppU1JHR01sc3J4Vl9UdmFuUGxWczNpSVBUeXFvRXN4SzRrS1NRMTBpYlFjaTRpZDZ2SHpHdHZUWlpUX3NGYlhvekEzV3V0ajdjVmM3QkJxQU95dS1PMDZSdGN5UHpLUQ?oc=5",
+      "sourceHome": "https://commodity-board.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "el-nin-o-threatens-health-in-southern-india-2026-12-22",
+      "title": "El Niño Threatens Health in Southern India",
+      "summary": "&nbsp;&nbsp; Chennaionline",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "Chennaionline",
+      "publishedAt": "2026-12-22T01:32:54.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZElKSElYZ05fbnFxRVNfXy0yS3hhU3dPRDZPVVMtd1lUQnJDNmVFMWdrOXczN0lweWlTeGk2emlpenBCeEczaFlhdlVYR0FkdThieGZ1clNnWEpHYS14Tm55cFJUdnZBeEJJVkNleDh4b3hpdnBoSU9XYWdxdTFyZFZrMNIBgwFBVV95cUxQZElKSElYZ05fbnFxRVNfXy0yS3hhU3dPRDZPVVMtd1lUQnJDNmVFMWdrOXczN0lweWlTeGk2emlpenBCeEczaFlhdlVYR0FkdThieGZ1clNnWEpHYS14Tm55cFJUdnZBeEJJVkNleDh4b3hpdnBoSU9XYWdxdTFyZFZrMA?oc=5",
+      "sourceHome": "https://www.chennaionline.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -77,6 +187,24 @@
       "imageKind": "publisher-thumbnail"
     },
     {
+      "id": "india-ai-impact-summit-2026-to-focus-on-democratisation-of-ai-2026-12-21",
+      "title": "India ‘AI Impact Summit 2026’ to focus on democratisation of AI",
+      "summary": "&nbsp;&nbsp; DD News",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "DD News",
+      "publishedAt": "2026-12-21T15:39:19.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN3k0eHNDVmpVUC0zTHE2OUQ5RVJRYmgtUk1wZWdlc2hpV2ZmaTVWY2lRTkM4d200Q3BWenpKSkZEZFFhYnJOUWVOcjJ1M1FpMWNBcWg1ZXBqOVRJVkh1Q2ZiODBNQzJFWUhnUXQ0alZGQWFkVjJrTXdMdkx5R2tLb2pILVc2UmdobUtyNjF2ejFnb09QUFFTVQ?oc=5",
+      "sourceHome": "https://ddnews.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
       "id": "50-3-2026-12-21",
       "title": "రూ.50వేల పెట్టుబడితో రూ.3 లక్షల రాబడి - బ్రోకలీ సాగుతో కౌలు రైతు అద్భుతం",
       "summary": "&nbsp;&nbsp; ETV Bharat",
@@ -92,6 +220,23 @@
       "publishedAt": "2026-12-21T15:20:03.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd1hlVE8zRE1fV3E1Y1JjaVQtak42aDZTQVBkelZ3Tndna0lXT1h5T2EwZzRVcjhJOFp5QTFaVWU1OElwUDlnR2M0QVBSdFFObVZpQXBGNEU4M084WjdIUUd4WEZDLWF2YU5jSk9XMjF4OENqUGxUU2hhU09YdEduN0gwODdfSHlZeXhic3ExZFRRMlFFM0hNTjZiMHV2TFozbEg0OHhkcTFrc0M3b2o3VUVrbktMRVVvWXQ4bzZ5Qk1kMTdJNHlhOUR4LUw3T3NTeXFyVnI1SmVIUk01X2fSAeMBQVVfeXFMUGNINWhSMzQ0UXlkb0Z2ZWY3TjFOWDg5OW5POWczX2d5Q2hMSVE3QWhkZGlmZ0F5b0JIdDZnVkJFaWJraVdYZ0xDc1g4dERWQjl4cVZJSDBlTEdSUmNILXRlc0dwTEhhSUtscEtCZjV4bGhOX1BBUWtGcVBpUHRDWlFPS1pRZ1hxZ3hFZDVHOHgzbG9NbmFGWDl5ZFdsazJkWGs4VmhCRW5jY25HOG5nRHFqbXJ3VDNjSmtnZ1A5TUVPUmlQSi1ZZXdYTl82V3NnYld1Nlc0QXNTYXM5dmtvU1F4dTg?oc=5",
       "sourceHome": "https://www.etvbharat.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "year-ender-2026-ministry-of-cooperation-sahkar-se-samriddhi-nicobar-time",
+      "title": "Year Ender 2026 - Ministry of Cooperation: “Sahkar se Samriddhi” - Nicobar Times",
+      "summary": "&nbsp;&nbsp; Nicobar Times",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Nicobar Times",
+      "publishedAt": "2026-12-21T15:15:10.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTQzUmV3aXltdHFHS0xBU01xRlFtdHBuQTNuVEZJU0ZSX2RuX090ZVBDZVYwNHhlLWViczNxeXpFbUxEaTA1eV9CNUF4bkttTFpWODNUanJILVhQYmNaZFg0RFM3c2hyNGYtMXEtTzdEdEc4UUY5UHZoQm1IUmJ5REs4Wkt2eUNNRlNrU2NkTVRSUVliaGgybV9WTVRyc3V10gGgAUFVX3lxTE1JNDNSZXdpeW10cUdLTEFTTXFGUW10cG5BM25URklTRlJfZG5fT3RlUENlVjA0eGUtZWJzM3F5ekVtTERpMDV5X0I1QXhuS21MWlY4M1RqckgtWFBiY1pkWDREUzdzaHI0Zi0xcS1PN0R0RzhRRjlQdmhCbUhSYnlESzhaS3Z5Q01GU2tTY2RNVFJRWWJoaDJtX1ZNVHJzdXU?oc=5",
+      "sourceHome": "https://nicobartimes.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -145,96 +290,6 @@
       "publishedAt": "2026-12-21T07:58:17.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSlB5R2ZfUUo4UEVld3hBV1prOGt3ZEpxU0dtRktWQktZZG5Ta0tFSzFiX2l0Vk9yaTEtT1ZFZUlSb2FMQWNaYUQzZnVjbWswY1RRMW1GRHhjNTVEWXpXVVA2SHhhdENFaTlSZHM0SGo0ZEE1aEhodnZPYWZPTUFTS2pURGtWU0Z5X2l4VmtJSlZJbmFERDhoZHNHWE44d09QRlgzNGFXMjRvNDJQbDk2TFhrZXRCaHZDSjBET3dZT29UdjVjZU5aYVRla1B4QQ?oc=5",
       "sourceHome": "https://agrospectrumindia.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "1-15-lakh-crore-farm-budget-65-lakh-hectares-irrigation-target-mp-farmer",
-      "title": "₹1.15 lakh crore farm budget, 65 lakh hectares irrigation target: MP farmers to get 10 hours of daytime pow...",
-      "summary": "&nbsp;&nbsp; Bhaskar English",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Bhaskar English",
-      "publishedAt": "2026-12-20T23:30:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFdQMExnS3V5V3NVRFBhY25yOENSM2ZZeEhkNm0zSDFmTzF6R2N6RWpuZExaWkgzSVFaSzl1cXdkVjBfT19vNWJHcWJvd3JRSlV5ZHowUGIwbG5NMFhmOUYxWkJRcm1lYVpONFNCdzlJZml3Mi1VSE93d3NHNTF3NnRSVW9ScldIUkJNSVR5Y3QyNnh2RzlvOVZ0Y3dqZVlmUFdLbjkzQ2FkY1gtbUpud3dyeVVtd2tvaC1rZXA0UHZfck3SAcgBQVVfeXFMTVdnLXQyUk5qNVotWVRRekl0R21lcnEzeFRUR0lBYThydjJHSU5uR0hENTRTem1zc3VrMGprN0NWWHZ4T3BwRjFVdEVZY3M1dW1LcG5OdVRtNU82NmFnY3NVckdjU1dFN3JGRVRxZTl6czBLVi1jWG5HMXRENUJTSlI1TFItdFFkNExKNXJRUWFLYlh0Z1NEc05aX1o0WkJZdE1FVEdzd0U3bG01MGJPODhZWnZleDhFLTVtUjBaX2VJSUNTMURRVms?oc=5",
-      "sourceHome": "https://www.bhaskarenglish.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "punjab-farmers-protest-over-aap-not-fulfilling-demands-652-detained-by-p",
-      "title": "Punjab farmers protest over AAP not fulfilling demands; 652 detained by police",
-      "summary": "&nbsp;&nbsp; The New Indian Express",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "The New Indian Express",
-      "publishedAt": "2026-12-20T15:41:59.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeFRkMVdQT2Jqd0hzQUJ1Z3NNM2l6S0pEYlh5bldfWTVYSFEwZmxBTU5rSkd6blZ4YWphaTlzYzRCNzhRNW1uNFdCQ21SMGlxWEhETUNqME9jUUc4V0ZVOTh2WFUyWGp0TFZtYUFxUks4ZHVjMVJqaEI1RU1KUUxGbFQxbTNOSUhycDl1b2VMTnBrYklJdHoxUm1vUWhXMTY3S3MzaW4yT1dQV2F0X0tIM2xqVUxkOGRZR0FRUnlia2xMcy1zUTlr0gHUAUFVX3lxTE05T0huSVl5TWdMa2tDTk52SVhRVWtmYjlLbExra3QxMFBlUkI4LUFTTjVYaE9WQTNXWi14Y0xIOS10SnR6RUM0U2ZKSWc0UUFKWmJILXo1cGxqNXFHLU5FSVZCVWtCVjU4WFRKVGhwRUM5MjFpc3RKRHhoWnVVOVlMNVQxMEltdGs2d3RCLXpwdTIzbzlES2F5cmdwTGduLUVNU1dKSmRxSkpZQVJSN3J2WHAyelBZb3Bvbm91MnAtY216LUhlVEN3YnZnYlZsX1BZUEti?oc=5",
-      "sourceHome": "https://www.newindianexpress.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "bharatnet-3-189-2026-12-20",
-      "title": "BharatNet: తెలంగాణలో ప్రతి ఇంటికీ హైస్పీడ్ ఇంటర్నెట్.. రూ.3,189 కోట్లతో భారీ ప్రాజెక్టు",
-      "summary": "&nbsp;&nbsp; HMTV",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "HMTV",
-      "publishedAt": "2026-12-20T04:41:38.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWU1HbVh1Q1l6ZTZHTGRicnZNZ3hUNm1nTU9haFp2YlFMN0NfODZUWk81eHg3YmY4LXlGZzJfTFMyR1YyM3ludWlTSzFpUzB5YnRid3c5TkdPV3ZpUDUxSzJpcXRBc1hoTkxjY1Z5aC00aFcxZUdYSVhpNDBveVJla0FLanNuYkhkUUlyc3o0TlVBemRyd2p3cldEUWdRRTYzQ3VubDY4dUw2N0pwS2wwSkpmTkEzQTgzNEVKVmxfRXJwTG1IcVE0bThBQdIB0AFBVV95cUxNcVhUdE8wVHVVRVJvaTE0TkNXLXZXWmhzU2NUazJma1ZlOFZSNUVXMWNkVDFJV3l4S3VFSlFJSDJJMUpnemtvS2kwZ2lHWl8wNEJoOEhkMTk5di1hME1YQlBoeEx5cU9jUlh5YncwSjVSUWJYdVNETWhoZ0s0bnh3dWxDTFRENWVCd2RyaDI2WmlYZWpDcXhaVGplQVVaOTZldlRkajIzcGpSWExZTmthRi1CTDMyMUNCZ2hVZGZzcngzV3BVdl9CaWNDb3Z6QkhQ?oc=5",
-      "sourceHome": "https://www.hmtvlive.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "making-ai-work-for-pakistan-s-farmers-2026-12-20",
-      "title": "Making AI work for Pakistan’s farmers",
-      "summary": "&nbsp;&nbsp; The News Pakistan",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "The News Pakistan",
-      "publishedAt": "2026-12-20T01:16:18.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2xQT3BsVWh2bnFHUzlvM0F1R2FzREhGeFJadFo2aUhVejdfMlczSjNnTWNDbEotRC1iRGE0ZjhuWURxblFJNTh6TnNRQjl5SldiNkVXQnZxLTRoMHc5NllnVENBakRXOHYxaldnVGZFN0NfWF8tNnFodnB6YkRzd1gtUTE?oc=5",
-      "sourceHome": "https://www.thenews.pk",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "scientists-offer-farmers-tips-on-climate-resilient-agriculture-2026-12-1",
-      "title": "Scientists Offer Farmers Tips on Climate-Resilient Agriculture",
-      "summary": "&nbsp;&nbsp; The Hans India",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "The Hans India",
-      "publishedAt": "2026-12-19T13:54:25.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnpVbnpVOFk1dVpXRXhzR1BQR29HcFEzdHJ6c1laX0lRaGNKaVp0cHdKVjBaenQ4WnRjTmN1TXMwQ3Fyb3pZUUp2b2w4ZVZacHM3TGNpUkhRTmhQejQ2ZXZuc0NZbGhWUGU5QlFIMnBEWkdUdmI0QkVnUzNWWkRnNHRTdU5BYkNRUEIzR1FSUTZpZ25qS1RhcVc5M3djVlAwS3FFQVpNUnItZnJPcnfSAbMBQVVfeXFMTTZJV215ZFJTeUtpLWdWZm1EdDd1YW9yZ0c3MEFXT2Y1M0J4SEw4Q215TDYtQUpacTd5TXVtdTFoYmd4dVl6NWdnaW0zanM1X0ZZLWw4Z1BlQlhvNFcyUDRQbzVEdWRRQUNfWGppTF9RZjk4MGFVdEpZeG9jWFY3dTZFSVp1em45TG84YnZ3VHFvM1p6N2xWRU81RjZUakx2eGt1cVdWMXgxeVBZNy1rMVY0c0U?oc=5",
-      "sourceHome": "https://www.thehansindia.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     }
