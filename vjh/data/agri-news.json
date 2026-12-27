@@ -1,12 +1,84 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T06:23:04.292Z",
+  "generatedAt": "2026-12-27T06:13:52.578Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
     {
-      "id": "2026-12-25",
-      "title": "పడిపోయిన వలిసెల సాగు",
+      "id": "2026-12-27",
+      "title": "అల్లంలా కనిపిస్తుంది.. కానీ మామిడి వాసన వస్తుంది! ఈ పంటతో రైతులకు మంచి ఆదాయం",
+      "summary": "&nbsp;&nbsp; News18 Telugu",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "News18 Telugu",
+      "publishedAt": "2026-12-27T05:59:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVDZLaUNESHB1NVNHSktfamYyTmNrazI5WlB1Y0tEaFpDQkV5ekdPcS1KV3dhVG50T1AyQ0d1SGxLS3RlSVNUNUVXYnBJSl90MEs1Y2l4dXlaMzJUREliRTA1TnlFa3BOTm5BUnE5NFVwcWp1UVAzS2lwLUFGQndJTTYzQ3NHMXdvZU9jalVwU3BySzQ5NUJQRXFWWm9xU1pPem9Od19Tc0ZHY2pMQzFHRVJkcktKV0lEbUdONFYtQ3BUeGI0SDNkcjZUSWQ3QWFmMEVSSnFZX19iMHEzZFM1cFF5SHBBekx1elFTdTJ0Yw?oc=5",
+      "sourceHome": "https://telugu.news18.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "el-nino-sinks-telangana-groundwater-why-farmers-still-cling-to-paddy-202",
+      "title": "El Nino sinks Telangana groundwater: Why farmers still cling to paddy",
+      "summary": "&nbsp;&nbsp; The Siasat Daily",
+      "crop": "Paddy",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "The Siasat Daily",
+      "publishedAt": "2026-12-27T03:30:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORUVscTcybmwzQTNPbTVMdl9zY2V2d3RuUExNdWNXZE5tN1JlU0xCcjRLTmx6ekd0b3pJXzA3NkF5V3hpTmtjNEJsMmJTMnFoaHZ6NDFHbmVfQS16Y0tpWTEzaS03UnlvbWxYMVgtVmNoZFhITDMxSFJaeFlUWGx4dTg4Z2lId2RiYmYtbkwxSEdUOGY1VkdyT1dNS1U3bzhpUWhlONIBqgFBVV95cUxPMDJwTkhGLTJFeWxOdTAtZUNkT1hKRHB4ZmJyX3p5SW1ocndQVDE3YjNBWHhKb3BTbzdZQk5MbF85dmg5R0lUTHNTOXlkYzBqNlhUYUlFMTR3U0lKeVk3ZlZjR1pqLVBrUHNxSG9VYWVncllxTlhReWV5VDVsV3ctWGQtZDRFcnp1c0FmTGRCdG94eVBiQzR3WXdoMWVadUNhdDVGVWRzQVFtZw?oc=5",
+      "sourceHome": "https://www.siasat.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-12-27",
+      "title": "The New Era of Indian Agriculture and Allied Sectors",
+      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Press Information Bureau",
+      "publishedAt": "2026-12-27T01:57:34.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3S0xOcW5CMGEzbmsza3gxc0VWbkNqb3B6X3FkN3hJQlhHSmRKWHNxVDhEZkpLWHZwYk9mRThKSTNVb2hWWmo2d0VHbmc2UFVjVkxQS3p1V1doT296V2tXRVRjY2Q?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "pm-aasha-explained-from-msp-procurement-to-price-deficiency-payments-202",
+      "title": "PM-AASHA explained: From MSP procurement to price-deficiency payments",
+      "summary": "&nbsp;&nbsp; DD News",
+      "crop": "Paddy",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "DD News",
+      "publishedAt": "2026-12-26T19:18:57.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnN1eGRtVW9BNGt3UTB4QnBpblFtbVVGRFE4akZ5OWtGaXhja3p0ajc3aHh2a1h2WXdjWEpOYTNTcXJmZ2pidERMazZkMlVlOVEteTBSSG9FUmg1SjdyaTRXRkFxUG9mRktMUGNUQlIwRkQ4TXZnMVlpMThEcDVpQ0E5ckxIRVhodEZ5SkFEVzJNREd2QlFNM2JR?oc=5",
+      "sourceHome": "https://ddnews.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "the-challenge-of-cultivation-2026-12-26",
+      "title": "సాగు సవాల్‌.. | The challenge of cultivation..",
       "summary": "&nbsp;&nbsp; Andhrajyothy",
       "crop": "All",
       "type": "scheme",
@@ -17,60 +89,79 @@
       ],
       "language": "te",
       "source": "Andhrajyothy",
-      "publishedAt": "2026-12-25T17:51:24.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQXRXNUNPM2NpdFJPZG5mU1RHX25sVms0YlpmVjZUUjVEWFNJb2ZaRTR4UzNPNVIwRlZ1bno0dm9ERTU2QzRqZ09KUHdlVjZPSVNnQ2hKU3pGR1c5MXIyaXIyQ3dVOTVGSFdENHV5MlE1bEZWWVpsYkRMR3hGZy1GYVUzSWs5SHZhaTljaF9xV24xMTNI?oc=5",
+      "publishedAt": "2026-12-26T18:01:07.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb0F3N2JwX0Rab0FleVZaT3E0MkxlR3dTMnItTm5nWDBiM1FvcFQ5eHNweVJCcGdRTW4zNHkxRktkdTBQcUR5WFhaUVNpQkttSkNISW5hcGNvZ2NVTDQwUU9lY214VTliVGIxWldxcjJ6YmpIbmVFYXVpU043N1pYQndUZE9ZLXVoMmlIYlp2RmtWSEpBVVh4M1A3S1ZyZw?oc=5",
       "sourceHome": "https://www.andhrajyothy.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "pm-modi-to-release-18-690-crore-to-over-9-34-crore-farmers-under-pm-kisa",
-      "title": "PM Modi to Release ₹18,690 Crore+ to Over 9.34 Crore Farmers Under PM-KISAN on October 30",
-      "summary": "&nbsp;&nbsp; DD News",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "DD News",
-      "publishedAt": "2026-12-25T05:00:25.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ1pWTFdUb25JcTVURHdZMU1zUVVNWUFOZ1FMVVc1NjR2MHU2UHNkdVRXNm1PT2g5ZmprRWpJeTl3bFY2dXdyQk5BUTdGdEZlWWtROHoxUEJqQW03NWZNc2Q4ZUpqMkhtZEp6VlpQQkp2V1I3TUVUUGdfMnpRbDdEc01abThScVEzV1o4X0Zhdk9fcFRQYU9HTHUyc1RiYjNLb3VaWXpDcVpNOGNTUFpsRHhtRU1pZXRxUm8tSm53?oc=5",
-      "sourceHome": "https://ddnews.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "farmers-incomes-have-doubled-government-ensuring-fair-prices-shivraj-sin",
-      "title": "Farmers’ incomes have doubled, government ensuring fair prices: Shivraj Singh Chouhan",
-      "summary": "&nbsp;&nbsp; DD News",
+      "id": "minimum-support-price-for-copra-2027-2026-12-26",
+      "title": "Minimum Support Price for Copra 2027",
+      "summary": "&nbsp;&nbsp; Press Information Bureau",
       "crop": "Paddy",
       "type": "market",
       "regions": [
         "india"
       ],
       "language": "en",
-      "source": "DD News",
-      "publishedAt": "2026-12-25T04:59:06.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMmpUcXZhejkxaUg4Nko5SzkyN1BPS0ZXSFVJQzh2aTRNS3FBRlBUZ3JWZmlYQVZvaURlSWF0OENUMW9lZUsyNEhmTTlNNVBBOXBCNTZ5UEcteEpLU1EtN1ZETXBMcnhvMk5WYlNOLUl1WDgwbjJUd2lYa0hmellmbVNVWFdQY2NZWDNCWU10RllzdXBMZXhJaTBVdF9LeENRckJBVUlIakl2RkVK?oc=5",
-      "sourceHome": "https://ddnews.gov.in",
+      "source": "Press Information Bureau",
+      "publishedAt": "2026-12-26T16:05:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUajdpaU5xMkNkaTVIM0Z1TWlMU25zejN4Q1RFOEtyS2VkMGdVOGVpYWo1WXk0REVGajdDbFMwNWJPVWVSR3dxVlF5ZERMS3Y5aGRfSnpLQnNGMUJhTXMwYURTMGM?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2026-12-24",
-      "title": "The New Era of Indian Agriculture and Allied Sectors",
-      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "id": "msp-promise-not-fulfilled-potato-farmers-of-agra-struggle-to-remain-aflo",
+      "title": "MSP Promise Not Fulfilled: Potato Farmers Of Agra Struggle To Remain Afloat",
+      "summary": "&nbsp;&nbsp; ETV Bharat",
+      "crop": "All",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "ETV Bharat",
+      "publishedAt": "2026-12-26T09:52:39.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSXBtTWxaTkEtVmlEblVQUEpMU3hDQTRqaXhFeUw0Q3BTRW1OT3ZBcVYzMlVxRTk3WEswSGlVdGF1ajdLNW5zMnpFNVZGWlQ2ZWFjeUUyV0JyaXdCVHZsQ0drUGlmRWN3OW9XTlh3RHl0SHU0TWFlQmRpV29sd2s5dXNFV0NqM3RCTDJiZmx4cS1xUXBZdTlNd3R3ekFYRHItQW1TckY4eW1mWkF2S185bGllTkYtM2pJUWIyRWlvb2lrZ9IBxwFBVV95cUxPdm9PN2RLdU1yRVhoNGZhenNla21oV0dXWFdBYWVqa2ZaaXFfYVM2TzlRT2ZwS29zaVV1emcwSkJreFptLXQzQUlMWkhzVkZDUWRQTGJsRGVmVTRVTFYxX21zdWdJZWk1c0NWcmluS2hweGV0N0tRb2wzTlE4a0VQbjFvTFd4Wkg2Q3NudTVCZUhoU0dWaHFXaks0ZkhjczcwN1FtRTF3NkJsejlaYkVXMUREbUVhOFh3NjZkYkhjMjlaX0RqQzEw?oc=5",
+      "sourceHome": "https://www.etvbharat.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "8-2026-12-26",
+      "title": "పంటను కాపాడుకున్న 8 మంది రైతులకు సుప్రీంకోర్టు గౌరవప్రదమైన విడుదల",
+      "summary": "&nbsp;&nbsp; SIRA NEWS",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "SIRA NEWS",
+      "publishedAt": "2026-12-26T03:26:02.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOZTdNVldHS0NaZTJGOE5IbW54NHpjYXhPZF8zN0tBX2FtN0loMVBCT3ZpdllYNy0xVHZEVC1JQ08wNjRpQXZiWHhaUXQ3N184bkxYTWstQndpTUxrSVBiODVBUHZOeUs3Xzk5b2hCaExoNlRVaUdKaFFyWm1jZ3BuMFBqbWJvSlkyUzY2YWhCMld2Wk91aDI3cXlRNzViZGlOdFdrM3pldWlLSlpoLWpfdG52TTV3eUM1VmgxcHhubDlvZjBfNzZfcUZDR2Rja2Q5blNYV2I2Ym9ZQ0c4d0d6U3AxZnJlS1YyT1dtZDJVazA5Ui12bEduUDJRVU8zNlh3aXJpNFpOc0lTN2dvNzJ6QmpHalRPcEswYWI4cmEwdld4TTIyNndKRGM3QmJUNGRQYncweDUyU3BOUms?oc=5",
+      "sourceHome": "https://siranews.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "cheaper-farm-loans-for-warehouses-and-cold-storage-may-continue-beyond-2",
+      "title": "Cheaper Farm Loans for Warehouses and Cold Storage May Continue Beyond 2027",
+      "summary": "&nbsp;&nbsp; Industry Odisha",
       "crop": "All",
       "type": "scheme",
       "regions": [
         "india"
       ],
       "language": "en",
-      "source": "Press Information Bureau",
-      "publishedAt": "2026-12-24T20:51:41.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjd1l1OHQyU0ZmOXBTUXg3Qm9PT1hJamQtd0dUODcyalVLQVVKVEdDc3lVUmFPOE5yc1RzbnEwa0E3V211NmFHNDVfOFVDb2FzMVlZbWNLdjB0UDV2YlNIRzI5MHBZNERPRTNPSDlMdDkzQ2FtQnpyQw?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
+      "source": "Industry Odisha",
+      "publishedAt": "2026-12-26T00:00:05.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjBKa2xoY3NVMVhyZEtORDFSTHdUUl9MU2RXNXR5VW1jZkVhbW5pWTRKcW9KUldWZm1Uem5WbUtoSzRLSHY3bjFha195Zl9hNDY5LVU1V1lDYVFpT001aGw1ekJLQm5faG9idExVNFpWNURKcEl5c0g4alV3UE5abmJSSnRMRDJZMTZaeWtuY2pVeGt1N2psMFZWcWZhaGh1RzRjQmlVY05wVFk4Tl9OeUh3?oc=5",
+      "sourceHome": "https://www.industryodisha.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -113,40 +204,6 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "minimum-support-price-for-copra-2027-2026-12-24",
-      "title": "Minimum Support Price for Copra 2027",
-      "summary": "&nbsp;&nbsp; Press Information Bureau",
-      "crop": "Paddy",
-      "type": "market",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Press Information Bureau",
-      "publishedAt": "2026-12-24T15:38:45.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQUx3MXNWRE9BNmxtRXM0eXVQUHhwOGg0Snpqb1lHSUt6cDFqYlVXTlF6bkhvLVlJSGRjdnltbUlTc0RYZmlXQkpnVXlEVDdwQUVhN09aek9XOFBOU1lrazBPWm1FdlZmT2kxZkZxVGk0T2Y5UnBKT3BYM0s4ZHY5Z3d5OWswbTA?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "rajasthan-tops-farmer-registry-with-over-9-48-million-enrolled-farmers-2",
-      "title": "Rajasthan tops farmer registry with over 9.48 million enrolled farmers",
-      "summary": "&nbsp;&nbsp; Business Standard",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-24T12:26:44.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeTFmTWQxdDA5eDY3R2dURmFDTnBlYU9vTEJpRWVNc1FzdFFabEVxN2oxYzJhd0c0cUUycHdpb0xMYTVIMUUwcFM4Uzcwb0c2Vkg4eGhmenNHWjRKSGhOZXNfaS1JZzhiMEVmMGs1UGdEbDFTTXF3T19Cc3VzWnUwSE56a2J0QUt2X3liMmYxWk9qRzhFTEpCXy1HMjJYN0NoV2g0MUZnNF9rS01sNlBuNXUtbjVYR3ItcDhuckJSYVBwOFI0VXJfMUFVd3FPMXJCMFNUMnozWkZTdFNWWEHSAeMBQVVfeXFMUGhLSlVtd1JaWU5ZVkpIdUJaTmxSU3VwTjA0eVVUUTlpN0UyUE9qaEZvS1JJME9RbzEwOEhRalRQQjRtWG5lbzhKYUduSTllN192aXNmR1NIeTY2QmFiQTE2RkNEMTI3dmlYMUR1Zldka0x2WENRM1NYa1dpZjZIWExvbXI2WXlyU0xnR2hERnVQbTF3TDBVNVAzUUgyYlZYRGt1dXByMWI1U2xBVlU1ZkliMTl4Y0h2NENXdzE5UE5jd21ETU5Ca3pMNUc2enRaeUNCSlVaY2NkWWNCTnY3c25sWnc?oc=5",
-      "sourceHome": "https://www.business-standard.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
       "id": "hindustan-times-telugu-2026-12-24",
       "title": "ఉల్లి రైతులకు గిట్టుబాటు ధర.. నేటి నుంచి కర్నూలు మార్కెట్‌లో కొనుగోళ్లు | Hindustan Times Telugu",
       "summary": "&nbsp;&nbsp; Hindustan Times",
@@ -184,40 +241,20 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "ponguleti-srinivas-reddy-andhra-prabha-telugu-news-daily-latest-telugu-n",
-      "title": "Ponguleti Srinivas Reddy | ఎల్‌నినో ఎఫెక్ట్ ఎంత తీవ్రంగా ఉన్నా.. ప్రజలకు అండగా ఉంటాం: పొంగులేటి - Andhra Prabha | Telugu News Daily , Latest Telugu News , Latest తెలుగు వార్తలు and LIVE Updates | Breaking News in AP a",
-      "summary": "&nbsp;&nbsp; prabhanews.com",
+      "id": "origins-of-agriculture-domestication-neolithic-fertile-crescent-2026-12-",
+      "title": "Origins of agriculture - Domestication, Neolithic, Fertile Crescent",
+      "summary": "&nbsp;&nbsp; Britannica",
       "crop": "All",
       "type": "scheme",
       "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "prabhanews.com",
-      "publishedAt": "2026-12-23T13:05:09.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOTIzYzNqMjFCajkwUzBVZkJEN2JtS1ZoVkEwa0hmM0FnYXZkclB2YnFqV3ZzaV9TWmtxbE9PYWxmV0Jic1dEa0ZJaDE2R0NsWkNZMW0yeS1sSmhvclZFN1JNOGhZQVU5U3BMVUtwZnMzZmlxQlVlQ3pnYkMzSjNCTzNpZXQtd2RJWXFpNHZpaW9FLXZZc0ZobUlSamY?oc=5",
-      "sourceHome": "https://prabhanews.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "can-ai-help-indian-agriculture-become-more-productive-and-climate-resili",
-      "title": "Can AI help Indian agriculture become more productive and climate-resilient?",
-      "summary": "&nbsp;&nbsp; The Economic Times",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
         "south",
         "india"
       ],
       "language": "en",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-23T08:26:54.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ1I3ZUc0LWJUY1V2ejUySUthM1ZsYW9NYjRoX1RUMFJEdXUyU1VsTGh5VVNMNXJiTDJwbk5HXzlVZ1NMNy1Xd0dvQWJ2U2tMbTYwM013X3pmZ3NGZF9KMVRkOXdQeVJLNVRFWEdYZXNnTWpCUGx6ZTdpSDA1T1dDWnBCWUlFQTg0MVQtTXM0d1ZaQlhDNkVwVEowem9JNHJQUWs4cUxmdHBWQ0M0QlpmdWVMYm1DNE5fcW85UnoxZlE3MEozZ1oySlpmUXpIMzdaMzRIbUY4Y0QzelpfRUZfOXh5TE1hOTMzay1rOThn0gHzAUFVX3lxTFBBRUttQXotV2YxR0ZOb3JJeWlUMzhka29lSUhTLU1Nc0hqcVNJQnVfeDFiRURwdnBxZkVBbDFBTjBpZ2pZcDBBeTIwcW5fZGpzQUxDRjMwdmlSRmFqS3VaWUllYkFDT0oxeDJYbEhNSzd2Y3pFOTNpZ29PWVRtOE5UaXdubWc5WnVheGNhU1lQYUhvZkRqdG9RMXh1MDFWXzJmU19xZTdPMkJqYUx6UUx1ejR2OXptTXM2alpDZkxlenNOWnJrNk5nQkY2RldiMW5aUTEwU2xMUDRvRFpOZGp5Wm9oel9TM2ozRkFVeUVMVGtzbw?oc=5",
-      "sourceHome": "https://m.economictimes.com",
+      "source": "Britannica",
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOelhxS0dxeFZnZDdpdHVVOHczN0tNMGFYWnNJdXBLQkRkclUybVBiQ0JjaEJBNkp1UE5vSU80aGt1T09ZQXB3SFRleVBFRVNlNk5IWUhoVlpkSERGVzFiMEt0bmdkZWF5RDhxRjl3ek9MSGZQT29UYlR5QkNPRXFHWHdvQXVJNGFkczNjUg?oc=5",
+      "sourceHome": "https://www.britannica.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     }
