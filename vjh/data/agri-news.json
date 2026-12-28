@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T06:13:52.578Z",
+  "generatedAt": "2026-12-28T07:08:43.455Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
     {
-      "id": "2026-12-27",
-      "title": "అల్లంలా కనిపిస్తుంది.. కానీ మామిడి వాసన వస్తుంది! ఈ పంటతో రైతులకు మంచి ఆదాయం",
-      "summary": "&nbsp;&nbsp; News18 Telugu",
+      "id": "2026-12-28",
+      "title": "తెలంగాణ అసెంబ్లీలో ఎల్‌నినోపై చర్చ.. పంటల బీమా అమలుకు మంత్రి తుమ్మల హామీ",
+      "summary": "&nbsp;&nbsp; Andhrajyothy",
       "crop": "All",
       "type": "scheme",
       "regions": [
@@ -16,10 +16,120 @@
         "india"
       ],
       "language": "te",
-      "source": "News18 Telugu",
-      "publishedAt": "2026-12-27T05:59:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVDZLaUNESHB1NVNHSktfamYyTmNrazI5WlB1Y0tEaFpDQkV5ekdPcS1KV3dhVG50T1AyQ0d1SGxLS3RlSVNUNUVXYnBJSl90MEs1Y2l4dXlaMzJUREliRTA1TnlFa3BOTm5BUnE5NFVwcWp1UVAzS2lwLUFGQndJTTYzQ3NHMXdvZU9jalVwU3BySzQ5NUJQRXFWWm9xU1pPem9Od19Tc0ZHY2pMQzFHRVJkcktKV0lEbUdONFYtQ3BUeGI0SDNkcjZUSWQ3QWFmMEVSSnFZX19iMHEzZFM1cFF5SHBBekx1elFTdTJ0Yw?oc=5",
-      "sourceHome": "https://telugu.news18.com",
+      "source": "Andhrajyothy",
+      "publishedAt": "2026-12-28T06:32:17.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFVnNjM2dVZnUDRQQTFqNW9TTm9URjV3eENyTnRvMFp4RG9ER1RDS3MwcWZScHMwekVPV2RjR2FzOXdXcy1VREhpQTY2eW85QXFvT1VPQXZkamREOGhCYVhUSElkX1Uwb1FzRlk3VURoVjFpc3ZSc1lHLUVndWsydXBldWJxVXFKVEZRUFpKNV95eHdacjd1QXpGVy05OGl2UlNWUG1Ib2R1MDlkYkRPYWhNT1ZRQQ?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "minimum-support-price-for-copra-2027-2026-12-27",
+      "title": "Minimum Support Price for Copra 2027",
+      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "crop": "Paddy",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Press Information Bureau",
+      "publishedAt": "2026-12-27T22:24:11.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlZ2FWVXdhZko1eE9OU1FYYzdZZWxxTFV1VlZqTFFPM0w3SXVFZ2dnTm16bTJIODV2SFFObHY5enRDcHdpNTZCMVdpc1RhZE41RVFSRFhEXzVfT2lIRkpDcnBycUdWSnpIVVhkMS1zYVgwRGxWUDNtYlp3?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "1-612-2026-12-27",
+      "title": "కేంద్ర ప్రోత్సాహకం.. రూ.1,612 కోట్లు",
+      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "Andhrajyothy",
+      "publishedAt": "2026-12-27T22:13:46.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVHkyUDNYYTlYaFNvN2lsXzBEOWJmUXhQWWc1ZDFVTGtPUlN6cHQ2clVOSmdHbHY3ZlRhZVgyMlItM0RhOElZdlBQd3pLazg3cEhQNUVoVU9ma21LQ2N3cElZTi0wX1djUTFFYlZHcmZZeFV0MVRIWmIxS0RSSmMyQnBObHFLY2RSS0ZZY1hpc194bk1JU3dVdmZQR3AtOHdKbGRTd3haQ2hXWDFGV1ZMbDZya1RYM28tbmhpSHVadTZUXzB2SzRpSkZQbmhkc3pOQkMwWE9B?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "blogdescription-2026-12-27",
+      "title": "BlogDescription",
+      "summary": "&nbsp;&nbsp; Press Information Bureau",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "Press Information Bureau",
+      "publishedAt": "2026-12-27T18:45:11.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBidVJmQTBtQ1ZhdnFmY3pXSTlGTlVsNlRuQXAwVVprZXAweXhNdGxwUGh5TElENUF1bUVFUUNzOWhvRUo1ODdYeng4RFJMT2hibHVVSkdJQVdOR29hVnY0V1Y4RUNKUQ?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "kumaram-bheem-asifabad-2026-12-27",
+      "title": "kumaram bheem asifabad-కౌలు రైతులకు ఫార్మర్‌ ఐడీ",
+      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "Andhrajyothy",
+      "publishedAt": "2026-12-27T17:15:19.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeUFGNlJtbE9qZXN0Z201SXQ1VTZMRlc4aUl4SkZyTlVrUDR0eFF5c3NtbzdQdUFkdUFWdmVTNVBGLVVTRFdLZHg2NWVuQ255dTV6TkRBVDJQSE1TNl9TRG94NG9XYUk2LXFqeV9ld1RFYnAtUExNX25KN1NHUU9CMzdCWGxiSnA3T3NUbG9R?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "year-ender-2026-icar-rolls-out-new-technologies-across-crops-livestock-a",
+      "title": "Year Ender 2026: ICAR Rolls Out New Technologies Across Crops, Livestock and Fisheries",
+      "summary": "&nbsp;&nbsp; Lokmat Times",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "Lokmat Times",
+      "publishedAt": "2026-12-27T12:09:55.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLW4wZUY4MTJBVmxVSDJQUmpnOXg4aWtWNU5FZWJ4bVpIWG8zMENxemZvSUNCQU9lUUdaeUREQWhPUzFfaFVMVWRoanpqZnlUb0FZRG5FNy1jdlhITU5Gc2pfNjlBR0NKUExwR0NGeEVCUHZIbWNzYWxteUhRc3piRjR2YzVvMEN5QmZwY0dhbFR4ZFJDSjZhUkh1MnFGWFlTa3BLdjhnVWxnQzZVeUV2UHNQV2MwYjVXelFTZ3hKcWVzeFRsUWFEN1htekxod9IB0wFBVV95cUxQM21PaGZmRDhMTktKVkpSa2NhY3NXZllwZXNDMTRKMGhvUU5GanNIMkdXX0hTN1hUMzZwN05PdVNGRGNUcEgtY0loekQtX0FDWG9vcG15OS1HZ1E5ZWdqZ0NTTW5ESjl1aklHTEM1cUNmMW9QbXFlNDZpeW84WldqT3lzQWg4bTBlQkxHLTB6Uy14bVNka19oNHFPQlhEaHNka1k3M0hUWTVpWFRTNEpucG1ONUFUUGMxOHMzV2hGMUtGbkhBWXpiZmxIQ05mdjJfZmk0?oc=5",
+      "sourceHome": "https://www.lokmattimes.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "achampet-2026-12-27",
+      "title": "Achampet: అచ్చంపేట మార్కెట్‌లో వేరుశెనగకు గిట్టుబాటు ధర కరవు!",
+      "summary": "&nbsp;&nbsp; HMTV",
+      "crop": "Groundnut",
+      "type": "market",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "HMTV",
+      "publishedAt": "2026-12-27T10:00:46.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUm9rdUdIbHgwNDlSS1pDU2pOYXBKMmt6MGpJb2tjLTBwTDNlMk85dDN5Z3V3MEFlWTJabzdlVXU3d2MwSXFwcTdDckZJaWhSX1A3OEtlMkZfQ0ZtVDItc09ySUQ1dURyY29UQXJ1a0UzXzFXamp0aE1jejBfX0pHY213OGt4amhDTDlER2FTc2hKQllZSXhyal85U0VZTmRGcWNIVlozRdIBrAFBVV95cUxPaVRFS1p1MWM0ZkZKNDAydk9ZeW9iaTMzMVo5bnVaVU1MTHRPS19tUkJmaHh5Z1paQUxrTDFjTkRvVjNqMml1VVd1U1dPaEpxckxlODJPZTJHSkxocXczNTV0dUlyYlFQZXJSandNU3pRTHIzdTMxcFdDMmlsdF96MGp0THlwT0ZuazQ3WmxLMDU1RE1kY21pLWw2aEZGd2daVWVENTNHdTQ2Tmdm?oc=5",
+      "sourceHome": "https://www.hmtvlive.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -60,6 +170,23 @@
       "imageKind": "publisher-thumbnail"
     },
     {
+      "id": "pm-modi-to-release-18-690-crore-to-over-9-34-crore-farmers-under-pm-kisa",
+      "title": "PM Modi to Release ₹18,690 Crore+ to Over 9.34 Crore Farmers Under PM-KISAN on October 30",
+      "summary": "&nbsp;&nbsp; DD News",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "DD News",
+      "publishedAt": "2026-12-26T19:34:40.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ1pWTFdUb25JcTVURHdZMU1zUVVNWUFOZ1FMVVc1NjR2MHU2UHNkdVRXNm1PT2g5ZmprRWpJeTl3bFY2dXdyQk5BUTdGdEZlWWtROHoxUEJqQW03NWZNc2Q4ZUpqMkhtZEp6VlpQQkp2V1I3TUVUUGdfMnpRbDdEc01abThScVEzV1o4X0Zhdk9fcFRQYU9HTHUyc1RiYjNLb3VaWXpDcVpNOGNTUFpsRHhtRU1pZXRxUm8tSm53?oc=5",
+      "sourceHome": "https://ddnews.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
       "id": "pm-aasha-explained-from-msp-procurement-to-price-deficiency-payments-202",
       "title": "PM-AASHA explained: From MSP procurement to price-deficiency payments",
       "summary": "&nbsp;&nbsp; DD News",
@@ -72,6 +199,24 @@
       "source": "DD News",
       "publishedAt": "2026-12-26T19:18:57.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYnN1eGRtVW9BNGt3UTB4QnBpblFtbVVGRFE4akZ5OWtGaXhja3p0ajc3aHh2a1h2WXdjWEpOYTNTcXJmZ2pidERMazZkMlVlOVEteTBSSG9FUmg1SjdyaTRXRkFxUG9mRktMUGNUQlIwRkQ4TXZnMVlpMThEcDVpQ0E5ckxIRVhodEZ5SkFEVzJNREd2QlFNM2JR?oc=5",
+      "sourceHome": "https://ddnews.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "india-ai-impact-summit-2026-to-focus-on-democratisation-of-ai-2026-12-26",
+      "title": "India ‘AI Impact Summit 2026’ to focus on democratisation of AI",
+      "summary": "&nbsp;&nbsp; DD News",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "DD News",
+      "publishedAt": "2026-12-26T18:57:55.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN3k0eHNDVmpVUC0zTHE2OUQ5RVJRYmgtUk1wZWdlc2hpV2ZmaTVWY2lRTkM4d200Q3BWenpKSkZEZFFhYnJOUWVOcjJ1M1FpMWNBcWg1ZXBqOVRJVkh1Q2ZiODBNQzJFWUhnUXQ0alZGQWFkVjJrTXdMdkx5R2tLb2pILVc2UmdobUtyNjF2ejFnb09QUFFTVQ?oc=5",
       "sourceHome": "https://ddnews.gov.in",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
@@ -96,19 +241,21 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "minimum-support-price-for-copra-2027-2026-12-26",
-      "title": "Minimum Support Price for Copra 2027",
-      "summary": "&nbsp;&nbsp; Press Information Bureau",
-      "crop": "Paddy",
-      "type": "market",
+      "id": "50-2026-12-26",
+      "title": "చెరకుకు గుడ్ బై.. తక్కువ నీటితో 50 టన్నుల దిగుబడినిచ్చే ‘చక్కెర దుంప’! తెలంగాణలో సరికొత్త ప్రయోగం",
+      "summary": "&nbsp;&nbsp; Tupaki",
+      "crop": "All",
+      "type": "scheme",
       "regions": [
+        "telangana",
+        "south",
         "india"
       ],
-      "language": "en",
-      "source": "Press Information Bureau",
-      "publishedAt": "2026-12-26T16:05:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUajdpaU5xMkNkaTVIM0Z1TWlMU25zejN4Q1RFOEtyS2VkMGdVOGVpYWo1WXk0REVGajdDbFMwNWJPVWVSR3dxVlF5ZERMS3Y5aGRfSnpLQnNGMUJhTXMwYURTMGM?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
+      "language": "te",
+      "source": "Tupaki",
+      "publishedAt": "2026-12-26T10:10:10.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYUNnMlB1V2xSMlZid3JYOGZmNHllZmVHdGVvMWRUM2pBb1l4Ym5uMWVUbkcwSnhXSlpGN0xyN1V5TmdIeXBESUQxeGRsOFMzX3BwUDBhMXVYMk9GS2tDbWRobjg0XzZyWWk0UG82c0JvaTkyZnhpaU5UeGRJWjllZkJRM1ByUmxCZ3pMVjk4QdIBlAFBVV95cUxOLXlPNFpkVFVLVWVjeXFKUjZaR1BNenNNcEI5S1k1SDZNdEdNbG55d3k3UGZxdzJ0WG1JenhIVUVIMkdRTnFJYjNNZ1dJM05GT1FrYW1ySkgyTUZDU1BUdC1VQng5S05DbTZJdEk3S2hWUjZRdkRzMWpOU2xPa1JZQUNUeTFaSk1rclJzcG4taFVwZ3ND?oc=5",
+      "sourceHome": "https://www.tupaki.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -126,135 +273,6 @@
       "publishedAt": "2026-12-26T09:52:39.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSXBtTWxaTkEtVmlEblVQUEpMU3hDQTRqaXhFeUw0Q3BTRW1OT3ZBcVYzMlVxRTk3WEswSGlVdGF1ajdLNW5zMnpFNVZGWlQ2ZWFjeUUyV0JyaXdCVHZsQ0drUGlmRWN3OW9XTlh3RHl0SHU0TWFlQmRpV29sd2s5dXNFV0NqM3RCTDJiZmx4cS1xUXBZdTlNd3R3ekFYRHItQW1TckY4eW1mWkF2S185bGllTkYtM2pJUWIyRWlvb2lrZ9IBxwFBVV95cUxPdm9PN2RLdU1yRVhoNGZhenNla21oV0dXWFdBYWVqa2ZaaXFfYVM2TzlRT2ZwS29zaVV1emcwSkJreFptLXQzQUlMWkhzVkZDUWRQTGJsRGVmVTRVTFYxX21zdWdJZWk1c0NWcmluS2hweGV0N0tRb2wzTlE4a0VQbjFvTFd4Wkg2Q3NudTVCZUhoU0dWaHFXaks0ZkhjczcwN1FtRTF3NkJsejlaYkVXMUREbUVhOFh3NjZkYkhjMjlaX0RqQzEw?oc=5",
       "sourceHome": "https://www.etvbharat.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "8-2026-12-26",
-      "title": "పంటను కాపాడుకున్న 8 మంది రైతులకు సుప్రీంకోర్టు గౌరవప్రదమైన విడుదల",
-      "summary": "&nbsp;&nbsp; SIRA NEWS",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "SIRA NEWS",
-      "publishedAt": "2026-12-26T03:26:02.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOZTdNVldHS0NaZTJGOE5IbW54NHpjYXhPZF8zN0tBX2FtN0loMVBCT3ZpdllYNy0xVHZEVC1JQ08wNjRpQXZiWHhaUXQ3N184bkxYTWstQndpTUxrSVBiODVBUHZOeUs3Xzk5b2hCaExoNlRVaUdKaFFyWm1jZ3BuMFBqbWJvSlkyUzY2YWhCMld2Wk91aDI3cXlRNzViZGlOdFdrM3pldWlLSlpoLWpfdG52TTV3eUM1VmgxcHhubDlvZjBfNzZfcUZDR2Rja2Q5blNYV2I2Ym9ZQ0c4d0d6U3AxZnJlS1YyT1dtZDJVazA5Ui12bEduUDJRVU8zNlh3aXJpNFpOc0lTN2dvNzJ6QmpHalRPcEswYWI4cmEwdld4TTIyNndKRGM3QmJUNGRQYncweDUyU3BOUms?oc=5",
-      "sourceHome": "https://siranews.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "cheaper-farm-loans-for-warehouses-and-cold-storage-may-continue-beyond-2",
-      "title": "Cheaper Farm Loans for Warehouses and Cold Storage May Continue Beyond 2027",
-      "summary": "&nbsp;&nbsp; Industry Odisha",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Industry Odisha",
-      "publishedAt": "2026-12-26T00:00:05.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbjBKa2xoY3NVMVhyZEtORDFSTHdUUl9MU2RXNXR5VW1jZkVhbW5pWTRKcW9KUldWZm1Uem5WbUtoSzRLSHY3bjFha195Zl9hNDY5LVU1V1lDYVFpT001aGw1ekJLQm5faG9idExVNFpWNURKcEl5c0g4alV3UE5abmJSSnRMRDJZMTZaeWtuY2pVeGt1N2psMFZWcWZhaGh1RzRjQmlVY05wVFk4Tl9OeUh3?oc=5",
-      "sourceHome": "https://www.industryodisha.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "18-810-2026-12-24",
-      "title": "సన్నధాన్యంతో రైతులకు రూ.18,810 కోట్ల లబ్ధి!",
-      "summary": "&nbsp;&nbsp; Andhrajyothy",
-      "crop": "Paddy",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "Andhrajyothy",
-      "publishedAt": "2026-12-24T19:27:44.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTmEtVlRxNkZQSTJEQWUyZUFuRmQtYVBENklCWWRJSVgyRXo2dzIxNzRlVDY0T0NjTU9US2RiaGloSkZ6LUxCZTRtVDkzTmdLME1HUHRVd1FKalNoRmF4UzJjc3BuR1ZmZXhMUUl5VEd1bHdFLW5yRS1UVWVLSTZaVlc3eklYM04yMzZ2WWxmZDJpTTcxcTQzMUJyYlhkbUVFT09WYVpNZ0xheGpRRTV4cGt4SQ?oc=5",
-      "sourceHome": "https://www.andhrajyothy.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "crop-inspection-in-villages-2026-12-24",
-      "title": "గ్రామాల్లో పంటల పరిశీలన | Crop inspection in villages",
-      "summary": "&nbsp;&nbsp; Andhrajyothy",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "Andhrajyothy",
-      "publishedAt": "2026-12-24T17:44:41.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnU1LTJkVjI4amY1YlAwTnl4MTlfZ3lZQnVFdUhRY1oya2Z0aDVvNElPRDVmaFZwNHR1S29yVmV6dVpWRHFSeWFiTERFd0ZoSVBlMnVEMVlLMENBbi1ibEFQc3A4blhmb3VJMEpLWmxlcUtZNzNYRWZQOTJnOHkxRDdzOW9aRnNTLTFYYUx2Uk5udldOTHE3eU1EYXU?oc=5",
-      "sourceHome": "https://www.andhrajyothy.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "hindustan-times-telugu-2026-12-24",
-      "title": "ఉల్లి రైతులకు గిట్టుబాటు ధర.. నేటి నుంచి కర్నూలు మార్కెట్‌లో కొనుగోళ్లు | Hindustan Times Telugu",
-      "summary": "&nbsp;&nbsp; Hindustan Times",
-      "crop": "All",
-      "type": "market",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "Hindustan Times",
-      "publishedAt": "2026-12-24T08:14:50.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR2FaTEdNSjIxamp4TmFVT3cwWm1OMVN5Mk9yMjRNNEFZM0VyeHNnTUs1R3MxTldjb09RZkhyQjRVNjVsSjBidzZoc2c1N0dDSHEyYWxxRUZzMXZNUWxwOFgwSkFhc05YNThLd2JXZzVGYU80ODBsVzJYSGF0S3ZxRHQxbGdaZUdXbE1wVU1NeFNSNF9TUUFaemlHazVhVmVYNkZTOU4wT1F4Y2RBaTFoVHNLRVNyWFBPNjdYd1NvOGrSAcYBQVVfeXFMTlRkMHNkbEdBb2FGZXZ0My1mYkRTQkQzSmpNYzgwS25pVFlmWEQ2Y3p0QXItR2k5bnlxaDBycVR5N1AtUWVOZEtYUUFzanNoOGhaQjNvSUx0UmxiMEI4UHdOTEJTVzdlOGFsRHZNdmdpQVhCX2s2MUdYZnBqY3hKeHVLZ0xFUVE0dGZxRlN2SkZSdHdPMldDVUMxcmVBUlBrdVhydjJSdzZTbkxBeXl6M3dBNkNueTNfb19HVk5BazB3OWRoUE5R?oc=5",
-      "sourceHome": "https://www.hindustantimes.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "in-spite-of-challenges-industry-leaders-see-a-bright-future-for-sa-agric",
-      "title": "In spite of challenges, industry leaders see a bright future for SA agriculture",
-      "summary": "&nbsp;&nbsp; Farmer's Weekly SA",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "Farmer's Weekly SA",
-      "publishedAt": "2026-12-24T08:00:30.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcm9sVWVJM1pxdUpQNzhJRHNzR1ZiQmE5TUVEY3lXNFBJS2FheHNaQ256RGVIclYyU21LVm56WEdNcnZkNlhDcExUQ1oxMFVlTW5jWTY4TmxSdHE5RkpaMFNkeHY3Nm8xdHMwbUtGRW9Qb2hrU1hTNDF1bUF5S3lKSDJFWlFabGpUc1o0V3B4bnNVbDNLZ1hpY0h5cnBKQXptWFllblZSVVJBSjFyX196TG10ZTlnRTFIZjNR?oc=5",
-      "sourceHome": "https://www.farmersweekly.co.za",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "origins-of-agriculture-domestication-neolithic-fertile-crescent-2026-12-",
-      "title": "Origins of agriculture - Domestication, Neolithic, Fertile Crescent",
-      "summary": "&nbsp;&nbsp; Britannica",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "Britannica",
-      "publishedAt": "2026-12-24T08:00:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOelhxS0dxeFZnZDdpdHVVOHczN0tNMGFYWnNJdXBLQkRkclUybVBiQ0JjaEJBNkp1UE5vSU80aGt1T09ZQXB3SFRleVBFRVNlNk5IWUhoVlpkSERGVzFiMEt0bmdkZWF5RDhxRjl3ek9MSGZQT29UYlR5QkNPRXFHWHdvQXVJNGFkczNjUg?oc=5",
-      "sourceHome": "https://www.britannica.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     }
