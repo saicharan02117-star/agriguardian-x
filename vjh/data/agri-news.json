@@ -1,9 +1,81 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T07:24:59.880Z",
+  "generatedAt": "2027-01-02T06:53:48.004Z",
   "refreshPolicy": "Daily at 00:30 UTC (06:00 IST) through GitHub Actions",
   "sourcePolicy": "Headlines, publisher names, publish times and links come from indexed news RSS. Original publishers remain authoritative.",
   "items": [
+    {
+      "id": "press-note-details-press-information-bureau-2027-01-01",
+      "title": "Press Note Details: Press Information Bureau",
+      "summary": "&nbsp;&nbsp; www.pib.gov.in",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "www.pib.gov.in",
+      "publishedAt": "2027-01-01T12:21:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdGhtc1hmTElFdEQwYS1ZRmxGeXpPamtjVnBHVWZCUVd3Y3Y3N3dVVWZwRzUyd09MMDlVMGFjeEtuODZoSENKbkRLMFp3dFJ0N2VnOXRSNjFkbFd5WXUxUUdQSjhVRzBENkVoUFlQSVFSVHdic2hYTVdCRVdfNVlaU3NVa2s3WGNCcFZJ?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "the-new-era-of-indian-agriculture-and-allied-sectors-2027-01-01",
+      "title": "The New Era of Indian Agriculture and Allied Sectors",
+      "summary": "&nbsp;&nbsp; www.pib.gov.in",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "www.pib.gov.in",
+      "publishedAt": "2027-01-01T10:17:37.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wVkVHVnFyS3dfWWE3aHlYZE9LV1FQR05ZYVRnaHlKWFNLa0VVWHZTTU8tX0EzWV9pV3BBTXJFUFdjTEV6X3RTNnE0VTI4LU90YmpzbkVUampVR2J2SEJ6Zmd6QWJ3ZGpzaHllWEV3eE5pXzYyeHc?oc=5",
+      "sourceHome": "https://www.pib.gov.in",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "telangana-2027-01-01",
+      "title": "Telangana: వరి, పత్తి కాదు.. ఈ రైతుల రూటే సపరేట్.. తక్కువ నీళ్లతోనే కాసుల పంట..",
+      "summary": "&nbsp;&nbsp; TV9 Telugu",
+      "crop": "Cotton",
+      "type": "scheme",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "TV9 Telugu",
+      "publishedAt": "2027-01-01T09:04:34.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOFdabjJ6QzVMNklaeDlFekdLTzAyS3l5Vi1lTlNqaE11eDN3Skp1aEMyOHJWeWFvNUVhOFl3MFVZc0ZjMS1sd0VVMlQxS3RiZldyVmljZ0RDSE84MUlLdmxZZllaMHB3X1JBODY3ZDVoNlRCS3VNTlowaU1qU1lFVUQ2NzZicFBpc2pndDBLN0Y4MFp6QTJ1SHowUzVXaVhmaFh6WWVBMDFrdk45Z0NySGs4Z1k2SkRWLTV5amRVMTFoYzQ5UHFHaXpfdHHSAdIBQVVfeXFMTmhxT2VpdVR5LVV6T0R6UkRiUEI3Z19fQ1VHczlfU2d3dUktbmJ0aWhHMjY1Z0dxeFNFcGZ1V0NoU05CSDV2ZzFTR3ZvUHJGVE9STEpPZllUUjFmaW1VWGtzXzhlTmhKVzJNeVlOQV94YmdoVzQ3Rlgzd1hyR2s1SVNXRkdXenc5ZkduSXpYREpFSnpiMmZ3OWstc0JESTJDR1hic3FTSlpCR2RMRFZESHhfZUthRzBQa2UtSU9Md2xMRE9iU3I1WmwwbHIwZ3pyQzlR?oc=5",
+      "sourceHome": "https://tv9telugu.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "cotton-prices-fall-farmers-worry-over-further-decline-2027-01-01",
+      "title": "Cotton Prices Fall, Farmers Worry Over Further Decline",
+      "summary": "&nbsp;&nbsp; INDToday",
+      "crop": "Cotton",
+      "type": "market",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "INDToday",
+      "publishedAt": "2027-01-01T09:02:55.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaF8tQlVDUTlZc2c5Z293c0F5bnVCb2dRa3ZJU0tRQThLVmRuOXhVRnlTZWh2WDRTLXRyT0JHdV9JLVVNZ0pqclNQMjB3NkFRZTVYRzVfVHdoS1FRdTlPajN3dkV0cUZYbGF3aTFvbG15MThqWXhyQ3J2QWtDV3FTNA?oc=5",
+      "sourceHome": "https://indtoday.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
     {
       "id": "2027-2027-01-01",
       "title": "'2027లో బియ్యం ధరలు మరింత పెరిగే అవకాశం' - భయపెడుతోన్న పీజేటీఏయూ నివేదిక",
@@ -62,25 +134,6 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "2026-12-31",
-      "title": "మార్కెట్‌లో యఽథావిధిగా టమోటా కొనుగోళ్లు",
-      "summary": "&nbsp;&nbsp; Andhrajyothy",
-      "crop": "All",
-      "type": "market",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "te",
-      "source": "Andhrajyothy",
-      "publishedAt": "2026-12-31T17:49:46.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzlqUUJnUjBlTEMxdmQxWnZ3TzZ5ejl3ZzhDREtRZGVNeXMxbjVUb1dxTU1pWERoVUllUkNQdTlzemtfLVFSY0JmM0FkMU5XT0dGbldIZTdheWItdm9RVEUtS01oY3h4UTNQWEhERnBKbi1TSy1VaDBtYXgtVFNrQVMyRHNWT3JDeXNYdVBydUlWVE0xdlpNb1otSm1NTFlKTm1zLXQ4cExNVzZvRnotRzA0STdjcFdZTnc?oc=5",
-      "sourceHome": "https://www.andhrajyothy.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
       "id": "farmers-incomes-have-doubled-government-ensuring-fair-prices-shivraj-sin",
       "title": "Farmers’ incomes have doubled, government ensuring fair prices: Shivraj Singh Chouhan",
       "summary": "&nbsp;&nbsp; DD News",
@@ -98,6 +151,23 @@
       "imageKind": "publisher-thumbnail"
     },
     {
+      "id": "beyond-subsidies-the-road-to-better-farm-incomes-2026-12-31",
+      "title": "Beyond Subsidies: The Road to Better Farm Incomes",
+      "summary": "&nbsp;&nbsp; https://www.metroindia.net/",
+      "crop": "All",
+      "type": "scheme",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "https://www.metroindia.net/",
+      "publishedAt": "2026-12-31T16:42:03.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQak1zT21CWFF4d2lyRmpxdkVmeU1WTUU2RWEwYmh2RGpjb3FOR2hQa3lrc2kxR2gwODVlYXJ6UzNLeHJPanZ6WVdFcldHU29rZnNzcVlldWU1MUx1RW1hZlhFdmhaWm1IUlNIaWVNSGJnTEx3LWJjRlVWODVNbU1nZTc1Y3ZoUW9UMm5PczBMZkRtOEdBNUZYcUhzdzM3Xzg?oc=5",
+      "sourceHome": "https://www.metroindia.net",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
       "id": "year-end-review-2026-of-the-department-of-agriculture-and-farmers-welfar",
       "title": "Year-End Review 2026 of the Department of Agriculture and Farmers’ Welfare, Ministry of Agriculture and Farmers’ Welfare",
       "summary": "&nbsp;&nbsp; Kashmir Despatch",
@@ -108,9 +178,63 @@
       ],
       "language": "en",
       "source": "Kashmir Despatch",
-      "publishedAt": "2026-12-31T15:39:57.000Z",
+      "publishedAt": "2026-12-31T15:25:03.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOERodFFwdGNmYjZ4Qi10VUMxMklJZkpZeFoxZ1gya2dQbzk2dGd4cFZiR0cwdENkSjlNUTdoa25HNEIyX2JwcWxGV3E5MnhhLUJrRFpiMFVNR28wMXlhNjNza1l4clNXZklmTmFobDhlQnpCQlNDc01kZjZncHRhb2ZiRFVKc1ZrYUdSdGpleXJGSmFMM2RSSTdISVVFYUF0QTFqd0hvdWtIdU4teGFINVkzM1VWMHVnQ00yaWxfODVzYnNsS0N5alNGZnBDbnpJR1ctT2pZajJWYVdKRXk0?oc=5",
       "sourceHome": "https://kashmirdespatch.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "india-s-agriculture-growth-surpasses-green-revolution-rice-production-ov",
+      "title": "India’s Agriculture Growth Surpasses Green Revolution, Rice Production Overtakes China : Shivraj Singh Chouhan",
+      "summary": "&nbsp;&nbsp; 5 Dariya News",
+      "crop": "Paddy",
+      "type": "scheme",
+      "regions": [
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "5 Dariya News",
+      "publishedAt": "2026-12-31T09:42:36.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTEtBc3RlZXZQejdIWUdHR1VrUDZQcmVJc01xQmJOR2VfSk5KR3FiaXY5eXpZYXJRRE1tS0NiVzV4aHNtVEN2c0xOMXRLV2p3c0o1UXVhcVJJYkpNS0Z1LVFqeGpKMEFOV0tjVTdnV0F6eWRUSzhUVFppbFpTSzhCa0tvRFlMbzl2SXFfbmJpMFZ1OG82aEY5X1VST1BoWTdKNVU2c0ZDT0JvRGtTUTc4ZXZTb1BUM1A0djlfdklCVWFuOVM50gHeAUFVX3lxTE9rMDY2YVdJTWNfZ3hLMGZRQkM0RDJXWmlydFk1VEpmcl9xWTh1T1RVZDg0X1FFWnhKaXRLaV94VFZiTDNrMm4zTjN2TFZiNlNxU1JWQ0hWb3pNajd5YjVSc0FEdnhFR3Qxdko5NWFGUUVQUjgySkVxdGZ2TGJhbEZJQ1BXazg1cnAtOXBIV3pVcmlZTnpjMmI4X3VnU2RGVkU1SGI2S19qMFk1SEZaNHp6ak5iUjc1bVBVTFVsS3Z0RjJzeGJyVnNJZjdZcjVWWEJDaXZabzRMWGU0YmQ2QQ?oc=5",
+      "sourceHome": "https://www.5dariyanews.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "2026-12-31",
+      "title": "రేపటి నుంచి మార్కెట్‌కు సెలవు",
+      "summary": "&nbsp;&nbsp; Andhrajyothy",
+      "crop": "All",
+      "type": "market",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "te",
+      "source": "Andhrajyothy",
+      "publishedAt": "2026-12-31T08:05:14.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcjJ1cHM1SWVkdXQtTW1YTVd1U0MzaGlrX2VCbElGSXdYOEZFTlYyZE50WFRMNXVsVjRGUHFVOFN6MlMzMzJ4NE5INWxmc1RwX2FIUWNRYmxQRGUwcFdOdDA1Rkc3MUhGTV81TGdSSGVucDVFWXRpaWFZbHhnbGVTbUZJXzFiREJLWlpnRzRob1ZWX1libkk4X1RRa19xUG9QbGhJNXRYWW5HaWh1WVpRcQ?oc=5",
+      "sourceHome": "https://www.andhrajyothy.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "state-govt-to-link-farmer-ids-with-msp-procurement-from-2027-28-rabi-sea",
+      "title": "State govt to link Farmer IDs with MSP procurement from 2027-28 Rabi season",
+      "summary": "&nbsp;&nbsp; The Tribune",
+      "crop": "All",
+      "type": "market",
+      "regions": [
+        "india"
+      ],
+      "language": "en",
+      "source": "The Tribune",
+      "publishedAt": "2026-12-31T08:00:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdmtyc2lUSkhDU3BZT1J6QjVfcFZSNVlmQkU5OFIwUmhDT1VPaERab1Ztc3JiWUVBUzNxS3VnYmdqTXk4SDdjZGZLWjJGYnlWbUhjbHp4cGp0cDBaOUhEanJTdlJjQkNPRXd6RzhzdkRKZkVZS05wY3VScW41R3RrLTcwbnZ6dGJlTmxxU1VuUmR5bnc5Y0J3XzBja1hDXzhleFVTM2dqVDBYb3Q2d0k1bFJfeG1PVmRHX0HSAb4BQVVfeXFMT2x2ZzkwejNhV2JyS0hUclJDb1ZFWmdGVjlEeFZBdTNxT24zVEQ0NHBjQlNBYlJ3U2d3YlYwYXd2ZElIMXpaa2JtMl9fLUZ3dVlmVDFNYkUxOUwxRXdvY011Nm4zSEZBaG5KbXR6MElHOERkbmhlT0Y1UUtrOGd2Rnk2SE1PLUFwSXZreXAtbGxkUktTaVB0UWdoVXpVRjJRRXdGanR1cTBwbGo4UjVsNVdRbkJpY2laS3pZUE9WQQ?oc=5",
+      "sourceHome": "https://www.tribuneindia.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -134,25 +258,6 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "war-extreme-weather-position-crops-for-biggest-gains-since-2021-2026-12-",
-      "title": "̌War, extreme weather position crops for biggest gains since 2021",
-      "summary": "&nbsp;&nbsp; The Economic Times",
-      "crop": "All",
-      "type": "weather",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "The Economic Times",
-      "publishedAt": "2026-12-31T04:46:38.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNb2NWd09CUmY4MkpLdklNOUoxZVVva0FSaXI5a3VlaHM4LTZway1wQ3J5N2JSV1pjMmZXU2I3TTdudGs1LTJhQ2dINFFOUXo5OWcwN3NRUDFGdUIzZ0ltQ1N3SDQxUVRGVmQycHVRRzB4YnNzTHl5YVZoV0YyNEliVmpTTzNWOHlzVVBGeV9pUGlKdzdBTURDVHJVd2lsMFlUM2FNZVR6UWlZQXFURWc4UHlEWVFtcFhUVlRacWdSYzJyeUl2QVU5dkZEamFYbWtLWE11M1FraFRib0dReVZCZHdTRXTSAeoBQVVfeXFMT21WaE9rdFdRMjdVSlNGRGpJakNNQktJV1lkWkxmOHdzaXBhcTZ1V1R1bDBzeDNoUHRkOUJBTTh3c1JGWS1wc1ppNmhTbDlta2VIdWRrZndrZHZOb1JIZmxWaEpMQUpWVE95MTFyLS1zR09JVGFBbGdNdnRwWGNENlczSWNkdGV6RXl2V3poeE56TjcyS3dGRDFubW43UlpsVDJocm1zN0FWZWpCMnBieE81bVl3c3k1WnF6Q2RVakFrQWRtU0xHSTlhZFJYS0NpaWllODRaaWF1OHNBeGNCUnZSSUNycFZ0OVZB?oc=5",
-      "sourceHome": "https://m.economictimes.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
       "id": "2-2026-12-31",
       "title": "ఒక్కసారి వేస్తే జీవితకాల పంట..! 2 ఎకరాల్లో సాగుతో లక్షల్లో ఆదాయం..",
       "summary": "&nbsp;&nbsp; TV9 Telugu",
@@ -172,59 +277,6 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "india-sets-new-agriculture-records-foodgrain-production-crosses-378-5-mi",
-      "title": "India sets new agriculture records, foodgrain production crosses 378.5 million tonnes",
-      "summary": "&nbsp;&nbsp; India Today",
-      "crop": "All",
-      "type": "weather",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "India Today",
-      "publishedAt": "2026-12-30T18:27:01.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHViaHVTdnUzMFUxSEtWQkdIblo2RTBIVmRWVVAwNU0xbGItWEJ0bk1wdWx0ZkhPTWVUOENXWmQ5RkktNHE5R2RLSkdkNEEyZUFnRXR1a2dubURXVXpJelJfU285VnRmMlFoc0tzRmc3ekhYa3NSZ1VFb1lLZURlQllZTFdqSjZydmhnSnhLLUZvZFVqRW9CUm1qU2tjQUVvWVd5aE9ZREJpeGFnaUVHZTN3WWtFOWpFbURFejM0NE5PUE1JQ2xlYUlWRWtXUHl6OVpwTGpxONIB1wFBVV95cUxPaHViaHVTdnUzMFUxSEtWQkdIblo2RTBIVmRWVVAwNU0xbGItWEJ0bk1wdWx0ZkhPTWVUOENXWmQ5RkktNHE5R2RLSkdkNEEyZUFnRXR1a2dubURXVXpJelJfU285VnRmMlFoc0tzRmc3ekhYa3NSZ1VFb1lLZURlQllZTFdqSjZydmhnSnhLLUZvZFVqRW9CUm1qU2tjQUVvWVd5aE9ZREJpeGFnaUVHZTN3WWtFOWpFbURFejM0NE5PUE1JQ2xlYUlWRWtXUHl6OVpwTGpxOA?oc=5",
-      "sourceHome": "https://www.indiatoday.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "icar-iior-unveils-smart-seed-coating-technology-to-boost-crop-yields-and",
-      "title": "ICAR-IIOR Unveils Smart Seed Coating Technology to Boost Crop Yields and Climate Resilience",
-      "summary": "&nbsp;&nbsp; DD News",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "telangana",
-        "south",
-        "india"
-      ],
-      "language": "en",
-      "source": "DD News",
-      "publishedAt": "2026-12-30T18:17:40.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU0lZVExmMDBCbDFqWjZYODZaU1AtbmM2RktVVGkyNTl1cWFYVDE0a1RJdm9MYkhETDN6cFpTNUw1bHU0d3NjY3BVYnQzcWVROE04RUpPZXN2Z0JRbWtlUDhOY1VUNGd2QVVzeGhhTHUtWHR6N1hQQXhuRGtrOHBiZkV2R2trb1NmT25CWG1sdnZuYVNfZzJjRkRabDNZU0gySDhZbWxBN1g1SXM0Y0tqclBQWWFDSXpS?oc=5",
-      "sourceHome": "https://ddnews.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "during-question-hour-in-the-lok-sabha-union-minister-shivraj-singh-chouh",
-      "title": "During Question Hour In The Lok Sabha, Union Minister Shivraj Singh Chouhan Strongly Defended The Farmer-friendly Policies Of The Modi Government",
-      "summary": "&nbsp;&nbsp; Global Agriculture",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Global Agriculture",
-      "publishedAt": "2026-12-30T16:18:38.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMingJBVV95cUxQNzlIU2drVjBjNm5iN1BtNWY4SXYwd2tHUzJtUXpjWGhJazVYZGpiNnJ4Wi1FbDBObndrSXVVZzVzLWloUXVaR3AxVmthOEFFLUZGdTdqanlTOUVRWVQzV2c2Y2xPY0dEYXdDM1cteTMzelM0QUxIZC1Zbkl6X1ZGb1ZfdWhncEhLSmxwYWQ5Nm1SYUVIRmZEdThvYk1mQ3p5VGE5dkJtSTlTYWN5UHVGVXFPZjJtUTFFbjBOY0toeGZzQzdveVdvdGNCdkhoMkpMRjg0dnVWWjg2V3ZvTEdBLUJ2aHIzVTFURVBBSzJZMUNTeFZoak5ESDY1enRNTDRtOUhFZUdxQXJ3Ui01SXBSZ0hlUjZ0WFJJTGdkNER3?oc=5",
-      "sourceHome": "https://www.global-agriculture.com",
-      "imageUrl": "/vjh/assets/catalog/agriculture.jpg",
-      "imageKind": "category-fallback"
-    },
-    {
       "id": "hindustan-times-telugu-2026-12-30",
       "title": "మార్కెట్ల నుంచి టమాటా, ఉల్లి సేకరించి రైతు బజార్ల ద్వారా విక్రయించనున్న ప్రభుత్వం! | Hindustan Times Telugu",
       "summary": "&nbsp;&nbsp; Hindustan Times",
@@ -240,23 +292,6 @@
       "publishedAt": "2026-12-30T16:10:55.000Z",
       "articleUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZlhsRktreFJEUTNEQ3AxRDZKSU5kOHZaMXhBdTVYSm9zUjY3SlR5eGlZbC1wYXcxUzhlSjBLNzU3alE5dU11X0gyVGpiQXVsTmlCUk9vN29pVXZZbEZMdnc2SXZrVEpZQUlCNEwtUVIxd0VrMDktbklnNGxQNktvNXdNYmZlakEyWWMzbE52UE1NWE4zM1JzNWZZWC1QMVRJWEhMZ05JQllHa1dQV2ZpZnowS2hacXAtclkzc3VULUpHV0lINEdZa19fTXhWTjFzU18yUHhzc09pZnpDOTlTUFVNUm5JZGpqRjNwMTNBZFc1bHY4RnhR0gH8AUFVX3lxTE1yNXd2OUZ6dUpNOGx0MUxMd3NDRy1zckRFWVV2R1BmTS1uc01GRnFva1RaQzg5V2FGcnMzUVR1dWtaa2dKX3EzYzlrV3VDalZDanZQeFB6R2s1VTl0YkFNX09GVzhaWWM2bWUzYUhnOFZ4aHV1cmVyS3Rra2J1S2NnVklCdGVOMVpVY2tYeTdJMTBTallSbC1ZQVc1RG5hdDdhNUhYMkl3S1RsOW9XZzIzUW5YM0xrOFNsNGhoRER3SkN5WnA4YWVKX3lqeHl5V29GM01nM2xsT3U2S2dOSWxFdUJSOGlTSXRaeHAtNVdjZDlYUFFuZWp3TTlFeg?oc=5",
       "sourceHome": "https://www.hindustantimes.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "india-s-food-security-self-sufficiency-to-climate-resilience-2026-12-30",
-      "title": "India's Food Security: Self-Sufficiency to Climate Resilience",
-      "summary": "&nbsp;&nbsp; Drishti IAS",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Drishti IAS",
-      "publishedAt": "2026-12-30T14:18:33.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNejdkM29kbUtpZW1LWElGZkNpcDlIMGxyMVVVbll5WnYxalVsOHN6Q21rMHNSakpPa2RCRlFTVkVXdm5vSkR4WDFKckJ2Q21xaFlNVmxZc3M0aWh1YURjMm50eGV2cU0wVVM4YXZFa0ZKV0VialQtZUktbjFWbmtLZlZlVTJKX0JKSTktS0RBQ0xzM2sxbWt6cDU3M19URmFabWtIWnpNNDc4NVBnODh2RzBMSFBGMG5DRXZCVjMxZw?oc=5",
-      "sourceHome": "https://www.drishtiias.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     },
@@ -280,60 +315,9 @@
       "imageKind": "publisher-thumbnail"
     },
     {
-      "id": "cong-demands-white-paper-as-mp-govt-s-farmers-welfare-year-ends-2026-12-",
-      "title": "Cong Demands White Paper As MP Govt’s ‘Farmers’ Welfare Year’ Ends",
-      "summary": "&nbsp;&nbsp; Ommcom News",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Ommcom News",
-      "publishedAt": "2026-12-30T11:16:59.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU0Fkd1loNjRtako2OWJEa2FzUmlKaTR2cE1fU1JKWTR3TE1DbDlOZlNwbDZzNWZsTFM1cHNmcVFpdmlYUk1tbmJncjIyX1Ztak4xMzBhUmpCMTlvc2tPdUVzNUhGaWo0UndJN1RlbXRtZDNxNXZGTmp6eXV2X1VlQTBpX1RadUFVaWVTVkpiVk5nQWdrTGNzOWJPcGJMUQ?oc=5",
-      "sourceHome": "https://ommcomnews.com",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "india-s-agriculture-growth-surpasses-green-revolution-rice-production-ov",
-      "title": "India’s Agriculture Growth Surpasses Green Revolution, Rice Production Overtakes China: Shri Shivraj Singh Chouhan",
-      "summary": "&nbsp;&nbsp; www.pib.gov.in",
-      "crop": "Paddy",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "www.pib.gov.in",
-      "publishedAt": "2026-12-30T11:01:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwdnh4UVlmM2hEMXBybmljaTFXNVRPWENPM3hjZTNxRko5d0Fpa0ItY1ZGeFluam54YXNhZ3ZFaGk2YWFZb1RLMndfNWZyZWUyWGJrU1dacm81aVlaSERKaVZMSVV1eUx3X25icHZvdjNuZjdtczJlaXd3?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "pib-backgrounder-2026-12-30",
-      "title": "PIB Backgrounder",
-      "summary": "&nbsp;&nbsp; Press Information Bureau",
-      "crop": "All",
-      "type": "scheme",
-      "regions": [
-        "india"
-      ],
-      "language": "en",
-      "source": "Press Information Bureau",
-      "publishedAt": "2026-12-30T08:51:00.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWEk0R1ZOd19kYkNIcktxbUxvT1g3ZkFTSlg2NmJKWXYycGhiVzhjX2pLalM1ZVFOR0pWUWFFUEtpZTM5VHI4LU9PeXNqQ3JPVzQxRzBXQjZHRFR4TXZkbE9BQmVYcVI1dUlNSDByMzN4dUIzMDdvNHE3cnNsa3dacGFyTlpHWENzVFlZ?oc=5",
-      "sourceHome": "https://www.pib.gov.in",
-      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-      "imageKind": "publisher-thumbnail"
-    },
-    {
-      "id": "el-nin-o-s-impact-on-the-global-potato-industry-2026-12-29",
-      "title": "El Niño’s Impact on the Global Potato Industry",
-      "summary": "&nbsp;&nbsp; PotatoPro",
+      "id": "origins-of-agriculture-scientific-20th-century-revolution-2026-12-30",
+      "title": "Origins of agriculture - Scientific, 20th Century, Revolution",
+      "summary": "&nbsp;&nbsp; Britannica",
       "crop": "All",
       "type": "scheme",
       "regions": [
@@ -341,10 +325,29 @@
         "india"
       ],
       "language": "en",
-      "source": "PotatoPro",
-      "publishedAt": "2026-12-29T09:39:13.000Z",
-      "articleUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXhSN2VOOUtUby03RFVLSGtMMjNpeHRCWW41ODFTVllOcUVHZ3ZwWEsya05OVnR5WS1tcWszLXlaT2tqTmt4dXdRR3BuNkdEdF80dDZVUHVwdTYzZU5ZOWFVZGZ0TWRseXk1Z2d6dEZfcXZaZVNPQTE4YktMaXFGR3pveEZmXy1WbEdjLQ?oc=5",
-      "sourceHome": "https://www.potatopro.com",
+      "source": "Britannica",
+      "publishedAt": "2026-12-30T13:11:00.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV0pEbGt3d2lrVk1iYk8yNlFhcXMtR0lRT3Njd29RWGZsYXZkMlJaOFpTUDE5U0R0ejUtTmFCQ0J3WFJjX1pTWnJPY3VtZDQtcFczN0tMWmVVMmZXUm5RcGVSbE94aHg0S0lOSi1vMWgwX3FKRDI4bzRhSDhIN0tYcmNkREZ6Z25HNlRXOA?oc=5",
+      "sourceHome": "https://www.britannica.com",
+      "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "imageKind": "publisher-thumbnail"
+    },
+    {
+      "id": "list-of-86-drones-startups-in-hyderabad-india-market-trends-dec-2026-202",
+      "title": "List of 86 Drones Startups in Hyderabad, India & Market Trends (Dec 2026)",
+      "summary": "&nbsp;&nbsp; Tracxn",
+      "crop": "All",
+      "type": "market",
+      "regions": [
+        "telangana",
+        "south",
+        "india"
+      ],
+      "language": "en",
+      "source": "Tracxn",
+      "publishedAt": "2026-12-30T12:29:19.000Z",
+      "articleUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjB2WHVxSVFyTjVoREg0ZXVsR3p5bk1GeHRyVWVRXzVPWVMzZFMzYmtnZmMwV2tfcXBBd0pzR0dJVFVGMzhiMHU1RGl2ZHpQMVZvUGtaVmd2T0l1SzJ4UmcxMXBGaEttdmdpVVlPaGI0d0NJaUZveE5ESEU3c1VkTF9vX283Nk9DalZxXzEtVjB5ZUkwaXNOdzBsQ1pBSUtmYzc2YU1sSi1FcGtsRHc?oc=5",
+      "sourceHome": "https://tracxn.com",
       "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
       "imageKind": "publisher-thumbnail"
     }
